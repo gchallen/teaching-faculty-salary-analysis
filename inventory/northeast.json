@@ -1,0 +1,713 @@
+{
+  "states": [
+    {
+      "state": "ME",
+      "summary": "The University of Maine System publishes its own system-wide Regular Employee Compensation Report on its HR reports page (a PDF through at least 2021, now a read-only Excel workbook hosted on SharePoint). No state-run payroll portal covering UMS employees was found in this survey; news outlets (Maine Monitor, Maine Wire) and MaineOpenGov republish the UMS report."
+    },
+    {
+      "state": "NH",
+      "summary": "The University System of New Hampshire publishes an annual system-wide 'List of Base Pay' salary book as a PDF. A 2015 Nashua Telegraph editorial reported that the state's TransparentNH pay database excluded USNH because USNH is not a state agency; the current TransparentNH site was not checked directly."
+    },
+    {
+      "state": "VT",
+      "summary": "The University of Vermont's Office of Institutional Research publishes an annual 'List of Base Pay' PDF for all employees, with an archive back to 2009-10. No state-level source covering UVM employees was looked for beyond this, because the institution's own publication is complete and current."
+    },
+    {
+      "state": "MA",
+      "summary": "The Comptroller's CTHRU Statewide Payroll is an open Socrata dataset with CSV download and API, and it includes the whole University of Massachusetts system as one department with a campus label on each record. UMass runs its own payroll system but its data is loaded into CTHRU; data runs from 2009 to the current year."
+    },
+    {
+      "state": "RI",
+      "summary": "The state Transparency Portal has a payroll search with a 'Download all records' CSV button, and 'U R I' is one of the department choices. A news report says the portal went stale after October 2025 during the state's ERP migration, and the page itself still shows a last-updated date of October 9, 2025."
+    },
+    {
+      "state": "CT",
+      "summary": "The Comptroller's Open Payroll site (openpayroll.ct.gov) covers all state employees including the University of Connecticut and UConn Health as separate agencies, for 2010 through 2026, updated biweekly, with CSV export. The matching dataset on data.ct.gov (virr-yb6n) now returns 'authentication required', so the Open Payroll site is the working route."
+    },
+    {
+      "state": "NY",
+      "summary": "No official state bulk payroll dataset was found; the working route is SeeThroughNY, a search site run by the Empire Center (a think tank) from state Comptroller payroll data. It lists SUNY and CUNY employees by campus with title, pay rate and total pay; the latest year with SUNY and CUNY records is 2025."
+    },
+    {
+      "state": "NJ",
+      "summary": "The state's YourMoney Agency Payroll and Authority Payroll datasets on data.nj.gov are bulk-downloadable, but neither includes Rutgers or NJIT: the agency file lists only state departments and the authority file lists 20 authorities, none of them a university. Salary is a disclosable field under the Open Public Records Act, so the remaining route for both universities is an OPRA request; the Asbury Park Press DataUniverse higher-education salary page showed 'Site being updated' when loaded."
+    },
+    {
+      "state": "PA",
+      "summary": "Confirmed: Penn State, Pitt and Temple are 'state-related' institutions and are not treated as agencies under the Right-to-Know Law. Chapter 15 of that law (65 P.S. 67.1503) instead requires an annual report with Form 990 information, salaries of all officers and directors, and the highest-paid non-officer employees; that list grew from 25 to 200 names starting with FY2024 disclosures (Pitt's page attributes this to 'Act 29'; a 2023 bill, HB 1556, is the likely vehicle but the act text was not read). PennWATCH, the state salary site, does not include state-related university employees according to news reports; its page would not load."
+    },
+    {
+      "state": "DE",
+      "summary": "Confirmed: 29 Del. C. 10002(l) excludes the activities of the University of Delaware and Delaware State University from FOIA except for the Board of Trustees, full-board meetings, and 'university documents relating to the expenditure of public funds'. Attorney General opinions read 'public funds' as state money only, and a 2026 opinion also upheld denying a request from a non-citizen of Delaware. No published individual salary list for UD was found."
+    },
+    {
+      "state": "MD",
+      "summary": "Maryland has no official online individual salary database for University System of Maryland employees that this survey could find; the state open data portal has none. Salaries of public employees are disclosable under the Public Information Act, and College Park gives its salary spreadsheet to the student newspaper each year, which republishes it with an open API; nothing comparable was found for UMBC."
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "University of Maine",
+      "state": "ME",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "UMS Regular Employee Compensation Report, November 2026",
+          "url": "https://www.maine.edu/human-resources/reports/",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "XLSX (read-only workbook in SharePoint/Excel Online)",
+          "latest_year": "2026",
+          "years_available": "Current report only on the reports page; older editions exist as PDFs at their original URLs (2017 to 2021 seen in search results)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "The HR reports page links to a SharePoint share link (https://umainesystem.sharepoint.com/:x:/s/USERVICES-OnlineDocs/IQCgcsuTGyr5R4I5s3itgvu6AXjmzJWpnxoGi0JFG94bRyQ?e=tWe2T0). With cookies enabled it opened without a login to an Excel Online viewer titled 'Regular Employee Compensation Report November 2026.xlsx'; without cookies it redirects to a Microsoft sign-in. The workbook's columns were not read, so the field values other than name, title and pay type are unknown here; the 2021 PDF edition below had department ID, FTE and appointment type, and the current report probably keeps them. Whether the viewer allows saving a copy was not tested. Covers all UMS campuses; campus is a column in the 2021 edition."
+        },
+        {
+          "name": "UMS Salaries for Regular Employees by University (PDF edition, November 22, 2021)",
+          "url": "https://www.maine.edu/human-resources/wp-content/uploads/sites/7/2021/11/UMS_PUBLICINFO_MAIN_11-22-21-dist-1.pdf",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (113 pages, text-based)",
+          "latest_year": "2021",
+          "years_available": "Editions dated 2017, 2019, 2020 and 2021 seen in search results at separate URLs",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns: campus, name, department ID (a code, not a department name), title, base salary, job status (full or part time), bargaining unit, faculty appointment (AY 9 months, FY 12 months), FTE. Covers all full-time and part-time regular employees; primary title only; base salary includes stipends lasting a year or more and excludes overtime, overload teaching and short-term stipends. Part-time faculty appear with their own bargaining unit (PATFA)."
+        },
+        {
+          "name": "Maine Monitor: highest-paid University of Maine System employees",
+          "url": "https://themainemonitor.org/these-are-the-highest-paid-university-of-maine-system-employees",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2023",
+          "years_available": "2021 and 2023 articles seen",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "unknown; page not opened",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Top earners only (over $100,000 in the 2021 piece), drawn from the UMS report. Of no use beyond the official report."
+        }
+      ],
+      "notes": "The system report covers every UMS campus in one file, so the flagship has to be filtered by campus code (UM). No state portal source was found. MaineOpenGov (Maine Policy Institute) loaded but was not searched for UMS data."
+    },
+    {
+      "institution": "University of New Hampshire",
+      "state": "NH",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "USNH Salary Book: List of Base Pay as of 06/30/2026",
+          "url": "https://www.usnh.edu/sites/default/files/media/2026-07/usnh-salary-book-2026.pdf",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text-based)",
+          "latest_year": "2026",
+          "years_available": "2022 to 2026 linked from https://www.usnh.edu/human-resources/hr-resources/compensation; 2020 and 2021 PDFs still appear in search results",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns: institution (campus code), name, title, FTE, annual base pay. Base pay is shown at the stated FTE (the header explains that an 80% salary is 80% of the full-time figure). No department and no 9 or 12 month indicator. The whole system is in one book, sorted by campus. The usnh.edu certificate was rejected by one fetch tool but the file loaded with a normal HTTP client."
+        }
+      ],
+      "notes": "USNH is not on the state's TransparentNH pay database according to a 2015 editorial; not rechecked, and not needed given the salary book."
+    },
+    {
+      "institution": "University of Vermont",
+      "state": "VT",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "UVM List of Base Pay, November 2025 (FY2026)",
+          "url": "https://www.uvm.edu/d10-files/documents/2025-11/Final-FY26-Base-Pay.pdf",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (115 pages, text-based)",
+          "latest_year": "2025-2026",
+          "years_available": "2009-2010 to 2025-2026, all linked from https://www.uvm.edu/oir/faculty-and-staff",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Three columns only: name, primary job title, base pay. Base pay is the sum of an employee's regular positions as of November 1 and already reflects FTE and appointment length, neither of which is shown, so part-time and 9-month salaries cannot be annualized from this file alone. Excludes additional pay."
+        }
+      ],
+      "notes": "The faculty union, United Academics, has a 'UVM Salary Data and Comparisons' page (https://unitedacademics.org/salary-data) that appeared in search results and was not opened."
+    },
+    {
+      "institution": "University of Massachusetts Amherst",
+      "state": "MA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "CTHRU Statewide Payroll (Commonwealth of Massachusetts Payroll v4)",
+          "url": "https://cthrupayroll.mass.gov/",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV download and Socrata API (dataset 9ttk-7vz6 on cthru.data.socrata.com)",
+          "latest_year": "2026",
+          "years_available": "2009 to 2026 (2026 is year to date)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen; saving filtered views requires a free login, downloading does not",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "All UMass campuses sit under one department, 'UNIVERSITY OF MASSACHUSETTS SYSTEM (UMS)'. The campus is in the field named department_location_zip_code, which holds labels such as 'U Mass Amherst' (about 10,600 records for 2025) rather than a ZIP code. No academic department. Fields include position title, position type (full or part time, employee or contractor), annual rate, base pay actually paid, overtime, other pay, total pay, bargaining group, and higher-education pay codes for summer research salary and professional development. No FTE percentage. Calendar-year pay. Work-study students and some protected individuals are excluded by statute."
+        }
+      ],
+      "notes": "Filter by campus label to separate Amherst from the rest of the system."
+    },
+    {
+      "institution": "University of Massachusetts Lowell",
+      "state": "MA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "CTHRU Statewide Payroll (Commonwealth of Massachusetts Payroll v4)",
+          "url": "https://cthrupayroll.mass.gov/",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV download and Socrata API (dataset 9ttk-7vz6 on cthru.data.socrata.com)",
+          "latest_year": "2026",
+          "years_available": "2009 to 2026 (2026 is year to date)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen; saving filtered views requires a free login, downloading does not",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Same dataset as UMass Amherst. Campus label 'U Mass Lowell' in department_location_zip_code (about 4,500 records for 2025). No academic department, no FTE percentage."
+        }
+      ],
+      "notes": "Same source and caveats as UMass Amherst."
+    },
+    {
+      "institution": "University of Rhode Island",
+      "state": "RI",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Rhode Island Transparency Portal: State Employee Payroll Search",
+          "url": "https://transparency.ri.gov/payroll/",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV ('Download all records' button) and HTML search form",
+          "latest_year": "FY2026 (early part only)",
+          "years_available": "FY2011 to FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "no",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "both"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "'U R I' is an option in the Department/Agency filter. The form offers last name, earning type (regular, overtime, other, total, annual salary), salary range, fiscal year and department. The CSV was not downloaded and no result rows were seen, so whether job title is included is unknown. The page shows 'last updated October 9, 2025', and a news report says updates stopped after that during the state's ERP migration, so FY2026 is incomplete. The same report says URI is discussing taking over its own payroll, which could remove it from this source later."
+        }
+      ],
+      "notes": "Stale since October 2025. No institution-published salary list was found."
+    },
+    {
+      "institution": "University of Connecticut",
+      "state": "CT",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Connecticut Open Payroll (Office of the State Comptroller)",
+          "url": "https://openpayroll.ct.gov/",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV export from the site; the site's own JSON endpoints under /api/",
+          "latest_year": "2026",
+          "years_available": "2010 to 2026, updated biweekly",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "unknown",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "'University of Connecticut' and 'UConn Health Center' are separate top-level agencies, each with 2026 data. The site is a JavaScript app, so it was checked through its JSON endpoints rather than in a browser: the year list, an agency search, and one UConn record's field names were read. Records carry first and last name, agency, a second organization level that looks like job title, and several generically named pay fields, which the site's help text describes as salaries and wages, overtime, other pay and fringe, plus annual rate. The title and annual-rate readings should be confirmed in a browser. No sub-agency department was seen. The CSV export endpoint exists in the app code but was not run. An official bulk copy on data.ct.gov (dataset virr-yb6n, 'State Employee Payroll Data Calendar Year 2015 through Present') now returns 'authentication required'; only the FY2010 to 2014 dataset (ajs4-6pgz) is still open there."
+        }
+      ],
+      "notes": "UConn also runs a public records site (publicrecords.uconn.edu) where past FOI responses about salaries are posted; not needed given Open Payroll."
+    },
+    {
+      "institution": "University at Buffalo (SUNY)",
+      "state": "NY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "SeeThroughNY Payrolls (Empire Center)",
+          "url": "https://www.seethroughny.net/payrolls",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search results, paged with 'Load More Results'",
+          "latest_year": "2025",
+          "years_available": "2008 to 2025 for state payroll; the 2026 filter exists but returned no SUNY or CUNY records",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "The site links a Terms of Use page from its footer; the address tried for it returned 404, so the terms were not read. Check before any automated collection.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Test search: year 2025, subagency 'SUNY Buffalo' returned 7,090 records. Each record shows name, agency (SUNY), subagency (campus), title, rate of pay, pay basis, total pay for the year, and branch. No academic department. No download or export control was seen on the current page, although an older Empire Center release mentions spreadsheet export. Titles are state payroll titles. Employees paid through the SUNY Research Foundation or campus foundations are not state payroll and should be assumed missing."
+        }
+      ],
+      "notes": "No official bulk source found. The underlying data comes from the Office of the State Comptroller, so a FOIL request to the Comptroller or to SUNY is the route to a full file."
+    },
+    {
+      "institution": "Stony Brook University (SUNY)",
+      "state": "NY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "SeeThroughNY Payrolls (Empire Center)",
+          "url": "https://www.seethroughny.net/payrolls",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search results, paged with 'Load More Results'",
+          "latest_year": "2025",
+          "years_available": "2008 to 2025 for state payroll",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Test search: year 2025, subagency 'SUNY@Stony Brook' returned 8,065 records. This count likely includes the university hospital and health sciences staff under the same subagency. Same fields and caveats as the Buffalo entry."
+        }
+      ],
+      "notes": "Same source and caveats as University at Buffalo."
+    },
+    {
+      "institution": "Binghamton University (SUNY)",
+      "state": "NY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "SeeThroughNY Payrolls (Empire Center)",
+          "url": "https://www.seethroughny.net/payrolls",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search results, paged with 'Load More Results'",
+          "latest_year": "2025",
+          "years_available": "2008 to 2025 for state payroll",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Test search: year 2025, subagency 'SUNY Binghamton' returned 4,306 records. Same fields and caveats as the Buffalo entry."
+        }
+      ],
+      "notes": "Same source and caveats as University at Buffalo."
+    },
+    {
+      "institution": "University at Albany (SUNY)",
+      "state": "NY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "SeeThroughNY Payrolls (Empire Center)",
+          "url": "https://www.seethroughny.net/payrolls",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search results, paged with 'Load More Results'",
+          "latest_year": "2025",
+          "years_available": "2008 to 2025 for state payroll",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Test search: year 2025, subagency 'SUNY@Albany' returned 3,808 records. Same fields and caveats as the Buffalo entry."
+        }
+      ],
+      "notes": "Same source and caveats as University at Buffalo."
+    },
+    {
+      "institution": "City University of New York (City College and Graduate Center)",
+      "state": "NY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "SeeThroughNY Payrolls (Empire Center)",
+          "url": "https://www.seethroughny.net/payrolls",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search results, paged with 'Load More Results'",
+          "latest_year": "2025",
+          "years_available": "2008 to 2025 for state payroll",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Agency 'CUNY' returned 48,938 records for 2025. Subagency 'City College' returned 1,401; related subagencies 'City College EH', 'City College Lag', 'Graduate College' and 'Graduate College Lag' also exist, so one college is split across several payroll groups (the 'EH' and 'Lag' groups look like hourly and lagged payrolls and both annual and hourly pay bases appear). Adjuncts are probably in the hourly groups. Same fields as the SUNY entries."
+        }
+      ],
+      "notes": "CUNY senior colleges are in the state payroll data. The NYC Citywide Payroll open dataset was not checked for CUNY coverage."
+    },
+    {
+      "institution": "Rutgers University-New Brunswick",
+      "state": "NJ",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "OPRA request to Rutgers (Open Public Records Center, Office of University Ethics and Compliance)",
+          "url": "https://uec.rutgers.edu/programs-2/opra/what-records-can-i-request/",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Whatever the custodian provides",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Rutgers' OPRA form says it may charge labor costs for extensive requests.",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Rutgers' own OPRA form states that name, title, position, salary, payroll record and length of service are disclosable even though other personnel records are not. The name and title values above reflect that statement, not a dataset seen. No request was filed."
+        },
+        {
+          "name": "DataUniverse NJ College Salaries (Asbury Park Press)",
+          "url": "https://content-static.app.com/datauniverse/caspio/bundle/NJhighereducation_salaries.html",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search form",
+          "latest_year": "unknown; one search result describes a Rutgers update with 2021 total pay",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Described in an Asbury Park Press item as subscriber-only; app.com pages returned HTTP 402 to a plain request.",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "The page loaded but showed only 'Site being updated. Please check back later.' with a 2019 copyright line. Treat as not currently usable."
+        }
+      ],
+      "notes": "Verified absent from both state payroll datasets on data.nj.gov (YourMoney Agency Payroll iqwc-r2w7 and Authority Payroll kiki-imre). Rutgers HR publishes salary tables by bargaining unit, which give scales but not individuals. OpenPayrolls and similar aggregators list some Rutgers employees; not evaluated."
+    },
+    {
+      "institution": "New Jersey Institute of Technology",
+      "state": "NJ",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "OPRA request to NJIT Custodian of Records",
+          "url": "https://www.njit.edu/node/758",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Whatever the custodian provides",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown; page not opened",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "NJIT's records request page appeared in search results with an OPRA form and a custodian contact. No request was filed. Under OPRA, name, title, position and salary are disclosable."
+        }
+      ],
+      "notes": "Verified absent from both state payroll datasets on data.nj.gov. No institution, news or working third-party database was found; the DataUniverse higher-education page listed under Rutgers might cover NJIT but was down. OpenPayrolls shows some NJIT records in search results; not evaluated."
+    },
+    {
+      "institution": "Pennsylvania State University",
+      "state": "PA",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "Penn State Right-to-Know Law Report (FY2024-25, filed May 30, 2026)",
+          "url": "https://budgetandfinance.psu.edu/sites/budgetandfinance/files/right-to-know-report-final-2025.pdf",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (83 pages)",
+          "latest_year": "FY2025",
+          "years_available": "2008 to 2025, all linked from https://budgetandfinance.psu.edu/public-reports",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Not a full payroll. Section 1 is Form 990 information, Section 2 is salaries of all officers and directors, Section 3 is the highest 200 salaries of other employees. Only the report's introduction was read, so the columns in Sections 2 and 3 are unknown. The top 200 will be dominated by executives, coaches and clinical faculty and will contain few if any teaching-track faculty. Earlier years listed only 25. The public-reports page returned 403 to one fetch tool but loaded with a browser user agent."
+        }
+      ],
+      "notes": "Confirmed exempt from ordinary Right-to-Know requests as a state-related institution; a request for a full salary list is not an available route. Disclosure is limited to the Chapter 15 annual report. A 2023 press release from the bill's sponsors claims HB 1556 puts the four universities 'fully under' the law, but the universities' own 2025 and 2026 filings still follow the Chapter 15 report model, so that claim appears overstated; the act text was not read."
+    },
+    {
+      "institution": "University of Pittsburgh",
+      "state": "PA",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "Pitt Right to Know Disclosures (Form 990 with highest-paid non-officer list)",
+          "url": "https://financeoperations.pitt.edu/right-know-disclosures",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF, one per fiscal year",
+          "latest_year": "FY2025",
+          "years_available": "FY2012 to FY2025",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Not a full payroll. The page says the highest-paid non-officer list is on the last page of each year's tax document, and that starting with FY2024 the list is the top 200 under 'Act 29' (25 before that). The index page was loaded; the PDFs were not opened, so columns are unknown. The University Times and The Pitt News write up the list each year."
+        }
+      ],
+      "notes": "Same legal position as Penn State: state-related, outside ordinary Right-to-Know requests, limited to the annual Chapter 15 disclosure."
+    },
+    {
+      "institution": "Temple University",
+      "state": "PA",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "Temple Right to Know page: Top 200 Non-Officer Salaries",
+          "url": "https://finance.temple.edu/node/331",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF, one per calendar year",
+          "latest_year": "Calendar 2024 (file dated May 27, 2026)",
+          "years_available": "Calendar 2017 to 2024; top 25 through 2021, top 200 from 2022",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Not a full payroll: the 200 highest-paid non-officer employees only, plus Form 990 filings for officers. The index page was loaded; the PDFs were not opened, so columns are unknown. The 2023 and 2022 links point to the same file, so one of those years may be missing or mislabeled."
+        }
+      ],
+      "notes": "Same legal position as Penn State: state-related, outside ordinary Right-to-Know requests, limited to the annual Chapter 15 disclosure."
+    },
+    {
+      "institution": "University of Delaware",
+      "state": "DE",
+      "best_access": "none_found",
+      "sources": [],
+      "notes": "Confirmed largely exempt. Under 29 Del. C. 10002(l) only UD documents 'relating to the expenditure of public funds' are public records, and UD's own FOIA page (https://www.udel.edu/about/general-counsel/foia/) repeats that limit and says nothing about salaries. A 2007 Attorney General opinion about Delaware State University, seen only in search results, treated the funding source of each salary as decisive, which suggests a request could at most reach salaries paid from state appropriations; a 2020 opinion about UD reportedly rejected the argument that partial state funding makes an employee's records public. A 2026 opinion (26-IB47, about Delaware State) upheld refusing a requester who was not a Delaware citizen. No institution, state, news or third-party individual salary list for UD was found; the state open data portal returned nothing for employee pay, and whether UD staff appear in any state payroll release was not established. The only named-salary disclosure identified is the handful of officers and top earners on UD's IRS Form 990, which was not located or opened in this survey."
+    },
+    {
+      "institution": "University of Maryland, College Park",
+      "state": "MD",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "The Diamondback Salary Guide",
+          "url": "https://salaryguide.dbknews.com/",
+          "publisher": "news",
+          "access": "bulk_download",
+          "format": "Searchable web app backed by an open JSON API (https://api.dbknews.com/salary, with Swagger documentation), paginated",
+          "latest_year": "2025",
+          "years_available": "2013 to 2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen on the site; the app's source code is BSD-3-Clause, which covers the code and not the data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Classed as bulk because the API returns the full year with no key, but there is no single file: it is 10 records per page by default. The 2025 year has 10,963 records. Record fields: Division, Department, Employee, Title, Employee Type, Exempt Status, Salary. The student newspaper says the university gives it the data each year as an Excel spreadsheet and that it is published unaltered. A 2023 Diamondback article says the figures are base salaries and that some contingent staff were left out. No FTE or 9 versus 12 month field."
+        },
+        {
+          "name": "Maryland Public Information Act request to UMD",
+          "url": "https://ogc.umd.edu/public-information-requests",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Excel spreadsheet, per the Diamondback's description of what it receives",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown; page not opened",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "The route to the original spreadsheet, which may carry more columns than the newspaper publishes. No request was filed."
+        }
+      ],
+      "notes": "No salary list published by the university itself was found. The Baltimore Sun's Maryland state salaries database, which included University System campuses through at least 2019 according to search results, returned HTTP 502 and could not be checked."
+    },
+    {
+      "institution": "University of Maryland, Baltimore County",
+      "state": "MD",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "Maryland Public Information Act request to UMBC (Office of the General Counsel)",
+          "url": "https://ogc.umbc.edu/public-information-act-requests/",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Whatever the custodian provides",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown; page not opened",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Salaries of public employees are carved out of the Public Information Act's personnel and financial exemptions according to search results (a 2004 Court of Appeals decision involving the University System and recent compliance board decisions); the statute text was not read. College Park fulfils the equivalent request for its student newspaper every year. No request was filed."
+        },
+        {
+          "name": "Baltimore Sun Maryland state salaries database",
+          "url": "https://salaries.news.baltimoresun.com/salaries/2019+Maryland+state+salaries",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2019 in search results; a 2025 analysis by the Sun exists but no 2025 search tool covering the university system was found",
+          "years_available": "2013, 2018 and 2019 pages seen in search results",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "The whole site returned HTTP 502. Search results indicate it listed University System of Maryland campuses including UMBC, from Comptroller data obtained by records request. Stale even if it comes back."
+        }
+      ],
+      "notes": "Nothing usable was found online for UMBC: no institution list, no working news database, and the state open data portal has no individual salary dataset. UMBC HR publishes salary structures only. OpenTheBooks and OpenPayrolls show Maryland university records in search results; not evaluated."
+    }
+  ]
+}

@@ -1,0 +1,1254 @@
+{
+  "states": [
+    {
+      "state": "CA",
+      "summary": "Public employee pay is disclosable under the California Public Records Act, and the State Controller's Government Compensation in California site offers bulk CSV downloads for both UC (voluntary reporting) and CSU, but without employee names or departments. UC's Office of the President separately runs a name-searchable Annual Wage database (2010-2025) with no export. Every UC source reports calendar-year earnings (gross, split into regular, overtime and other pay) by payroll title and campus only; none gives department, FTE or a base salary rate."
+    },
+    {
+      "state": "OR",
+      "summary": "Oregon's state salary portal (Oregon Transparency / Salary Explorer) covers state agencies and the Lottery and does not include the public universities, which manage their workforce independently. Each university publishes its own unclassified personnel list instead: University of Oregon as twice-yearly PDFs, Oregon State as a quarterly-updated web table. Both give name, title/rank, home department, annual salary rate, appointment percent and 9/12-month basis."
+    },
+    {
+      "state": "WA",
+      "summary": "State employee salaries are public under RCW 42.56.210. OFM and the legislature's LEAP office publish a State Employee Salary Database at fiscal.wa.gov that includes the four-year universities, with names, job titles and total calendar-year earnings for five years, searchable online and downloadable in full via an emailed link. It is published voluntarily, excludes student employees, and has no FTE or base-rate information."
+    },
+    {
+      "state": "AK",
+      "summary": "University of Alaska employee name, department, title and compensation are public under the Alaska Public Records Act (AS 40.25.110-.220), the State Personnel Act (AS 39.25.080(b)) and Regents' Policy, but the university releases them only in response to records requests. No state portal or current published database covering UA was found. Student employee information is not released."
+    },
+    {
+      "state": "HI",
+      "summary": "Salary information is released under the Uniform Information Practices Act, with exact figures for some employees and salary ranges for others depending on bargaining unit; there is no state-run salary portal, and Honolulu Civil Beat's database built from records requests is the main named source. The University of Hawaii must report executive/managerial and faculty salaries to the legislature each year under HRS 304A-1004, which yields an official position-level PDF without names."
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "University of California, Berkeley",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Los Angeles",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, San Diego",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Davis",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Irvine",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Santa Barbara",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Santa Cruz",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Riverside",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "University of California, Merced",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: University of California raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all UC campuses)",
+          "latest_year": "2025",
+          "years_available": "2013-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted by each employer; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names: one row per employee with Position (payroll title) only. DepartmentOrSubdivision is populated but holds only the campus name (e.g. 'University of California - Berkeley'), not an academic department. Pay columns: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages (W-2 basis), plus employer benefit costs. RegularPay is actual regular earnings paid in the calendar year, not an annual salary rate, and nothing indicates FTE or 9- vs 12-month basis (the data dictionary says positions 'do not distinguish between full-time and part-time'). MinPositionSalary/MaxPositionSalary were 0 in the UC rows sampled. OtherPositions lists concurrent titles. Verified by reading the page, the data dictionary, and the header plus first ~7,600 rows of the 2025 file via a partial range request (all Berkeley; LastUpdatedDate 09/29/2026); the full file was not downloaded. Direct URL pattern: /RawExport/<year>_UniversityOfCalifornia.zip (2025 is 5.9 MB). The site returned 403 to the default fetch tool but loaded with a browser user agent. UC reporting to SCO is voluntary, per an SCO press release seen in search results."
+        },
+        {
+          "name": "UC Annual Wage database (Compensation at the University of California)",
+          "url": "https://ucannualwage.ucop.edu/wage/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form with paged results (20/40/60 rows)",
+          "latest_year": "2025",
+          "years_available": "2010-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Links to UCOP Terms of Use (https://www.ucop.edu/terms/index.html): no mention of scraping or automated access; bars commercial use for personal gain and makes users responsible for copyright. No login.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published by UC Office of the President. Search by year, first/last name, location (campus), title, gross pay range. Result columns: Year, Location, First Name, Last Name, Title, Gross Pay, Regular Pay, Overtime Pay, Other Pay. No department column and no FTE or appointment-basis field; Location is the campus only. Gross Pay is total calendar-year earnings and may include clinical earnings, externally funded research, shift differentials and other supplemental pay; Regular Pay is regular earnings actually paid (reduced by reduction-in-time and phased retirement), not a contract salary rate. Page states gross may not match W-2. Names of anyone whose employment depended on student status at any point in the year (including medical residents) are redacted to asterisks. No download or export option on the page. No test search was run; fields are from the page's own form and column description."
+        },
+        {
+          "name": "Transparent California: University of California",
+          "url": "https://transparentcalifornia.com/salaries/2025/university-of-california/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. university-of-california-salary-2025.csv), plus HTML table",
+          "latest_year": "2025",
+          "years_available": "2011-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Site has a login link; whether the Download CSV button needs an account was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file covers all UC campuses (2025: 361,406 records listed). Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits, Notes. Whether Department/Employer carries campus or anything finer is unverified (the table rendered empty without JavaScript; an earlier fetch of the 2023 page showed dashes in that column). 'Base Pay' here appears to be UC's Regular Pay, i.e. regular earnings paid, not a salary rate. A search-result snippet said UC did not supply 2020 data to the site, so that year may be sourced differently. Download buttons seen; no file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "UC campuses publish no individual salary lists of their own; campus pages (e.g. UCLA Campus HR 'Annual Systemwide Payroll Disclosure') point to the systemwide UCOP database. Across every source found, UC data is calendar-year earnings (gross, split into regular/overtime/other) with payroll title and campus, and no academic department, FTE, or appointment basis. Names appear only in the UCOP search database and Transparent California, not in the State Controller's bulk file. Department-level data would need a California Public Records Act request to the campus or UCOP (pra@ucop.edu was named in a search-result snippet; not verified). Payroll titles do encode series and basis (e.g. lecturer and 'LSOE'/teaching professor titles, AY vs FY), which partly substitutes for missing fields. All four sources are systemwide and identical for every UC campus."
+    },
+    {
+      "institution": "San Diego State University",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: California State University raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all CSU campuses)",
+          "latest_year": "2025",
+          "years_available": "2009-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names. EmployerName is the campus; DepartmentOrSubdivision was empty in the CSU rows sampled. Position is the CSU classification with range (e.g. 'Lecturer - Academic Year, Range 2', 'Instructional Faculty - Academic Year, Range 5'), and MinPositionSalary/MaxPositionSalary give the classification's salary range. Pay: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages for the calendar year (earnings paid, not a salary rate); no FTE or time base. Verified from the page, data dictionary, and the header plus first ~6,600 rows of the 2025 file via a partial range request (rows seen were Humboldt, Pomona and Chancellor's Office, LastUpdatedDate 07/28/2026; this campus's rows were not reached and the full file was not downloaded). URL pattern: /RawExport/<year>_CaliforniaStateUniversity.zip (2025 is 2.2 MB). CSU reporting to SCO is required, unlike UC's."
+        },
+        {
+          "name": "Transparent California: California State University",
+          "url": "https://transparentcalifornia.com/salaries/2024/california-state-university/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. california-state-university-salary-2024.csv), plus HTML table",
+          "latest_year": "2024",
+          "years_available": "2011-2024",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Whether the Download CSV button needs a login was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file for the whole CSU system (2024: 96,918 records listed); whether a campus field is present in the CSV is unverified. Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits. 2025 not yet posted. No file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "No campus-published individual salary list was found, and no student-newspaper database turned up in searches. CSU itself publishes only salary schedules (classification ranges). The State Controller file has no names and no department; Transparent California has names but department/campus fields are unverified. Department-level data would need a CPRA request to the campus."
+    },
+    {
+      "institution": "California Polytechnic State University, San Luis Obispo",
+      "state": "CA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State Controller, Government Compensation in California: California State University raw export",
+          "url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV in ZIP (one file per year, all CSU campuses)",
+          "latest_year": "2025",
+          "years_available": "2009-2025",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (page disclaimer: data posted as submitted; SCO not responsible for accuracy)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names. EmployerName is the campus; DepartmentOrSubdivision was empty in the CSU rows sampled. Position is the CSU classification with range (e.g. 'Lecturer - Academic Year, Range 2', 'Instructional Faculty - Academic Year, Range 5'), and MinPositionSalary/MaxPositionSalary give the classification's salary range. Pay: RegularPay, OvertimePay, LumpSumPay, OtherPay, TotalWages for the calendar year (earnings paid, not a salary rate); no FTE or time base. Verified from the page, data dictionary, and the header plus first ~6,600 rows of the 2025 file via a partial range request (rows seen were Humboldt, Pomona and Chancellor's Office, LastUpdatedDate 07/28/2026; this campus's rows were not reached and the full file was not downloaded). URL pattern: /RawExport/<year>_CaliforniaStateUniversity.zip (2025 is 2.2 MB). CSU reporting to SCO is required, unlike UC's."
+        },
+        {
+          "name": "Transparent California: California State University",
+          "url": "https://transparentcalifornia.com/salaries/2024/california-state-university/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year (e.g. california-state-university-salary-2024.csv), plus HTML table",
+          "latest_year": "2024",
+          "years_available": "2011-2024",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Disclaimer page covers accuracy only; nothing on scraping or redistribution. Whether the Download CSV button needs a login was not tested.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One file for the whole CSU system (2024: 96,918 records listed); whether a campus field is present in the CSV is unverified. Columns shown: Name, Job Title, Department/Employer, Base Pay, Overtime, Other Pay, Total Benefits, Total Pay, Total Pay & Benefits. 2025 not yet posted. No file was downloaded."
+        },
+        {
+          "name": "Sacramento Bee state worker pay database",
+          "url": "https://www.sacbee.com/news/databases/state-pay/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (page could not be loaded; likely subscriber paywall)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Could not be fetched. Secondhand descriptions in search results (2024) say it covers state civil service and 'university workers' with gross pay and was updated with 2023 data; current coverage of UC/CSU and latest year are unverified. Treat as a lead, not a confirmed source."
+        }
+      ],
+      "notes": "No campus-published individual salary list was found, and no student-newspaper database turned up in searches. CSU itself publishes only salary schedules (classification ranges). The State Controller file has no names and no department; Transparent California has names but department/campus fields are unverified. Department-level data would need a CPRA request to the campus."
+    },
+    {
+      "institution": "University of Oregon",
+      "state": "OR",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "UO Office of Institutional Research: Unclassified Personnel List (Fall Census)",
+          "url": "https://data.uoregon.edu/salary",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text, 917 pages for the 11/01/2025 list), hosted on UO SharePoint",
+          "latest_year": "2025",
+          "years_available": "Fall census 2023, 2024, 2025 on the page; older reports in a linked SharePoint archive folder (not opened)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen; no login needed (SharePoint link redirected to a Microsoft login on the first cookieless request, then served the PDF once cookies were accepted)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Covers officers of instruction, research, administration, and librarians. Report definitions list: job type, job status, start/end dates, home department, rank, academic title, pay department, annual salary rate (full-time rate for the 9- or 12-month term), appointment percent, appointment status (tenure track, fixed term, etc.), rank date, term of service (9 or 12), primary activity, EEO category. Published each January for the November 1 census. Opened the 11/01/2025 PDF and read the definitions page only."
+        },
+        {
+          "name": "UO Office of Institutional Research: Unclassified salary reports (Fiscal Year actual pay)",
+          "url": "https://data.uoregon.edu/salary",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF on UO SharePoint",
+          "latest_year": "FY2025-26 (as labeled on the page)",
+          "years_available": "FY2023-24, FY2024-25, FY2025-26 on the page; archive folder for older",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Page says these reflect 'actual pay for the Fiscal Year (July 1 to June 30)' and are published in September. Links seen on the page; these PDFs were not opened, so fields are unverified. Classified-staff equivalents are also posted."
+        },
+        {
+          "name": "UO Faculty & Administration Salary Database (Benjamin Clark)",
+          "url": "https://byclark.github.io/tools.html",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "Web app",
+          "latest_year": "2025",
+          "years_available": "2023-2025",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Personal site of a UO faculty member; its tools page describes 13,500+ records built from the IR fall census reports, filterable by name, department, position type, year. Only the description page was loaded, not the database itself."
+        }
+      ],
+      "notes": "The institutional PDF has every field needed (rank, title, home department, rate, percent, term) but must be parsed from a 917-page PDF. Oregon's state salary portal does not cover the universities."
+    },
+    {
+      "institution": "Oregon State University",
+      "state": "OR",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OSU Human Resources: Academic Faculty, Professional Faculty, and Law Enforcement Professional Personnel List (Unclassified Personnel List)",
+          "url": "https://hr.oregonstate.edu/unclassified-salary-report-view",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "Paginated HTML table (25 rows per page, about 224 pages)",
+          "latest_year": "2026",
+          "years_available": "Current snapshot only (landing page last revised 2026-11-02; HR says salary data is published quarterly)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen; no login",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Full list is browsable page by page; no export or download link was found, so collecting it means paging through about 224 pages. Columns: Name, Home Org (college | unit text, not just a code), Date of First Hire, Adjusted Service Date, Job Title, Job Type (primary/secondary/overload), Rank, Rank Effective Date, Appointment Begin/End Date, Appointment Percentage, Annual Salary Rate (full-time equivalent rate), Appointment Basis (9 or 12 months). Definitions at https://hr.oregonstate.edu/policies-procedures/administrators/classification-compensation/salary-reports/unclassified-personnel. A separate classified personnel list exists. No historical snapshots seen."
+        }
+      ],
+      "notes": "Classified as search_only because it is an HTML listing with no bulk export, though the entire list is browsable without a query. Only the current snapshot is online. Oregon's state salary portal does not cover the universities."
+    },
+    {
+      "institution": "University of Washington",
+      "state": "WA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Washington State Fiscal Information: State Employee Salaries (LEAP/OFM State Employee Salary Database)",
+          "url": "https://fiscal.wa.gov/Staffing/Salaries",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "Embedded Power BI report for search; full database via a download link that LEAP emails on request (file format not seen)",
+          "latest_year": "unknown (updated yearly by early summer; FAQ says it covers the previous five calendar years)",
+          "years_available": "Rolling five calendar years",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen. The 'Download Data' button is a mailto: to leap@leg.wa.gov that returns a download link; it asks for optional contact details. Not sent.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "FAQ (Oct 2021) describes the contents as names, job titles and total annual earnings (base plus overtime, call-back, standby, assignment pay) by calendar year, rounded to the nearest $100, for employees earning over $300; retroactive pay excluded; one record per position/agency held. Higher education is included (OFM collects calendar-year gross earnings files from the four-year institutions each January); student employees are excluded and some names are withheld. No FTE or months, so part-time and 9-month faculty cannot be annualized. Whether any unit below the institution is given is unknown: the Power BI report could not be inspected with the fetch tools and the download file was not requested. Publication is voluntary ('not required by law'). An AOL-syndicated 2024 article in search results described the then-current range as 2019-2023."
+        }
+      ],
+      "notes": "No institution-published individual salary list was found for this university; its HR site posts pay tables only. OFM states that higher-education workforce data requests go to the institution as system of record, so department, FTE and base-rate data would need a Public Records Act request to the university. OpenPayrolls pages for individual employees (2024) appeared in search results but were not loaded."
+    },
+    {
+      "institution": "Washington State University",
+      "state": "WA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Washington State Fiscal Information: State Employee Salaries (LEAP/OFM State Employee Salary Database)",
+          "url": "https://fiscal.wa.gov/Staffing/Salaries",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "Embedded Power BI report for search; full database via a download link that LEAP emails on request (file format not seen)",
+          "latest_year": "unknown (updated yearly by early summer; FAQ says it covers the previous five calendar years)",
+          "years_available": "Rolling five calendar years",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen. The 'Download Data' button is a mailto: to leap@leg.wa.gov that returns a download link; it asks for optional contact details. Not sent.",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "FAQ (Oct 2021) describes the contents as names, job titles and total annual earnings (base plus overtime, call-back, standby, assignment pay) by calendar year, rounded to the nearest $100, for employees earning over $300; retroactive pay excluded; one record per position/agency held. Higher education is included (OFM collects calendar-year gross earnings files from the four-year institutions each January); student employees are excluded and some names are withheld. No FTE or months, so part-time and 9-month faculty cannot be annualized. Whether any unit below the institution is given is unknown: the Power BI report could not be inspected with the fetch tools and the download file was not requested. Publication is voluntary ('not required by law'). An AOL-syndicated 2024 article in search results described the then-current range as 2019-2023."
+        }
+      ],
+      "notes": "No institution-published individual salary list was found for this university; its HR site posts pay tables only. OFM states that higher-education workforce data requests go to the institution as system of record, so department, FTE and base-rate data would need a Public Records Act request to the university. OpenPayrolls pages for individual employees (2024) appeared in search results but were not loaded. The Daily Evergreen's 'Washington state salaries database' page (2017) is only a pointer to the state site."
+    },
+    {
+      "institution": "University of Alaska Fairbanks",
+      "state": "AK",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "University of Alaska notice: UA salaries are public data (public records request route)",
+          "url": "https://www.alaska.edu/news/system/2026-notice-ua-salaries-public-data.php",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Whatever the university produces in response to a request",
+          "latest_year": "2026",
+          "years_available": "n/a",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Request under the Alaska Public Records Act; no request was submitted",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Notice dated 2026-06-19 lists what UA releases on request for all employees including adjuncts and temporaries: department, name, full-time/part-time status, bargaining unit, employee class, job classification title, compensation, staff benefit rate, previous positions, dates of employment. Student employees excluded. Cites AS 40.25.110-.220, AS 39.25.080(b), Regents' Policy P04.01.062 and P06.02.010-.100. The notice does not link to any published dataset or give request instructions. Fields above are what the notice says is releasable, not a file that was seen."
+        },
+        {
+          "name": "OpenPayrolls: University of Alaska employee pages",
+          "url": "https://openpayrolls.com/university-college/university-of-alaska",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML",
+          "latest_year": "2025",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown (site returned 403 to automated fetch)",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Individual UA employee pages dated 2022 and 2025 appeared in search results, so the site holds some UA records, presumably from records requests. The listing URL given here is a guess at the index page and returned 403; coverage, fields and source are unverified."
+        }
+      ],
+      "notes": "No official or news-run salary database was found online. UA news items from 2011 and 2014 describe releases to the UAF Sun Star and KTOO, which built searchable databases then; no current version of either was found. UA HR posts salary schedules only."
+    },
+    {
+      "institution": "University of Hawaii at Manoa",
+      "state": "HI",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "University of Hawaii Annual Report on Salary to the Legislature (HRS 304A-1004)",
+          "url": "https://www.hawaii.edu/govrel/docs/reports/2026/hrs304a-1004_2026_salaries_annual-report_508.pdf",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text-extractable table, 142 pages)",
+          "latest_year": "2025 (data as of December 1, 2025; titled as the report to the 2026 Legislature)",
+          "years_available": "Annual; editions for 2012, 2013, 2019, 2024 and 2026 appeared in search results under hawaii.edu/govrel/docs/reports/<year>/ (only 2026 opened)",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Position-level list of every executive/managerial and faculty employee systemwide with no names. Columns: CLASS (EXEC/MGRL or FACULTY), CAMPUS, TITLE (rank or faculty type, e.g. professor, specialist, instructor), DIVISION (department or school, abbreviated and sometimes truncated), FTE, ADJ ANN SAL. About 3,300 faculty rows, roughly 2,200 at UH Manoa. No 9- vs 11-month indicator. Lecturers and graduate assistants do not appear to be included (not confirmed)."
+        },
+        {
+          "name": "Honolulu Civil Beat: Hawaii State Salaries database",
+          "url": "https://www.civilbeat.org/data/hawaii-state-salaries/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "Embedded Caspio search app",
+          "latest_year": "FY2026 (July 1, 2025 to June 30, 2026); database updated 2026-02-04",
+          "years_available": "FY2011, 2012, 2013, 2016, 2018, 2020, 2022, 2024, 2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "Civil Beat Terms of Service linked in footer (not read); no download option seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Built from Uniform Information Practices Act requests to 19 agencies including UH. Per Civil Beat's December 2025 guide, search fields are department, sub-department, first/last name, job title, salary range start/end, fiscal year. Some UH salaries are given as ranges and others as exact figures depending on bargaining unit; which applies to faculty (UHPA) was not confirmed for the current year. UH graduate assistant names are redacted for FY2024-26. The landing page and guide were loaded; the Caspio form itself would not render in the fetch tools, so no test search was run."
+        }
+      ],
+      "notes": "Sources are ordered by usefulness rather than access level: the official PDF gives exact salary, FTE, title and division for all faculty but no names; Civil Beat gives names but possibly only salary ranges for union-represented faculty. The faculty union (UHPA, https://www.uhpa.org/salary-research/) posts UH-supplied salary data updated quarterly, but the public tables seen are aggregates (min/max/average/count by department, rank, type, campus and 9- or 11-month basis), not individual records, and the site has a member login."
+    }
+  ]
+}

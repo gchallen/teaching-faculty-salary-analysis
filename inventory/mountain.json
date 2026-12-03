@@ -1,0 +1,733 @@
+{
+  "states": [
+    {
+      "state": "CO",
+      "summary": "Salaries of public employees are open under the Colorado Open Records Act, but I found no state portal that lists university employees by name; disclosure is left to each institution. The CU system publishes a searchable database without names, CSU publishes a named report with an Excel download, and I found nothing from Mines."
+    },
+    {
+      "state": "UT",
+      "summary": "State law requires public entities, including the universities, to report compensation to the State Auditor's Transparent Utah site (transparent.utah.gov), which offers a per-entity, per-fiscal-year bulk download. University of Utah and Utah State University are both listed entities. Figures are amounts paid, with benefits included, not contract base salary."
+    },
+    {
+      "state": "AZ",
+      "summary": "No state portal covering the universities was found; the Board of Regents' annual Personnel Report is aggregate only. Named salary lists exist because news outlets obtain them each year by public records request: The State Press for ASU and Arizona Luminaria (earlier the Daily Wildcat) for the University of Arizona. ASU's library says the printed salary book is no longer published."
+    },
+    {
+      "state": "NM",
+      "summary": "Salaries are public under the Inspection of Public Records Act. UNM runs its own Sunshine Portal with a monthly-updated salary book that has a CSV download; NMSU has no online equivalent that I could find and points to a printed salary book in its library. Whether the state Sunshine Portal's employee listing covers universities was not verified (the page would not load)."
+    },
+    {
+      "state": "NV",
+      "summary": "Salaries are public records but neither the state nor NSHE publishes a named list that I could find. The only bulk source is Transparent Nevada, a think-tank site built from records requests, and its NSHE data stops at 2021. The Nevada Faculty Alliance obtains NSHE Workday salary records every year by records request but publishes only aggregates."
+    },
+    {
+      "state": "WY",
+      "summary": "The University of Wyoming budget office posts an annual 'Salary Information - Departmental Listing' PDF, but it lists department, title and salary without names. The state's own pay pages cover executive-branch agencies, not UW. Named data appears only on third-party sites or by Public Records Act request."
+    },
+    {
+      "state": "MT",
+      "summary": "Montana University System salaries are public, but the state's employee pay dashboard (employeepay.mt.gov) does not include the campuses, and MSU's library guide states there is no central posting for the system. Each campus handles it separately: UM posts an annual reappointment roster PDF for contract faculty and professionals, and MSU provides salaries on request by email."
+    },
+    {
+      "state": "ID",
+      "summary": "The State Controller's Transparent Idaho site lists current pay rates for all state employees including the four-year institutions, with a CSV export through OpenGov. It is a current snapshot of pay rates, with agency as the only organizational field. The universities do not appear to publish their own lists."
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "University of Colorado Boulder",
+      "state": "CO",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "CU Salary Database",
+          "url": "https://www.cu.edu/budget/cu-salary-database",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML table (100 rows per page)",
+          "latest_year": "FY 2025-26 (last updated 2026-04-01)",
+          "years_available": "current fiscal year only",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen on the page; site footer links to general cu.edu Terms of Service (not read)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No names: each row has a roster ID instead. Columns: campus, dept group, dept group detail, dept name, roster ID, job title, job family, full-time %, total (annual base salary), empl record. Covers all four campuses, 31,415 records in 315 pages for 'All Campuses'; campus dropdown allows Boulder only. No export button seen. Base salary only; allowances and contractual additions excluded."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Colorado)",
+          "url": "https://www.openthebooks.com/colorado-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists University of Colorado Boulder, Anschutz, Colorado Springs, Denver and CU System Administration. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. This is the only place I found CU pay attached to names."
+        }
+      ],
+      "notes": "The official database is usable for title-level comparison (job title, department, FTE and base salary are all present) but cannot be linked to named individuals. I found no news outlet publishing a named CU Boulder list. A CORA request would be needed for names from the university itself."
+    },
+    {
+      "institution": "Colorado State",
+      "state": "CO",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "CSU Compensation Report (Institutional Research, Planning and Effectiveness)",
+          "url": "https://www.ir.colostate.edu/compensation-report/",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "Excel download link; embedded Power BI table",
+          "latest_year": "2026 (last updated 2026-11-11)",
+          "years_available": "current snapshot only, typically updated in the first week of each month",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns: unit name, department, last name, first initial (not full first name), job profile, contract (e.g. 9-Month), appointment type, FTE, annual salary. Page states annual salary is the product of the individual's annual salary and FTE; interns, graduate assistants and student employees are excluded; some amounts may reflect anomalies from the Workday transition. I saw the Download (Excel) link but did not click it. accountability.colostate.edu/compensation-report redirects here."
+        },
+        {
+          "name": "Coloradoan 'Data Central' CSU salary database",
+          "url": "https://www.coloradoan.com/story/news/trusting-news/2020/02/03/colorado-state-university-salary-why-coloradoan-published-data-csu/4648315002/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "unknown",
+          "latest_year": "unknown (published February 2020)",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown; Coloradoan is paywalled",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Known only from a Colorado FOIC post dated 2020-02-04 describing its publication; I did not open the Coloradoan page or the database, and it is superseded by CSU's own report."
+        }
+      ],
+      "notes": "Historically CSU released salaries only as a printed report in the library and refused a digital copy (CFOIC coverage, 2015); the current online report with Excel download is a change from that."
+    },
+    {
+      "institution": "Colorado School of Mines",
+      "state": "CO",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OpenTheBooks state employee salary search (Colorado)",
+          "url": "https://www.openthebooks.com/colorado-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists Colorado School of Mines. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. I did not run a Mines search, so the years actually present for Mines are unverified."
+        }
+      ],
+      "notes": "No institutional salary publication and no news database found; Mines HR pages only describe pay-equity record keeping. A CORA request to Mines is the likely route for a complete, current file with department and FTE."
+    },
+    {
+      "institution": "University of Utah",
+      "state": "UT",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Transparent Utah Entity Compensation Downloader",
+          "url": "https://transparent.utah.gov/entities/compensation-downloader",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV, Excel, HTML, JSON (large entities delivered as zipped CSV/JSON)",
+          "latest_year": "unknown (not checked for this entity)",
+          "years_available": "unknown for this entity; Utah State University's dropdown showed FY2021-FY2027",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "Footer on the legacy site says data may be used under CC BY 4.0; data described as raw, unaudited, unconsolidated",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Pick the entity and one fiscal year, then export. Amounts are compensation actually paid in the fiscal year (not a base rate) and the site's disclaimers say totals include employer-paid benefits, so base salary must be derived. The published schema has employee name, an optional title, optional org1-org10 hierarchy (org1 can serve as department) and hourly_rate; whether this entity fills title and org levels was not checked because no file was downloaded. No FTE or appointment-length field. University of Utah is named on the downloader's list of large entities; I did not open its fiscal-year dropdown. The university's figures may include hospital and clinical staff."
+        }
+      ],
+      "notes": "No institution-published list found or needed; the state site is the standard route. old.transparent.utah.gov/entity_comp.php is the same tool on the legacy site."
+    },
+    {
+      "institution": "Utah State",
+      "state": "UT",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Transparent Utah Entity Compensation Downloader",
+          "url": "https://transparent.utah.gov/entities/compensation-downloader",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV, Excel, HTML, JSON (large entities delivered as zipped CSV/JSON)",
+          "latest_year": "2027 listed in the fiscal-year dropdown (FY2027 would be partial at best); 2026 is the latest complete year listed",
+          "years_available": "FY2021-FY2027 in the dropdown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "Footer on the legacy site says data may be used under CC BY 4.0; data described as raw, unaudited, unconsolidated",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Pick the entity and one fiscal year, then export. Amounts are compensation actually paid in the fiscal year (not a base rate) and the site's disclaimers say totals include employer-paid benefits, so base salary must be derived. The published schema has employee name, an optional title, optional org1-org10 hierarchy (org1 can serve as department) and hourly_rate; whether this entity fills title and org levels was not checked because no file was downloaded. No FTE or appointment-length field. I selected Utah State University and read the fiscal-year dropdown but did not submit or download."
+        }
+      ],
+      "notes": "No institution-published list found."
+    },
+    {
+      "institution": "University of Arizona",
+      "state": "AZ",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Arizona Luminaria University of Arizona searchable salary database",
+          "url": "https://azluminaria.org/2025/11/21/university-of-arizona-searchable-salary-database-for-2023-2024/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "Embedded Flourish table (public.flourish.studio, visualisation 16806493)",
+          "latest_year": "FY2026 (collected October 2025)",
+          "years_available": "FY2019-FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "Article is CC BY-ND 4.0 with conditions that prohibit wholesale or automated republication; no separate terms stated for the data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Obtained from the university by public records request. Name, title, primary department only, FTE, annual salary; hourly rate and full-FTE salary in later years; hire date in some years. No download link stated on the page. FY2021 figures reflect the furlough. URL slug says 2023-2024 but the page covers through FY2026."
+        },
+        {
+          "name": "Daily Wildcat annual UA salary database",
+          "url": "https://lib.arizona.edu/find/ua-info",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "Google Sheets linked from articles (per a third-party GitHub project)",
+          "latest_year": "2019-20",
+          "years_available": "2016-17 through 2019-20 online; earlier years reported to exist",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Stale. The UA Libraries page (loaded) lists Daily Wildcat databases for 2016-17, 2017-18 and 2018-19 and says they include names, titles, departments, colleges, FTE and percent state funding; search results show a 2019-20 edition. I did not open the Wildcat articles or sheets. A third-party app (github.com/astrochun/uarizona-salary-app, MIT) repackages FY2011-12 through FY2019-20 from the same source."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Arizona)",
+          "url": "https://www.openthebooks.com/arizona-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists University of Arizona (Tucson). Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. Year filter here starts at 2016."
+        }
+      ],
+      "notes": "No institution- or state-published named list found. A current file with all fields would come from a public records request to the university, which is how both news outlets get it."
+    },
+    {
+      "institution": "Arizona State",
+      "state": "AZ",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "The State Press ASU Salary Database",
+          "url": "https://www.statepress.com/article/2025/11/salary-database-2024",
+          "publisher": "news",
+          "access": "bulk_download",
+          "format": "Static JSON file per year behind a search app (thestatepress.github.io/SalaryList/, public GitHub repo TheStatePress/SalaryList)",
+          "latest_year": "2024 in the latest article (published 2025-11-23, revised file 2025-12-20); the repo also holds a 2025 file pushed 2026-09-22, which I did not open",
+          "years_available": "2012-2025 (one JSON per year in the repo's data-json folder)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "No license on the repository and no terms on the article; corrections go to the paper by form or email",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Obtained from ASU each year as a public record. Record keys: firstName, lastName, jobDescription, departmentDescription, salary (the 2024 file is about 4.4 MB, over 19,500 employees). No FTE or appointment length, and the salary basis is not defined, so part-time and 9-month appointments cannot be normalized; graduate assistants are included. I read only the first bytes of the 2024 file to see the keys. Not an official bulk download: it is the data file the search app loads, so treat reuse as unlicensed."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Arizona)",
+          "url": "https://www.openthebooks.com/arizona-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists Arizona State University. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. Year filter here starts at 2016."
+        }
+      ],
+      "notes": "ASU's library FAQ says the printed salary book is no longer published and points to The State Press and to an Arizona Republic database (2018 data free, 2019 subscribers only). No institution-published online list found."
+    },
+    {
+      "institution": "University of New Mexico",
+      "state": "NM",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "UNM Sunshine Portal Salary Book",
+          "url": "https://sunshine.unm.edu/salary-book/salary-by-employee-name.html",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "HTML table with 'Download as CSV' button; the table loads from a single JSON file (/cache/salary-book.json, about 1.1 MB)",
+          "latest_year": "2026 (salary data last updated 2026-11-06)",
+          "years_available": "current snapshot only; described as updated monthly",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen on the salary pages; footer links to general UNM legal page (not read)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns: name, job title, department, salary grade, salary type, annual salary, and 'Appt' (meaning not checked: may be appointment percent or term, which would answer FTE or months). Base salaries only per earlier reporting. Also offers by-job-title and search views. I confirmed the CSV button and the JSON endpoint by headers only and did not download. Likely includes Health Sciences Center employees."
+        }
+      ],
+      "notes": "Best-documented official source in the region alongside CSU."
+    },
+    {
+      "institution": "New Mexico State",
+      "state": "NM",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OpenTheBooks state employee salary search (New Mexico)",
+          "url": "https://www.openthebooks.com/new-mexico-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists New Mexico State University. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. I did not run an NMSU search, so the years actually present are unverified."
+        },
+        {
+          "name": "NMSU Salary Book ('Budget Estimate [Salaries]'), print only; otherwise IPRA request",
+          "url": "https://nmsu.libanswers.com/circ/faq/43915",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Paper",
+          "latest_year": "unknown (FAQ last updated 2021-07-01)",
+          "years_available": "unknown; earlier years in Government Documents and University Archives",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Library use only (2-hour) for the service-desk copy",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "The library FAQ says paper copies of the most recent Salary Book are held at Zuhl and Branson libraries. I found no online version, so an electronic copy would need an Inspection of Public Records Act request to NMSU."
+        }
+      ],
+      "notes": "No online institutional salary list found, unlike UNM. NMSU HR pages carry salary tables and guidelines only."
+    },
+    {
+      "institution": "UNLV",
+      "state": "NV",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Transparent Nevada",
+          "url": "https://transparentnevada.com/salaries/university-nevada-las-vegas/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year; HTML table",
+          "latest_year": "2021",
+          "years_available": "2009-2019 and 2021 (no 2020)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen on the page (footer links to Privacy and Disclaimer pages, not read)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Stale: latest year is 2021 (5,729 records); the 2023 and 2024 URLs load but return no records. Run by Nevada Policy Research Institute from records requests. Columns: name, job title, department/employer, base pay, overtime, other pay, total benefits, total pay, total pay & benefits, notes. The department/employer column is the institution, not an academic department. Calendar-year actual pay, so part-year employees appear with partial amounts."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Nevada)",
+          "url": "https://www.openthebooks.com/nevada-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists University of Nevada, Las Vegas and Nevada System of Higher Education. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. May be the only online source with post-2021 data, but I did not run a search to confirm."
+        }
+      ],
+      "notes": "bulk_download applies only to data through 2021. For current data the route is a public records request to NSHE; the Nevada Faculty Alliance reports getting NSHE Workday salary records this way every year (data as of 2024-10-31 in its December 2024 report) but publishes only averages by rank and institution plus top-100 PDFs. No institution- or NSHE-published named list found."
+    },
+    {
+      "institution": "University of Nevada Reno",
+      "state": "NV",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Transparent Nevada",
+          "url": "https://transparentnevada.com/salaries/university-nevada-reno/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV per year; HTML table",
+          "latest_year": "2021",
+          "years_available": "2009-2019 and 2021 (no 2020)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen on the page (footer links to Privacy and Disclaimer pages, not read)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Stale: latest year is 2021 (4,957 records); the 2023 and 2024 URLs load but return no records. Run by Nevada Policy Research Institute from records requests. Columns: name, job title, department/employer, base pay, overtime, other pay, total benefits, total pay, total pay & benefits, notes. The department/employer column is the institution, not an academic department. Calendar-year actual pay, so part-year employees appear with partial amounts."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Nevada)",
+          "url": "https://www.openthebooks.com/nevada-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists University of Nevada, Reno and Nevada System of Higher Education. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. May be the only online source with post-2021 data, but I did not run a search to confirm."
+        }
+      ],
+      "notes": "bulk_download applies only to data through 2021. For current data the route is a public records request to NSHE; the Nevada Faculty Alliance reports getting NSHE Workday salary records this way every year (data as of 2024-10-31 in its December 2024 report) but publishes only averages by rank and institution plus top-100 PDFs. No institution- or NSHE-published named list found."
+    },
+    {
+      "institution": "University of Wyoming",
+      "state": "WY",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "UW Budget Office 'Salary Information - Departmental Listing' (Alpha Book)",
+          "url": "https://www.uwyo.edu/budget-finance/budget-and-institutional-planning/budget-office/operating-budget/index.html",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text-based)",
+          "latest_year": "FY2027 (projected listing linked from the operating budget page)",
+          "years_available": "FY2019-FY2027 (FY2025-FY2027 on the operating budget page, FY2019-FY2024 on the budget and salary archive page)",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No names. I opened the FY2024 file (51 pages): columns are department, title and scheduled salary, with a total per department. Described as covering salaried employees. The FY2025-FY2027 links were seen on the page but not opened, so I am assuming the same layout. Archive: .../operating-budget/budget-and-salary-archive.html. Print copies back to 1990 are in Coe Library."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Wyoming)",
+          "url": "https://www.openthebooks.com/wyoming-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists University of Wyoming (shown with its own source attribution). Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length. Only place I found UW pay attached to names; year filter 2017-2025."
+        }
+      ],
+      "notes": "The official PDFs support title-by-department comparison but not named individuals, FTE or appointment length. A Wyoming Public Records Act request to UW would be needed for a named file."
+    },
+    {
+      "institution": "University of Montana",
+      "state": "MT",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "UM Annual Reappointment Roster ('Faculty Admin Contract Professionals FY27 Wages')",
+          "url": "https://www.umt.edu/human-resources/payroll/procedures-and-resources.php",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text-based, 24 pages)",
+          "latest_year": "FY2027 (salaries as of July 1, 2026; file dated 2026-10-02)",
+          "years_available": "current year only on the page; the FY24 and FY25 files that search engines still index now return 404",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns: employee type (F faculty or P/A professional/administrative), name, title/rank, department, base salary (stated on a 1.0 FTE basis unless noted), FTE, date. Covers employees on MUS contracts only; classified staff and probably adjunct or temporary instructors are not included. File name contains 'draft'. Direct file: /human-resources/payroll/fy-26-um-msla-annual-reappointment-roster-for-fy27-final-web-version-draft-100226.pdf. I opened it to read the header and removed my copy."
+        },
+        {
+          "name": "OpenTheBooks state employee salary search (Montana)",
+          "url": "https://www.openthebooks.com/montana-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists University of Montana, Missoula. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length."
+        }
+      ],
+      "notes": "The state employee pay dashboard (employeepay.mt.gov, Tableau) does not list UM: its department filter ends with state agencies and the Commissioner of Higher Education office."
+    },
+    {
+      "institution": "Montana State",
+      "state": "MT",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OpenTheBooks state employee salary search (Montana)",
+          "url": "https://www.openthebooks.com/montana-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 (per year filter; coverage for this employer in each year not checked)",
+          "years_available": "2017-2025 per year filter",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "Site links to its own Terms & Conditions (not read); no download or export offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Employer filter lists Montana State University, Bozeman. Columns: year, employer, name, title, annual wages, source. Results capped at the top 10,000 rows per query, so a full pull means many filtered searches. No department, FTE, or appointment length."
+        },
+        {
+          "name": "MSU University Data & Analytics salary information request",
+          "url": "https://www.montana.edu/data/facultystaff/salaryinfo.html",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "Email request",
+          "latest_year": "n/a",
+          "years_available": "n/a",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Benchmark dashboards on the same page require MSU NetID",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Page says name, position title, dates and duration of employment and salary are public and available on request by email to the data office, for a named person or a group such as a department or job title. Nothing individual-level is posted. The MSU Library guide (guides.lib.montana.edu/salaries, updated 2026-07-09) confirms there is no central posting for the university system."
+        }
+      ],
+      "notes": "No published named list from MSU, the state dashboard excludes MSU, and no news database found. A request to the data office is the route for a complete file."
+    },
+    {
+      "institution": "University of Idaho",
+      "state": "ID",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Transparent Idaho Workforce & Salary: Pay Rates report (OpenGov)",
+          "url": "https://transparent.idaho.gov/workforce-salary",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV export from OpenGov report; HTML table",
+          "latest_year": "2026 (current snapshot, data updated 2026-11-16)",
+          "years_available": "current snapshot only; no archive of prior years seen",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "The 'Access Detailed Report Here' link opens idaho.opengov.com with an Export CSV button. The default saved view filters OUT Boise State University, University of Idaho and Idaho State University; they are values of the Agency field and the filter chips must be removed to include University of Idaho (I saw the filter chips but did not remove them or export). Columns: employee name, job title, agency, pay rate, pay basis (annual/hourly/daily), full-time/part-time flag, appointment type (classified/non-classified), work county, date of load. No department within the university, no numeric FTE, no 9- vs 12-month indicator. Pay rate is a rate, not earnings."
+        }
+      ],
+      "notes": "No institution-published named list found. News coverage (Idaho Ed News) uses Transparent Idaho as its source."
+    },
+    {
+      "institution": "Boise State",
+      "state": "ID",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Transparent Idaho Workforce & Salary: Pay Rates report (OpenGov)",
+          "url": "https://transparent.idaho.gov/workforce-salary",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV export from OpenGov report; HTML table",
+          "latest_year": "2026 (current snapshot, data updated 2026-11-16)",
+          "years_available": "current snapshot only; no archive of prior years seen",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "The 'Access Detailed Report Here' link opens idaho.opengov.com with an Export CSV button. The default saved view filters OUT Boise State University, University of Idaho and Idaho State University; they are values of the Agency field and the filter chips must be removed to include Boise State University (I saw the filter chips but did not remove them or export). Columns: employee name, job title, agency, pay rate, pay basis (annual/hourly/daily), full-time/part-time flag, appointment type (classified/non-classified), work county, date of load. No department within the university, no numeric FTE, no 9- vs 12-month indicator. Pay rate is a rate, not earnings."
+        }
+      ],
+      "notes": "No institution-published named list found. Coaches and other high earners appear in the state data regardless of funding source, per news coverage."
+    }
+  ]
+}

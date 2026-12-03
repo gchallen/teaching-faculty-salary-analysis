@@ -1,0 +1,682 @@
+{
+  "states": [
+    {
+      "state": "MO",
+      "summary": "Missouri's Sunshine Law makes public employee names, positions, and pay open. The state's Missouri Accountability Portal covers state agency payroll, and I could not confirm from the page that it includes the University of Missouri. The UM System instead publishes its own annual salary report covering all four campuses, archived in the MOspace repository."
+    },
+    {
+      "state": "KS",
+      "summary": "The Kansas Department of Administration's KanView portal publishes employee compensation for all state agencies, and the six Regents universities (including KU, KU Medical Center, and Kansas State) appear in its agency list. Data is total gross pay by employee name and job title, downloadable by fiscal year. KanView excludes positions made confidential by the Kansas Open Records Act; the Kansas Policy Institute's mirror says pay from privately raised funds (for example coaches) is not included."
+    },
+    {
+      "state": "NE",
+      "summary": "The University of Nebraska system publishes its own salary information each year on nebraska.edu: a system-wide 'Budgeted Employees as of July 1' spreadsheet and per-campus Budget by Department volumes. It covers only employees on a permanently budgeted salary line paid through university payroll. No state portal was needed or checked."
+    },
+    {
+      "state": "ND",
+      "summary": "North Dakota OMB's transparency portal has an Employee Compensation dashboard that covers state agencies and the University System campuses. It shows monthly payroll amounts by agency, account, and position description and number, with no employee names. Named salary lists for NDSU and UND were not found online; UND's library says the annual budget (which serves as its salary book) is available in print only."
+    },
+    {
+      "state": "SD",
+      "summary": "South Dakota's Open SD site has a salary lookup tied to the central payroll system, and Board of Regents employees are in it. It works one person at a time: a last name is required, and the page frames each lookup as a written request under ARSD 55:09:02:01. No download or agency listing was found, so a full list for a campus would need a records request to the Board of Regents or the Bureau of Human Resources and Administration."
+    },
+    {
+      "state": "OK",
+      "summary": "Oklahoma's OMES publishes monthly state payroll files on data.ok.gov, and higher education institutions including the University of Oklahoma and Oklahoma State University are in them. The files give agency, last name, initials, hours, amount, and pay account per check, with no job title or department. Neither university was found to publish its own named salary list."
+    },
+    {
+      "state": "AR",
+      "summary": "Arkansas's state transparency portal has downloadable employee salaries, but its agency list contains no universities (only the Department of Higher Education). Under Arkansas Code 25-1-118 the Fayetteville campus posts its annual operating budget, with named budgeted salaries, on its own BudgetUA site. That site covers the unrestricted budget only, so grant-funded pay is absent."
+    },
+    {
+      "state": "LA",
+      "summary": "Louisiana Checkbook's State Employee Payroll database (Act 1 of the 2018 Second Extraordinary Session) lists the bodies it covers; that list includes the Board of Regents and the University of Louisiana System board but not LSU. The Board of Regents collects employee salary data (EMPSAL) for its own analysis and does not publish individual records. No current public named salary list for LSU was found, leaving a public records request to LSU."
+    },
+    {
+      "state": "TX",
+      "summary": "Texas has no state-level route for universities. The Texas Tribune's Government Salaries Explorer is still maintained (data updated Oct. 1, 2026, with a CSV download) but since May 2020 has covered only state agencies from Comptroller records, and it says it no longer publishes university salaries. The best present-day route is Texas College Salaries, a volunteer site that files Texas Public Information Act requests with each institution two to three times a year and posts the result with a bulk CSV; otherwise a PIA request to the institution. No institution in scope was found to publish its own named salary list."
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "University of Missouri (Columbia)",
+      "state": "MO",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "University of Missouri System Annual Salary Report (MOspace collection)",
+          "url": "https://mospace.umsystem.edu/handle/10355/43679",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text layer; 370 pages for 2025-26)",
+          "latest_year": "2025-2026",
+          "years_available": "2013-2014 to 2025-2026 for all campuses (older reports back to 1991 are Kansas City campus only)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (the repository item has a standard deposit license file, not read)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One PDF covers Columbia, Kansas City, Rolla (Missouri S&T), and St. Louis, with a Business Unit column to separate campuses. Columns: Name, W-2 Box 5 (prior calendar year gross), Business Unit, Department, Job Title, Salary Rate. Salary Rate is an hourly rate for hourly staff and an annual rate otherwise. Harvested by the library from the UM System institutional research site. The repository web page returns 403 to simple fetchers; the DSpace REST API at mospace.umsystem.edu/server/api loads."
+        },
+        {
+          "name": "St. Louis Post-Dispatch Public Pay (2026 edition), University of Missouri-Columbia",
+          "url": "https://graphics.stltoday.com/apps/payrolls/salaries_2026/117/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 calendar year",
+          "years_available": "annual editions since 2016",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen on the database pages; stltoday.com copyright notice, subscription prompts",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Obtained by Sunshine Law request; pay is W-2 Box 5 gross for calendar 2025, data received February 2026. Full-time status and hire date not provided for this agency. Browsable by department, no download."
+        }
+      ],
+      "notes": "The official PDF is complete and has a text layer, so it is close to bulk despite the format. No spreadsheet version was found."
+    },
+    {
+      "institution": "Missouri University of Science and Technology",
+      "state": "MO",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "University of Missouri System Annual Salary Report (MOspace collection)",
+          "url": "https://mospace.umsystem.edu/handle/10355/43679",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text layer; 370 pages for 2025-26)",
+          "latest_year": "2025-2026",
+          "years_available": "2013-2014 to 2025-2026 for all campuses (older reports back to 1991 are Kansas City campus only)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (the repository item has a standard deposit license file, not read)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One PDF covers Columbia, Kansas City, Rolla (Missouri S&T), and St. Louis, with a Business Unit column to separate campuses. Columns: Name, W-2 Box 5 (prior calendar year gross), Business Unit, Department, Job Title, Salary Rate. Salary Rate is an hourly rate for hourly staff and an annual rate otherwise. Harvested by the library from the UM System institutional research site. The repository web page returns 403 to simple fetchers; the DSpace REST API at mospace.umsystem.edu/server/api loads."
+        },
+        {
+          "name": "St. Louis Post-Dispatch Public Pay (2026 edition), Missouri University of Science and Technology",
+          "url": "https://graphics.stltoday.com/apps/payrolls/salaries_2026/120/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025 calendar year",
+          "years_available": "annual editions since 2016",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen on the database pages; stltoday.com copyright notice, subscription prompts",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Obtained by Sunshine Law request; pay is W-2 Box 5 gross for calendar 2025, data received February 2026. Full-time status and hire date not provided for this agency. Browsable by department, no download. Agency appears in the 2026 agency list; its page was not opened."
+        }
+      ],
+      "notes": "Covered by the same UM System report (Rolla business unit)."
+    },
+    {
+      "institution": "University of Kansas",
+      "state": "KS",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "KanView Employee Compensation and Data Download Center",
+          "url": "https://kanview.ks.gov/DataDownload.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "delimited file export per fiscal year; HTML drill-down by agency or job title",
+          "latest_year": "FY2026",
+          "years_available": "FY2012 to FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "Terms of Use link in footer, not read",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Download includes agency number and name, employee name, job title, total gross pay, and overtime pay (pay rate and frequency instead for years before FY2015). No department within the university. Agency list includes University of Kansas, Univ of KS Medical Center, and Kansas State University. Positions confidential under KORA are excluded. The download form was seen but not submitted."
+        },
+        {
+          "name": "Kansas Open Gov: Payroll, All State Employees",
+          "url": "https://kansasopengov.org/databank/payroll-all-state-employees/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV; HTML table",
+          "latest_year": "2025 (per download file name)",
+          "years_available": "2021 to 2025 in the download file name; table rows shown were 2020",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "Kansas Policy Institute copyright; 'Permission for non-commercial use is granted upon request'",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Mirror of state payroll records by the Kansas Policy Institute, updated June 5, 2026. Says university coaches and others paid with privately raised funds are excluded. Prefer KanView."
+        }
+      ],
+      "notes": "Lawrence campus and KU Medical Center are separate agencies in KanView. No department field, and gross pay rather than contract salary."
+    },
+    {
+      "institution": "Kansas State University",
+      "state": "KS",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "KanView Employee Compensation and Data Download Center",
+          "url": "https://kanview.ks.gov/DataDownload.aspx",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "delimited file export per fiscal year; HTML drill-down by agency or job title",
+          "latest_year": "FY2026",
+          "years_available": "FY2012 to FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "Terms of Use link in footer, not read",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Download includes agency number and name, employee name, job title, total gross pay, and overtime pay (pay rate and frequency instead for years before FY2015). No department within the university. Agency list includes University of Kansas, Univ of KS Medical Center, and Kansas State University. Positions confidential under KORA are excluded. The download form was seen but not submitted."
+        },
+        {
+          "name": "Kansas Open Gov: Payroll, All State Employees",
+          "url": "https://kansasopengov.org/databank/payroll-all-state-employees/",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV; HTML table",
+          "latest_year": "2025 (per download file name)",
+          "years_available": "2021 to 2025 in the download file name; table rows shown were 2020",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "Kansas Policy Institute copyright; 'Permission for non-commercial use is granted upon request'",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Mirror of state payroll records by the Kansas Policy Institute, updated June 5, 2026. Says university coaches and others paid with privately raised funds are excluded. Prefer KanView."
+        }
+      ],
+      "notes": "No department field, and gross pay rather than contract salary."
+    },
+    {
+      "institution": "University of Nebraska-Lincoln",
+      "state": "NE",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "University of Nebraska Budgeted Employees as of July 1",
+          "url": "https://nebraska.edu/offices/business-finance/budget-and-planning/budgeted-employees-as-of-july-1",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "XLSX",
+          "latest_year": "2026-2027",
+          "years_available": "2023-2024 to 2026-2027 seen on the archive page as annual files; PDF personnel rosters reported back to 2010-2011",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen; page says it is 'available for any member of the public to inspect'",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One system-wide spreadsheet (about 0.8 MB) covering all campuses; file existence confirmed, contents not opened, so columns are unverified. Older roster PDFs reportedly list employee, job title, FTE, and salary by cost object. Budgeted salaries as of July 1, limited to employees on a permanently budgeted salary line paid through university payroll, so temporary and many part-time instructors are likely missing. Archive at https://nebraska.edu/offices/business-finance/budget-and-planning/archive also has per-campus Budget by Department volumes (Volume 1 is UNL)."
+        }
+      ],
+      "notes": "Spreadsheet is system-wide; UNL rows will need to be separated from the other campuses. Columns not verified."
+    },
+    {
+      "institution": "North Dakota State University",
+      "state": "ND",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "North Dakota OMB Employee Compensation Dashboard",
+          "url": "https://www.omb.nd.gov/financial-transparency/dashboards/employee-compensation-dashboard",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "Cognos dashboard (HTML table)",
+          "latest_year": "state FY2027 (transactions through October 2026)",
+          "years_available": "state FY2018 to FY2027",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names. Rows are monthly payroll transactions by agency, date, account (for example Salaries - Faculty), and position description with position number, so a position can be followed across months but not tied to a person. Agency filter is documented as covering state agencies and universities; I saw the dashboard load but did not filter to NDSU or UND. The portal's separate Mass Download is described as checkbook data and was not confirmed to include payroll."
+        }
+      ],
+      "notes": "No source with employee names was found. The state dashboard gives position-level pay without names or departments. A named list would need an open records request to NDSU or the University System; no request page was verified. OpenPayrolls (third party) appeared in search results with named NDSU records but its pages were blocked by a bot check."
+    },
+    {
+      "institution": "University of North Dakota",
+      "state": "ND",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "North Dakota OMB Employee Compensation Dashboard",
+          "url": "https://www.omb.nd.gov/financial-transparency/dashboards/employee-compensation-dashboard",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "Cognos dashboard (HTML table)",
+          "latest_year": "state FY2027 (transactions through October 2026)",
+          "years_available": "state FY2018 to FY2027",
+          "fields": {
+            "name": "no",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "No employee names. Rows are monthly payroll transactions by agency, date, account (for example Salaries - Faculty), and position description with position number, so a position can be followed across months but not tied to a person. Agency filter is documented as covering state agencies and universities; I saw the dashboard load but did not filter to NDSU or UND. The portal's separate Mass Download is described as checkbook data and was not confirmed to include payroll."
+        },
+        {
+          "name": "UND Annual Budget (print), Chester Fritz Library",
+          "url": "https://libguides.und.edu/nonprofits/UND",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "print volume",
+          "latest_year": "unknown",
+          "years_available": "current year at Access Services; all years in Special Collections",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "in-person or phone access only",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Library guide lists this under 'UND and ND Salary Data' and offers to answer questions by phone. Not online; contents not seen."
+        }
+      ],
+      "notes": "No online source with employee names was found. The state dashboard gives position-level pay without names or departments. OpenPayrolls appeared in search results with named UND records but its pages were blocked by a bot check."
+    },
+    {
+      "institution": "South Dakota State University",
+      "state": "SD",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Open SD State Employee Salary Lookup",
+          "url": "https://open.sd.gov/employees.aspx",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML form and table",
+          "latest_year": "current (live payroll system)",
+          "years_available": "current employees, with an option to show inactive employees",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "Each lookup is framed as a written request for one individual's name, classification, and salary under ARSD 55:09:02:01; no download offered",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "One test search confirmed Board of Regents employees are included. Result columns: position number, last name, first name, MI, agency, title, salary/wage, pay basis (hourly or annual). Agency shows only the Board of Regents, with no campus or department, and a last name is required, so the list cannot be enumerated for SDSU."
+        }
+      ],
+      "notes": "Lookup is name-by-name only and does not identify campus or department, so it can verify individuals but not produce a faculty list. A full list would need a records request; no request page was verified. OpenPayrolls appeared in search results for South Dakota but was blocked by a bot check."
+    },
+    {
+      "institution": "University of Oklahoma",
+      "state": "OK",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State of Oklahoma Payroll (data.ok.gov)",
+          "url": "https://data.ok.gov/dataset/state-of-oklahoma-payroll-fiscal-year-2026",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV (monthly files) and CKAN datastore API",
+          "latest_year": "FY2027",
+          "years_available": "calendar 2010 to 2020, then FY2021 to FY2027",
+          "fields": {
+            "name": "yes",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "'No License Provided'; none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Confirmed through the datastore API that the University of Oklahoma, the OU Health Sciences Center, and Oklahoma State University are agencies in the file. Columns: report date, agency number and name, last name, first initial, middle initial, hours, amount, check date, account, account description. No job title or department, and only initials for first names, so rank cannot be identified without joining to another source such as a campus directory. One row per payment per account; amounts are paid amounts and can include overtime, longevity, or terminal pay. Updated monthly."
+        }
+      ],
+      "notes": "Bulk data exists but lacks title and department, which limits it for comparing teaching-track pay. OU's Organizational Budget Detail PDFs appeared in search results as unit-level totals, not named salaries. An Oklahoma Watch university salary database (FY2019) appeared in search results but its host no longer resolves."
+    },
+    {
+      "institution": "Oklahoma State University",
+      "state": "OK",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State of Oklahoma Payroll (data.ok.gov)",
+          "url": "https://data.ok.gov/dataset/state-of-oklahoma-payroll-fiscal-year-2026",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV (monthly files) and CKAN datastore API",
+          "latest_year": "FY2027",
+          "years_available": "calendar 2010 to 2020, then FY2021 to FY2027",
+          "fields": {
+            "name": "yes",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "'No License Provided'; none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Confirmed through the datastore API that the University of Oklahoma, the OU Health Sciences Center, and Oklahoma State University are agencies in the file. Columns: report date, agency number and name, last name, first initial, middle initial, hours, amount, check date, account, account description. No job title or department, and only initials for first names, so rank cannot be identified without joining to another source such as a campus directory. One row per payment per account; amounts are paid amounts and can include overtime, longevity, or terminal pay. Updated monthly."
+        }
+      ],
+      "notes": "Bulk data exists but lacks title and department. No OSU-published named salary list was found."
+    },
+    {
+      "institution": "University of Arkansas",
+      "state": "AR",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "BudgetUA Online",
+          "url": "https://budgetua.uark.edu/Budget.aspx",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search results; annual Budget Book PDF",
+          "latest_year": "FY2027",
+          "years_available": "FY2013 to FY2027",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, college/unit or cost center, and budget item or employee name; the site describes results as name, position title, total salary, and funding source. A full 'FY2027 Budget Book - UAF' PDF is also linked, which may be the faster route to the whole list (not opened). Static snapshot of the approved unrestricted operating budget for the Fayetteville campus only: grant-funded (restricted) pay and mid-year changes are not included. Page header says 'Data Updated as of: 2023-08-31' even though FY2027 is selectable. The site's TLS certificate was rejected by one fetch tool but loaded with curl."
+        },
+        {
+          "name": "Arkansas Democrat-Gazette Right2Know: Public College and University Salaries",
+          "url": "https://www.arkansasonline.com/right2know/collegesdb/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "about 2019-2020",
+          "years_available": "single snapshot",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown; page blocked automated access",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Returned 403 to both fetch methods. Search snippet says data was largely requested in late 2019, UA-Fayetteville updated later, and only salaries above $40,530 are shown. Stale."
+        }
+      ],
+      "notes": "The state transparency portal (transparency.arkansas.gov) offers CSV and Excel salary exports but its 120 agencies include no universities. The Budget Book PDF linked from BudgetUA may raise this to pdf access if it lists individuals; not opened."
+    },
+    {
+      "institution": "Louisiana State University",
+      "state": "LA",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "LSU Public Records Request (Office of General Counsel)",
+          "url": "https://lsu.edu/general-counsel/public-records-request.php",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "on request",
+          "latest_year": "n/a",
+          "years_available": "n/a",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "n/a",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "No public named salary list found, so this is the route. Page seen in search results only."
+        },
+        {
+          "name": "LSU Digital Commons: Salaries of Louisiana State University Employees",
+          "url": "https://repository.lsu.edu/employeesalaries/",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "unknown",
+          "latest_year": "unknown",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "University Archives series page exists but showed no items when loaded; may be empty or hold only archival volumes. Not usable as found."
+        }
+      ],
+      "notes": "Louisiana Checkbook's payroll database does not list LSU among covered bodies. The Reveille's faculty salary database covered FY2012 only (search result). OpenPayrolls appeared in search results with named LSU records for 2025 and 2026 but was blocked by a bot check."
+    },
+    {
+      "institution": "University of Texas at Austin",
+      "state": "TX",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Texas College Salaries",
+          "url": "https://texascollegesalaries.com/institution/17",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV (single statewide export on Google Drive, 22.5 MB); HTML search and department pages",
+          "latest_year": "2026 (institution data dated 3/30/2026)",
+          "years_available": "current snapshot; site also has a 'Historic Data' section (not examined)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; FAQ invites raw data download and says the site does not sell data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Volunteer-run since 2020; all data from Texas Public Information Act requests, refreshed two to three times a year (site last updated 06/08/2026; new requests filed 11/14/2026, expected early December). Raw export 'TCS Export 05_25_2026.csv' linked from https://texascollegesalaries.com/faq at https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF. About 19,389 employees listed for this institution. Base salary only. Reports full-time or part-time (40 hours or not) but not FTE. The site warns that institutions calculate annual salary inconsistently and some report 9-month faculty as if paid for 12 months. Student workers excluded. People with multiple appointments appear as separate rows. Site also carries gender and race fields."
+        }
+      ],
+      "notes": "No institution-published named salary list was found. The Texas Tribune explorer dropped universities in May 2020. A Public Information Act request to UT Austin is the official route and is how Texas College Salaries gets its data."
+    },
+    {
+      "institution": "Texas A&M University",
+      "state": "TX",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Texas College Salaries",
+          "url": "https://texascollegesalaries.com/institution/8",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV (single statewide export on Google Drive, 22.5 MB); HTML search and department pages",
+          "latest_year": "2026 (institution data dated 3/30/2026)",
+          "years_available": "current snapshot; site also has a 'Historic Data' section (not examined)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; FAQ invites raw data download and says the site does not sell data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Volunteer-run since 2020; all data from Texas Public Information Act requests, refreshed two to three times a year (site last updated 06/08/2026; new requests filed 11/14/2026, expected early December). Raw export 'TCS Export 05_25_2026.csv' linked from https://texascollegesalaries.com/faq at https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF. About 10,636 employees listed for this institution. Base salary only. Reports full-time or part-time (40 hours or not) but not FTE. The site warns that institutions calculate annual salary inconsistently and some report 9-month faculty as if paid for 12 months. Student workers excluded. People with multiple appointments appear as separate rows. Site also carries gender and race fields."
+        }
+      ],
+      "notes": "No institution-published named salary list was found. The Texas Tribune explorer dropped universities in May 2020. A Public Information Act request to Texas A&M is the official route and is how Texas College Salaries gets its data. The count of about 10,600 looks low for the College Station campus, so check which A&M System members (AgriLife, engineering agencies, health) are listed separately."
+    },
+    {
+      "institution": "University of Texas at Dallas",
+      "state": "TX",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Texas College Salaries",
+          "url": "https://texascollegesalaries.com/institution/18",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV (single statewide export on Google Drive, 22.5 MB); HTML search and department pages",
+          "latest_year": "2026 (institution data dated 3/30/2026)",
+          "years_available": "current snapshot; site also has a 'Historic Data' section (not examined)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; FAQ invites raw data download and says the site does not sell data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Volunteer-run since 2020; all data from Texas Public Information Act requests, refreshed two to three times a year (site last updated 06/08/2026; new requests filed 11/14/2026, expected early December). Raw export 'TCS Export 05_25_2026.csv' linked from https://texascollegesalaries.com/faq at https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF. About 4,891 employees listed for this institution. Base salary only. Reports full-time or part-time (40 hours or not) but not FTE. The site warns that institutions calculate annual salary inconsistently and some report 9-month faculty as if paid for 12 months. Student workers excluded. People with multiple appointments appear as separate rows. Site also carries gender and race fields."
+        }
+      ],
+      "notes": "No institution-published named salary list was found. The Texas Tribune explorer dropped universities in May 2020. A Public Information Act request to UT Dallas is the official route and is how Texas College Salaries gets its data."
+    },
+    {
+      "institution": "University of Houston",
+      "state": "TX",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Texas College Salaries",
+          "url": "https://texascollegesalaries.com/institution/13",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV (single statewide export on Google Drive, 22.5 MB); HTML search and department pages",
+          "latest_year": "2026 (institution data dated 3/30/2026)",
+          "years_available": "current snapshot; site also has a 'Historic Data' section (not examined)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; FAQ invites raw data download and says the site does not sell data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Volunteer-run since 2020; all data from Texas Public Information Act requests, refreshed two to three times a year (site last updated 06/08/2026; new requests filed 11/14/2026, expected early December). Raw export 'TCS Export 05_25_2026.csv' linked from https://texascollegesalaries.com/faq at https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF. About 7,741 employees listed for this institution. Base salary only. Reports full-time or part-time (40 hours or not) but not FTE. The site warns that institutions calculate annual salary inconsistently and some report 9-month faculty as if paid for 12 months. Student workers excluded. People with multiple appointments appear as separate rows. Site also carries gender and race fields."
+        }
+      ],
+      "notes": "No institution-published named salary list was found. The Texas Tribune explorer dropped universities in May 2020. A Public Information Act request to the University of Houston is the official route and is how Texas College Salaries gets its data. The UH System office is a separate, older entry (1/15/2025)."
+    },
+    {
+      "institution": "Texas Tech University",
+      "state": "TX",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Texas College Salaries",
+          "url": "https://texascollegesalaries.com/institution/11",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "CSV (single statewide export on Google Drive, 22.5 MB); HTML search and department pages",
+          "latest_year": "2026 (institution data dated 10/2/2025)",
+          "years_available": "current snapshot; site also has a 'Historic Data' section (not examined)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; FAQ invites raw data download and says the site does not sell data",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Volunteer-run since 2020; all data from Texas Public Information Act requests, refreshed two to three times a year (site last updated 06/08/2026; new requests filed 11/14/2026, expected early December). Raw export 'TCS Export 05_25_2026.csv' linked from https://texascollegesalaries.com/faq at https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF. About 6,359 employees listed for this institution. Base salary only. Reports full-time or part-time (40 hours or not) but not FTE. The site warns that institutions calculate annual salary inconsistently and some report 9-month faculty as if paid for 12 months. Student workers excluded. People with multiple appointments appear as separate rows. Site also carries gender and race fields."
+        }
+      ],
+      "notes": "No institution-published named salary list was found. The Texas Tribune explorer dropped universities in May 2020. A Public Information Act request to Texas Tech is the official route and is how Texas College Salaries gets its data. Texas Tech's data is older than the other Texas institutions here (10/2/2025)."
+    }
+  ]
+}

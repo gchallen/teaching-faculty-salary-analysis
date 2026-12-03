@@ -1,0 +1,700 @@
+{
+  "states": [
+    {
+      "state": "IL",
+      "summary": "Illinois has no single payroll portal covering universities: the Comptroller's salary database covers state agencies and lists no university. Public Act 96-0266 requires the Board of Higher Education to publish a searchable database of public university administrator and faculty salaries, and the University of Illinois Board of Trustees separately publishes the Gray Book each year. Civil service staff appear in neither and require a FOIA request or the student newspaper's guide."
+    },
+    {
+      "state": "IN",
+      "summary": "State universities must file the annual Form 100R (names, duties and compensation of public employees) with the State Board of Accounts, and the filings are public through the Indiana Gateway report search under the \"State\" unit group. The Indiana Transparency Portal salary search covers only employees paid through the State Comptroller and refers higher education to Gateway. Neither Purdue nor Indiana University was found to publish its own salary list."
+    },
+    {
+      "state": "MI",
+      "summary": "Michigan has no state portal with university payroll. Disclosure is institution by institution: the higher education appropriations act (Section 245 / 241a transparency reporting) requires each public university to post budget and personnel information on a transparency page, and Michigan FOIA makes salaries public. The University of Michigan publishes a full salary record annually; Michigan State published an annual listing through FY22; Wayne State's transparency page carries only aggregate personnel charts."
+    },
+    {
+      "state": "OH",
+      "summary": "Ohio has no state database covering university employees that was found; salaries are public under the Ohio Public Records Act and each university decides whether to post them. Ohio State and Ohio University publish downloadable spreadsheets. The Buckeye Institute, a think tank, compiles records-request data for all thirteen public universities in a searchable database, currently through 2022."
+    },
+    {
+      "state": "WI",
+      "summary": "Salaries of Universities of Wisconsin employees are public under the state open records law, but the system stopped posting individual salaries online years ago and provides them on request; system dashboards are internal. OpenBook Wisconsin covers expenditures, with payroll described as a later phase. For UW-Madison, a union-maintained public folder of records-request spreadsheets is the practical route."
+    },
+    {
+      "state": "MN",
+      "summary": "Minnesota Management and Budget publishes downloadable payroll files for state employees, including Minnesota State colleges and universities, but explicitly excludes the University of Minnesota, which is not on the state payroll system. University salaries are public under the Government Data Practices Act and are released on request; the internal salary reports require a university login."
+    },
+    {
+      "state": "IA",
+      "summary": "Iowa publishes the State of Iowa Salary Book as open data, covering all state departments and the Regents institutions (University of Iowa, Iowa State, UNI) for everyone paid at least $1,000 a year. The Legislative Services Agency hosts a searchable version going back to FY1993. This is the most complete state-level route in the region."
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "University of Illinois Urbana-Champaign",
+      "state": "IL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "University of Illinois Academic Personnel Supplement (Gray Book)",
+          "url": "https://www.bot.uillinois.edu/resources/gray_book",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "DOCX per campus, HTML table per college, single PDF",
+          "latest_year": "2026-27",
+          "years_available": "1961, 1963-64 through 2026-27 (2025 and earlier as one PDF per year)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen in the explanatory notes or the table-of-contents page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Benchmark source. Columns: Employee Name, Job Title, Tenure, Empl Class, Present FTE, Proposed FTE, Present Salary, Proposed Salary; one table per department within each college page. Tenure codes: A indefinite tenure, M multi-year contract, N initial/partial term, P probationary, Q specified term, T terminal, W special agreement. Empl Class encodes academic vs academic professional, service basis (9/12, 10/12, 12 month) and benefit eligibility (AA, AB, AG, AH, AL, AM, BA-BH, PA, PB). Dated August 24, 2026. Urbana-Champaign units are listed first; the Urbana DOCX is a single download. Covers academic and academic professional appointments only; civil service staff are not included. Salary is the annual appointment rate; summer and other supplemental pay excluded. Present/proposed columns give two years per edition. The index page at bot.uillinois.edu sits behind a Cloudflare bot challenge and was read from the Internet Archive copy of 2026-10-10; the files themselves, on www.trustees.uillinois.edu/trustees/resources/ (26-27-Graybook/TOC.html, 26-27-Gray-Book-Urbana.docx, 26-27-Gray-Book-Chicago.docx, 26-27-Gray-Book-Explanatory-Notes.doc), loaded directly. Prior-year HTML pages (25-26-Graybook) have been removed; only the PDF remains for past years."
+        },
+        {
+          "name": "IBHE Public University Administrator and Faculty Salary and Benefits Database",
+          "url": "https://salarysearch.ibhe.org/search.aspx",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML search form",
+          "latest_year": "FY2025",
+          "years_available": "FY2010-FY2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "both"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Created under Public Act 96-0266. Search by fiscal year, institution (UIUC, UIC, UIS and University Administration listed separately), name, position category (Professor, Associate Professor, Assistant Professor, Instructor, Lecturer, No Rank or Other, plus administrator categories) and job title; up to ten institutions or positions per search. Returns base salary and additional compensation, with benefits on a detail page. No export button seen. Covers administrators, faculty and instructors only. Data as submitted by the universities. No test search was run, so result columns beyond those described on the landing page are unconfirmed."
+        },
+        {
+          "name": "Daily Illini Salary Guide",
+          "url": "https://dailyillini.com/salaryguide/",
+          "publisher": "news",
+          "access": "bulk_download",
+          "format": "HTML search; raw data on GitHub",
+          "latest_year": "unknown",
+          "years_available": "unknown; updated each fall",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Student newspaper. Page states the data comes from the Gray Book and FOIA requests, excludes overtime, benefits and most other compensation, and excludes extra help, graduate assistants, students and retirees. Page says raw data is downloadable from a GitHub repository; the repository itself was not opened. Urbana-Champaign focus; UIC coverage not confirmed."
+        }
+      ],
+      "notes": "Gray Book is the only source in the region that reports tenure status, FTE and service basis together. It omits civil service employees; the university library FAQ (https://faq.library.illinois.edu/faq/84426) directs those questions to the Daily Illini guide or a FOIA request. The Illinois Comptroller salary database does not include the university."
+    },
+    {
+      "institution": "University of Illinois Chicago",
+      "state": "IL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "University of Illinois Academic Personnel Supplement (Gray Book)",
+          "url": "https://www.bot.uillinois.edu/resources/gray_book",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "DOCX per campus, HTML table per college, single PDF",
+          "latest_year": "2026-27",
+          "years_available": "1961, 1963-64 through 2026-27 (2025 and earlier as one PDF per year)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen in the explanatory notes or the table-of-contents page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Benchmark source. Columns: Employee Name, Job Title, Tenure, Empl Class, Present FTE, Proposed FTE, Present Salary, Proposed Salary; one table per department within each college page. Tenure codes: A indefinite tenure, M multi-year contract, N initial/partial term, P probationary, Q specified term, T terminal, W special agreement. Empl Class encodes academic vs academic professional, service basis (9/12, 10/12, 12 month) and benefit eligibility (AA, AB, AG, AH, AL, AM, BA-BH, PA, PB). Dated August 24, 2026. Chicago units follow Urbana-Champaign; the Chicago DOCX is a single download and includes the College of Medicine and health sciences units. Covers academic and academic professional appointments only; civil service staff are not included. Salary is the annual appointment rate; summer and other supplemental pay excluded. Present/proposed columns give two years per edition. The index page at bot.uillinois.edu sits behind a Cloudflare bot challenge and was read from the Internet Archive copy of 2026-10-10; the files themselves, on www.trustees.uillinois.edu/trustees/resources/ (26-27-Graybook/TOC.html, 26-27-Gray-Book-Urbana.docx, 26-27-Gray-Book-Chicago.docx, 26-27-Gray-Book-Explanatory-Notes.doc), loaded directly. Prior-year HTML pages (25-26-Graybook) have been removed; only the PDF remains for past years."
+        },
+        {
+          "name": "IBHE Public University Administrator and Faculty Salary and Benefits Database",
+          "url": "https://salarysearch.ibhe.org/search.aspx",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML search form",
+          "latest_year": "FY2025",
+          "years_available": "FY2010-FY2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "both"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Created under Public Act 96-0266. Search by fiscal year, institution (UIUC, UIC, UIS and University Administration listed separately), name, position category (Professor, Associate Professor, Assistant Professor, Instructor, Lecturer, No Rank or Other, plus administrator categories) and job title; up to ten institutions or positions per search. Returns base salary and additional compensation, with benefits on a detail page. No export button seen. Covers administrators, faculty and instructors only. Data as submitted by the universities. No test search was run, so result columns beyond those described on the landing page are unconfirmed."
+        }
+      ],
+      "notes": "Same Gray Book as Urbana-Champaign. UIC's institutional research page links only a 2015-16 Gray Book PDF. Clinical faculty pay beyond the university base rate is not shown."
+    },
+    {
+      "institution": "Purdue University",
+      "state": "IN",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Indiana Gateway for Government Units, Employee Compensation Report (Form 100R)",
+          "url": "https://gateway.ifionline.org/report_builder/Default3a.aspx?rptType=employComp&rpt=EmployComp&rptName=Employee%20Compensation",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "Report viewer with export (CSV, Excel, PDF per a Purdue Fort Wayne library guide)",
+          "latest_year": "2025",
+          "years_available": "2012-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Select a year, county = \"State\", unit = \"Purdue University\". Confirmed in the form that the State group lists Ball State, Indiana State, Indiana University, Ivy Tech, Purdue, Southern Indiana and Vincennes. The report itself was not run, so the export formats and column list are taken from the Gateway 100R guide (name, department, business address, job title, compensation) and the library guide at https://answers.library.pfw.edu/faq/339194, not seen first-hand. Compensation is total pay for the prior calendar year, not a base rate; includes part-time, temporary and student/seasonal employees. The unit is the whole university system (all campuses in one report), so campus must be inferred from department or business address. No FTE, no tenure status, no appointment basis. The Gateway bulk-download page (public/download.aspx) does not list a 100R file."
+        }
+      ],
+      "notes": "No institution-published salary list found for West Lafayette (Purdue Northwest's faculty senate posts a benefits-eligible employee report for that campus only). No current newspaper database found; searches surfaced only aggregator and crowd-sourced sites. Gateway report is system-wide gross pay with no FTE or rank beyond job title."
+    },
+    {
+      "institution": "Indiana University Bloomington",
+      "state": "IN",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Indiana Gateway for Government Units, Employee Compensation Report (Form 100R)",
+          "url": "https://gateway.ifionline.org/report_builder/Default3a.aspx?rptType=employComp&rpt=EmployComp&rptName=Employee%20Compensation",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "Report viewer with export (CSV, Excel, PDF per a Purdue Fort Wayne library guide)",
+          "latest_year": "2025",
+          "years_available": "2012-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Select a year, county = \"State\", unit = \"Indiana University\". Confirmed in the form that the State group lists Ball State, Indiana State, Indiana University, Ivy Tech, Purdue, Southern Indiana and Vincennes. The report itself was not run, so the export formats and column list are taken from the Gateway 100R guide (name, department, business address, job title, compensation) and the library guide at https://answers.library.pfw.edu/faq/339194, not seen first-hand. Compensation is total pay for the prior calendar year, not a base rate; includes part-time, temporary and student/seasonal employees. The unit is the whole university system (all campuses in one report), so campus must be inferred from department or business address. No FTE, no tenure status, no appointment basis. The Gateway bulk-download page (public/download.aspx) does not list a 100R file."
+        }
+      ],
+      "notes": "No institution-published salary list or current newspaper database found. Gateway report covers the whole IU system in one unit, so Bloomington must be separated by department or address."
+    },
+    {
+      "institution": "University of Michigan",
+      "state": "MI",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "University of Michigan Salary Rate of Faculty and Staff (salary disclosure report)",
+          "url": "https://obp.umich.edu/wp-content/uploads/pubdata/mandatoryreports/salary_disclosure_2024.pdf",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF (text-based, 1,071 pages, generated from an Excel file)",
+          "latest_year": "2024 verified; 2025 report announced 2025-12-09 but file not located",
+          "years_available": "2020-2024 as PDFs on obp.umich.edu and hr.umich.edu per search results; 2004-05 onward in the Deep Blue repository",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
+            "pay_type": "base"
+          },
+          "terms": "none seen in the PDF",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Benchmark source. Columns: Campus, Name, Appointment Title, Appointing Dept, Appt Annual FTR (annualized full-time rate), Appt FTR Basis (months of service for that rate), Appt Fraction, Amount Paid from General Fund. One row per appointment, status as of November 1. Includes all regular faculty and staff with an active or paid-leave appointment on all three campuses; excludes graduate students, student interns, appointments without effort, overload appointments and temporary staff. Excludes summer teaching/research, overload, incentive and clinical payments and administrative differentials. No tenure-status column; rank and track must be read from the appointment title (lecturer titles are distinct). Full-time rates for small fractional appointments can be misleadingly large, as the notes warn. The PDF is machine-readable but there is no spreadsheet posting. The HR landing page, the obp.umich.edu state-reporting pages and the U-M Record articles all returned HTTP 403 to automated fetches; only the 2024 PDF loaded. Released each December, so the 2026 report is due about a month after the check date."
+        },
+        {
+          "name": "Mackinac Center Michigan Government Salaries Database",
+          "url": "https://www.mackinac.org/salaries",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table, 50 rows per page",
+          "latest_year": "2026",
+          "years_available": "2020-2026 shown; varies by employer",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Built from FOIA requests. Fields: name, employer, job, annual wage per year. Wages are total gross pay; entries marked F are a full-time rate instead. Job titles missing for some data since 2017. No download option seen. University of Michigan was not in the rows visible on the default view, so its inclusion is unconfirmed."
+        }
+      ],
+      "notes": "Other years' PDFs (um-salary-disclosure-2020/2022.pdf on obp.umich.edu, salary-disclosure-2021/2023.pdf on hr.umich.edu) appeared in search results but were not opened. Guessed URLs for a 2025 file returned 404 or 403."
+    },
+    {
+      "institution": "Michigan State University",
+      "state": "MI",
+      "best_access": "pdf",
+      "sources": [
+        {
+          "name": "MSU Faculty and Staff Salary Listing (MSU Libraries open e-resource)",
+          "url": "https://listings.lib.msu.edu/eres-open/MSUFacultyStaffSalary",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "PDF, one file per fiscal year",
+          "latest_year": "FY2022",
+          "years_available": "FY2013-FY2022",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "none seen; catalog record says open to all users",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Stale: nothing after FY22 is posted. Directory lists ten PDFs (FY13-FY22). The library guide (https://libguides.lib.msu.edu/facultysalaries) describes the listing as salaries and titles for faculty, academic staff and regular non-academic staff in effect October 1, ordered by last name. The PDFs were not opened, so columns are taken from that description. Current individual salaries are available only through an internal lookup that requires MSU login."
+        },
+        {
+          "name": "Mackinac Center Michigan Government Salaries Database",
+          "url": "https://www.mackinac.org/salaries",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table, 50 rows per page",
+          "latest_year": "2026",
+          "years_available": "2020-2026 shown; varies by employer",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Built from FOIA requests. Fields: name, employer, job, annual wage per year. Wages are total gross pay; entries marked F are a full-time rate instead. Job titles missing for some data since 2017. No download option seen. Michigan State University appears among employers in the Education view."
+        },
+        {
+          "name": "MSU State Transparency Reporting",
+          "url": "https://www.msu.edu/state-transparency-reporting",
+          "publisher": "institution",
+          "access": "pdf",
+          "format": "unknown",
+          "latest_year": "FY2026 per search results",
+          "years_available": "unknown",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Page is behind an Imperva/Incapsula bot check and returned no content. Search results describe a budget and salary/compensation section for FY2026; whether it carries an individual-level position list is unverified."
+        }
+      ],
+      "notes": "For current-year data a FOIA request is likely needed unless the transparency page turns out to hold a position list. Board of Trustees personnel-action PDFs list salaries only for new hires and changes."
+    },
+    {
+      "institution": "Wayne State University",
+      "state": "MI",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "Wayne State University FOIA office",
+          "url": "https://generalcounsel.wayne.edu/legal/foia",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "unknown",
+          "latest_year": "n/a",
+          "years_available": "n/a",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "No published individual-level list found. The university's state transparency page (https://irda.wayne.edu/institutional-research/section-241a4-2025, loaded) has only aggregate personnel-expenditure charts and the budget book."
+        }
+      ],
+      "notes": "Nothing individual-level found from the institution, the state, news outlets or the Mackinac Center view that was loaded (Wayne State was not in the visible rows; inclusion unconfirmed). Faculty are unionized (AAUP-AFT), so contract salary minima are public but not individual pay."
+    },
+    {
+      "institution": "Ohio State University",
+      "state": "OH",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Ohio State HR Salaries and Earnings",
+          "url": "https://apps.hr.osu.edu/Salaries/",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "XLSX, plus HTML search",
+          "latest_year": "Salaries as of 2026-09-30; earnings as of 2025-12-31",
+          "years_available": "Salaries 2022-2026; earnings 2021-2025",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen (privacy statement only)",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Files under apps.hr.osu.edu/public/documents/salaries/ (for example 2026-Salaries-Combined.xlsx, 2025-Earnings-Combined.xlsx). Salary file gives salary and FTE, or hourly rate; earnings file breaks out regular, overtime, bonus and leave payout. Searchable by name, job title, funding unit (college) and cost center. Non-student employees; people with several appointments appear once per appointment. Covers university, athletics and health system. Updated mid-October (salaries) and early January (earnings); last updated 2026-10-22. No tenure-status or 9/12-month column described; the XLSX was not opened to confirm columns."
+        },
+        {
+          "name": "Buckeye Institute Higher Ed Salary database",
+          "url": "https://www.buckeyeinstitute.org/data/Higher_Ed_Salary",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "2022",
+          "years_available": "2011-2022",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Gross wages. Superseded for Ohio State by the university's own files."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of Cincinnati",
+      "state": "OH",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Buckeye Institute Higher Ed Salary database",
+          "url": "https://www.buckeyeinstitute.org/data/Higher_Ed_Salary",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "2022",
+          "years_available": "2011-2022",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Stale (2022). Search by name, school, department, year and salary band; no export seen. Gross wages only. The site notes that the University of Cincinnati did not provide department data for 2019-2022. Whether job title is returned was not confirmed."
+        }
+      ],
+      "notes": "No institution-published list found. The student paper (The News Record) published a searchable database around 2019; no current version was found. A current dataset would need an Ohio public records request."
+    },
+    {
+      "institution": "Miami University",
+      "state": "OH",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Buckeye Institute Higher Ed Salary database",
+          "url": "https://www.buckeyeinstitute.org/data/Higher_Ed_Salary",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "2022",
+          "years_available": "2011-2022",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Stale (2022). Search by name, school, department, year and salary band; no export seen. Gross wages only. Whether job title is returned was not confirmed."
+        }
+      ],
+      "notes": "No current institution-published list found. Miami's archives hold printed university salary rosters for 1970-2015 (finding aid seen in search results only), which suggests a roster is still produced and obtainable by records request. Regional newspapers have run payroll databases from records requests (2015 data, and a November 2025 business-journal item); neither was verified."
+    },
+    {
+      "institution": "Ohio University",
+      "state": "OH",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Ohio University HR Salary Database",
+          "url": "https://www.ohio.edu/hr/compensation-pay/salary-database",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "XLSX, plus HTML table",
+          "latest_year": "Salaries as of 2025-12-31",
+          "years_available": "Current year only on the page",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; no login",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Web table shows name, department and base pay and cannot be filtered by job title. The linked spreadsheet (2025 Annual Salary W2 report.xlsx) is described as having more detail and by its name includes W-2 earnings; it was not opened, so title and gross-pay columns are unconfirmed. Non-student employees. Adjunct and early-retiree faculty paid per semester show a zero salary, which matters for teaching-focused comparisons. Updated each spring; page last updated 2026-03-12."
+        },
+        {
+          "name": "Buckeye Institute Higher Ed Salary database",
+          "url": "https://www.buckeyeinstitute.org/data/Higher_Ed_Salary",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "2022",
+          "years_available": "2011-2022",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Gross wages; useful for history back to 2011."
+        },
+        {
+          "name": "The Post Ohio University Salary Guide",
+          "url": "https://projects.thepostathens.com/SpecialProjects/ohio-university-the-post-salary-guide-2021-compensation/",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML",
+          "latest_year": "2021",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "unknown",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Student newspaper guide built from a records request; not opened."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of Wisconsin-Madison",
+      "state": "WI",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "PUBLIC folder: UW-Madison Faculty and Staff Title and Salary Data (WUU)",
+          "url": "https://drive.google.com/drive/folders/1kpRy_g0RB04DE2HWsEGa7aareKl6vdIj",
+          "publisher": "third_party",
+          "access": "bulk_download",
+          "format": "XLSX in a public Google Drive folder, with a data dictionary",
+          "latest_year": "2026-09",
+          "years_available": "2021-11, 2022-03, 2022-08, 2023-10, then each spring and fall through 2026-09",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the folder listing",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Ten spreadsheets titled \"All Faculty and Staff Title and Salary Information\" plus a \"WUU Data Dictionary\". The folder owner is not shown; the WUU label suggests a campus union posting records-request output, but that provenance is an inference and was not confirmed. Files and the data dictionary were not opened, so columns beyond title and salary are unknown. Provenance should be confirmed before relying on it."
+        }
+      ],
+      "notes": "No official public posting found. The UW System compensation and payroll dashboards are catalogued as internal. UW-Madison HR's OpenBook Wisconsin page states that employee salary data is public under state law but that payroll is not in OpenBook's current phase. The official route is a request through the UW-Madison public records office."
+    },
+    {
+      "institution": "University of Minnesota Twin Cities",
+      "state": "MN",
+      "best_access": "records_request",
+      "sources": [
+        {
+          "name": "University of Minnesota salary data on request (Libraries reference service; Institutional Data and Research for larger requests)",
+          "url": "https://askmn.libanswers.com/umtc_faq/faq/341039",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "unknown",
+          "latest_year": "n/a",
+          "years_available": "n/a",
+          "fields": {
+            "name": "unknown",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Internal reports require a university login; outside researchers limited to three lookups per day through the library, larger requests to Institutional Data and Research",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "The library FAQ is the only official description found. A nonprofit newsroom reported in 2024 that the university produces a full compensation report for its employees once a year and released it on request (names, titles, annual salary); it did not post the dataset."
+        }
+      ],
+      "notes": "Confirmed excluded from the state's Transparency MN payroll files (https://mn.gov/mmb/transparency-mn/payrolldata.jsp, loaded), which do cover Minnesota State institutions as XLSX for FY2011-FY2026. Aggregator pages listing 2025 University of Minnesota pay appeared in search results but were not opened or assessed."
+    },
+    {
+      "institution": "University of Iowa",
+      "state": "IA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State of Iowa Salary Book (Iowa Data Hub)",
+          "url": "https://data.iowa.gov/catalog/dataset/1001",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV and JSON (API at idh-be.iowa.gov/api/v1/datasets/1001/rows.csv)",
+          "latest_year": "Not confirmed in the dataset; legislative search lists through FY2026",
+          "years_available": "FY2007 onward",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Creative Commons Attribution 4.0 per the data.gov catalog record",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns confirmed from the schema endpoint: fiscal_year, department_name, sub_organization_name, employee_name, employee_gender, county, employee_position, employee_base_salary, employee_salary (total paid in the fiscal year), employee_travel_subsistence. department_name is the institution (University of Iowa, with the hospital and Oakdale campus as separate departments in the legislative search); whether sub_organization_name gives the academic department for Regents institutions was not checked. Base salary is a text field and can read TERMINATED or a biweekly/hourly rate. Excludes anyone paid under $1,000. No FTE, no tenure status, no 9/12-month basis. Catalog record last modified 2026-11-02. The old Socrata endpoints (data.iowa.gov/resource/s3p7-wy6w) no longer work. Landing page and CSV endpoint returned HTTP 200; rows were not downloaded."
+        },
+        {
+          "name": "Iowa Legislative Services Agency State Employee Salary Book",
+          "url": "https://www.legis.iowa.gov/publications/fiscal/salarybook",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "FY2026",
+          "years_available": "FY1993-FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search needs two of fiscal year, department and name, or a name of four or more characters. Salary 1 is base pay at fiscal year end, Salary 2 is gross pay for the year. Print and permalink only; no export. Longer history than the open-data file."
+        }
+      ],
+      "notes": "No separate institution publication was looked for once the state file was confirmed. Clinical faculty total pay will include practice-plan compensation paid through the university."
+    },
+    {
+      "institution": "Iowa State University",
+      "state": "IA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "State of Iowa Salary Book (Iowa Data Hub)",
+          "url": "https://data.iowa.gov/catalog/dataset/1001",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "CSV and JSON (API at idh-be.iowa.gov/api/v1/datasets/1001/rows.csv)",
+          "latest_year": "Not confirmed in the dataset; legislative search lists through FY2026",
+          "years_available": "FY2007 onward",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "Creative Commons Attribution 4.0 per the data.gov catalog record",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Columns confirmed from the schema endpoint: fiscal_year, department_name, sub_organization_name, employee_name, employee_gender, county, employee_position, employee_base_salary, employee_salary (total paid in the fiscal year), employee_travel_subsistence. department_name is the institution (Iowa State University); whether sub_organization_name gives the academic department for Regents institutions was not checked. Base salary is a text field and can read TERMINATED or a biweekly/hourly rate. Excludes anyone paid under $1,000. No FTE, no tenure status, no 9/12-month basis. Catalog record last modified 2026-11-02. The old Socrata endpoints (data.iowa.gov/resource/s3p7-wy6w) no longer work. Landing page and CSV endpoint returned HTTP 200; rows were not downloaded."
+        },
+        {
+          "name": "Iowa Legislative Services Agency State Employee Salary Book",
+          "url": "https://www.legis.iowa.gov/publications/fiscal/salarybook",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML search",
+          "latest_year": "FY2026",
+          "years_available": "FY1993-FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "both"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search needs two of fiscal year, department and name, or a name of four or more characters. Salary 1 is base pay at fiscal year end, Salary 2 is gross pay for the year. Print and permalink only; no export. Longer history than the open-data file."
+        }
+      ],
+      "notes": "No separate institution publication was looked for once the state file was confirmed."
+    }
+  ]
+}

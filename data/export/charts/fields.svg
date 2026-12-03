@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" width="720" height="372" role="img" aria-label="Business and Mathematics Pay Teaching Least">
+<style>
+text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; fill: #191919; }
+.surface { fill: #ffffff; } .ring { stroke: #ffffff; stroke-width: 2; }
+.title { font-size: 16px; font-weight: 600; } .sub { font-size: 12.5px; fill: #666666; }
+.quiet { fill: #666666; } .num { font-variant-numeric: tabular-nums; } .strong { font-weight: 600; }
+.rule { stroke: #c2c2c2; stroke-width: 1; } .faint { stroke: #e7e7e7; stroke-width: 1; }
+.teach { stroke: #257de0; fill: #257de0; } .other { stroke: #f47230; fill: #f47230; }
+.tenure { stroke: #666666; fill: #666666; } .context { stroke: #c2c2c2; fill: none; }
+.line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.line.thin { stroke-width: 1; }
+@media (prefers-color-scheme: dark) {
+  text { fill: #efefef; } .surface { fill: #191919; } .ring { stroke: #191919; }
+  .sub, .quiet { fill: #9c9c9c; } .rule { stroke: #474747; } .faint { stroke: #303030; }
+  .teach { stroke: #338ced; fill: #338ced; } .other { stroke: #e76624; fill: #e76624; }
+  .tenure { stroke: #9c9c9c; fill: #9c9c9c; } .context { stroke: #474747; }
+}
+</style>
+<rect class="surface" width="720" height="372"/>
+<text x="0.0" y="18.0" class="title" text-anchor="start">Business and Mathematics Pay Teaching Least</text>
+<text x="0.0" y="38.0" class="sub" text-anchor="start">Teaching-track pay as a share of same-rank department colleagues, by field.</text>
+<text x="0.0" y="55.0" class="sub" text-anchor="start">Dot: all US campuses pooled. Line: lowest to highest campus.</text>
+<line class="rule" x1="450.0" x2="450.0" y1="86" y2="364"/>
+<text x="450.0" y="80.0" class="quiet" text-anchor="middle">Equal pay</text>
+<line class="faint" x1="250.0" x2="250.0" y1="86" y2="364"/>
+<text x="250.0" y="80.0" class="quiet num" text-anchor="middle">50%</text>
+<text x="610.0" y="66.0" class="quiet" text-anchor="end">Teaching pay,</text>
+<text x="610.0" y="80.0" class="quiet" text-anchor="end">share of colleagues</text>
+<text x="720.0" y="66.0" class="quiet" text-anchor="end">Research hour,</text>
+<text x="720.0" y="80.0" class="quiet" text-anchor="end">in teaching hours</text>
+<g><title>business: 51% pooled over 472 teaching-track faculty; campus medians from 40% to 84%</title>
+<rect x="0" y="100.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="116.0" class="" text-anchor="end">Business</text>
+<line class="teach" stroke-width="1.5" x1="209.6" x2="387.6" y1="112.0" y2="112.0"/>
+<circle class="teach ring" cx="254.0" cy="112.0" r="5"/>
+<text x="610.0" y="116.0" class="num" text-anchor="end">51%</text>
+<text x="720.0" y="116.0" class="num" text-anchor="end">2.9</text>
+</g>
+<g><title>mathematics and statistics: 62% pooled over 381 teaching-track faculty; campus medians from 46% to 77%</title>
+<rect x="0" y="124.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="140.0" class="" text-anchor="end">Mathematics and statistics</text>
+<line class="teach" stroke-width="1.5" x1="234.8" x2="359.2" y1="136.0" y2="136.0"/>
+<circle class="teach ring" cx="297.6" cy="136.0" r="5"/>
+<text x="610.0" y="140.0" class="num" text-anchor="end">62%</text>
+<text x="720.0" y="140.0" class="num" text-anchor="end">2.2</text>
+</g>
+<g><title>law: 64% pooled over 45 teaching-track faculty; campus medians from 41% to 82%</title>
+<rect x="0" y="148.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="164.0" class="" text-anchor="end">Law</text>
+<line class="teach" stroke-width="1.5" x1="215.6" x2="378.0" y1="160.0" y2="160.0"/>
+<circle class="teach ring" cx="307.2" cy="160.0" r="5"/>
+<text x="610.0" y="164.0" class="num" text-anchor="end">64%</text>
+<text x="720.0" y="164.0" class="num" text-anchor="end">2.1</text>
+</g>
+<g><title>humanities: 67% pooled over 814 teaching-track faculty; campus medians from 58% to 84%</title>
+<rect x="0" y="172.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="188.0" class="" text-anchor="end">Humanities</text>
+<line class="teach" stroke-width="1.5" x1="280.4" x2="384.0" y1="184.0" y2="184.0"/>
+<circle class="teach ring" cx="318.8" cy="184.0" r="5"/>
+<text x="610.0" y="188.0" class="num" text-anchor="end">67%</text>
+<text x="720.0" y="188.0" class="num" text-anchor="end">2.0</text>
+</g>
+<g><title>natural sciences: 68% pooled over 625 teaching-track faculty; campus medians from 50% to 78%</title>
+<rect x="0" y="196.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="212.0" class="" text-anchor="end">Natural sciences</text>
+<line class="teach" stroke-width="1.5" x1="251.6" x2="361.2" y1="208.0" y2="208.0"/>
+<circle class="teach ring" cx="322.0" cy="208.0" r="5"/>
+<text x="610.0" y="212.0" class="num" text-anchor="end">68%</text>
+<text x="720.0" y="212.0" class="num" text-anchor="end">1.9</text>
+</g>
+<g><title>social sciences: 69% pooled over 737 teaching-track faculty; campus medians from 53% to 99%</title>
+<rect x="0" y="220.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="236.0" class="" text-anchor="end">Social sciences</text>
+<line class="teach" stroke-width="1.5" x1="262.0" x2="447.2" y1="232.0" y2="232.0"/>
+<circle class="teach ring" cx="325.6" cy="232.0" r="5"/>
+<text x="610.0" y="236.0" class="num" text-anchor="end">69%</text>
+<text x="720.0" y="236.0" class="num" text-anchor="end">1.9</text>
+</g>
+<g><title>computing: 72% pooled over 385 teaching-track faculty; campus medians from 52% to 88%</title>
+<rect x="0" y="244.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="260.0" class="" text-anchor="end">Computing</text>
+<line class="teach" stroke-width="1.5" x1="258.4" x2="403.6" y1="256.0" y2="256.0"/>
+<circle class="teach ring" cx="337.6" cy="256.0" r="5"/>
+<text x="610.0" y="260.0" class="num" text-anchor="end">72%</text>
+<text x="720.0" y="260.0" class="num" text-anchor="end">1.8</text>
+</g>
+<g><title>health and medicine: 73% pooled over 490 teaching-track faculty; campus medians from 55% to 114%</title>
+<rect x="0" y="268.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="284.0" class="" text-anchor="end">Health and medicine</text>
+<line class="teach" stroke-width="1.5" x1="270.0" x2="470.0" y1="280.0" y2="280.0"/>
+<circle class="teach ring" cx="342.4" cy="280.0" r="5"/>
+<text x="610.0" y="284.0" class="num" text-anchor="end">73%</text>
+<text x="720.0" y="284.0" class="num" text-anchor="end">1.7</text>
+</g>
+<g><title>arts and design: 75% pooled over 673 teaching-track faculty; campus medians from 64% to 95%</title>
+<rect x="0" y="292.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="308.0" class="" text-anchor="end">Arts and design</text>
+<line class="teach" stroke-width="1.5" x1="306.8" x2="430.0" y1="304.0" y2="304.0"/>
+<circle class="teach ring" cx="349.6" cy="304.0" r="5"/>
+<text x="610.0" y="308.0" class="num" text-anchor="end">75%</text>
+<text x="720.0" y="308.0" class="num" text-anchor="end">1.7</text>
+</g>
+<g><title>education: 78% pooled over 171 teaching-track faculty; campus medians from 69% to 93%</title>
+<rect x="0" y="316.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="332.0" class="" text-anchor="end">Education</text>
+<line class="teach" stroke-width="1.5" x1="324.4" x2="422.4" y1="328.0" y2="328.0"/>
+<circle class="teach ring" cx="364.0" cy="328.0" r="5"/>
+<text x="610.0" y="332.0" class="num" text-anchor="end">78%</text>
+<text x="720.0" y="332.0" class="num" text-anchor="end">1.6</text>
+</g>
+<g><title>engineering: 80% pooled over 325 teaching-track faculty; campus medians from 51% to 92%</title>
+<rect x="0" y="340.0" width="720" height="24" fill="none" pointer-events="all"/>
+<text x="176.0" y="356.0" class="" text-anchor="end">Engineering</text>
+<line class="teach" stroke-width="1.5" x1="255.6" x2="418.4" y1="352.0" y2="352.0"/>
+<circle class="teach ring" cx="371.2" cy="352.0" r="5"/>
+<text x="610.0" y="356.0" class="num" text-anchor="end">80%</text>
+<text x="720.0" y="356.0" class="num" text-anchor="end">1.5</text>
+</g>
+</svg>

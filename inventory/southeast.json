@@ -1,0 +1,1149 @@
+{
+  "states": [
+    {
+      "state": "VA",
+      "summary": "Salaries are public under the Virginia FOIA, except for employees paid at an annual rate of $10,000 or less. The official portal (Commonwealth Data Point) lists pay by agency with an employee ID but no name or title, so name-level data comes from news organizations that file records requests: the Virginia Center for Investigative Journalism at WHRO published a calendar-2025 database of about 170,000 state employees including every public university. Universities do not post their own name-level lists online; Virginia Tech keeps a printed annual salary book in its library."
+    },
+    {
+      "state": "WV",
+      "summary": "The State Auditor's WV Checkbook portal publishes a Total Compensation table for all state employees, including West Virginia University, with name, agency, and calendar-year pay and a download option. It has no job titles or departments. W. Va. Code 12-4-7 is the reporting basis; anything with titles would need a FOIA request to WVU."
+    },
+    {
+      "state": "NC",
+      "summary": "Name, position, department, and salary of public employees are public under N.C.G.S. 126-23. The UNC System Office publishes a system-wide Salary Information Database covering every campus, refreshed quarterly, with search and Excel export. It covers permanent employees only and excludes UNC Health Care and UNC Press."
+    },
+    {
+      "state": "SC",
+      "summary": "Under the SC FOIA, exact compensation is released only for employees earning $50,000 or more; lower pay is disclosed in ranges. The Department of Administration runs a searchable State Salary Database that includes Clemson and the University of South Carolina, with no export. Clemson separately posts annual salary files that go down to $30,000."
+    },
+    {
+      "state": "GA",
+      "summary": "O.C.G.A. 50-6-27 requires the Department of Audits and Accounts to publish name, title, salary, and travel for all state personnel, including every University System of Georgia institution. Open Georgia offers both a search and full bulk downloads for FY2015-FY2025. There is no salary floor, but amounts are fiscal-year payments rather than contract rates and there is no department field."
+    },
+    {
+      "state": "FL",
+      "summary": "Florida's public records law makes salaries public with no floor. The Board of Governors publishes a Right to Know application for all 12 state universities, linked from the state's Florida Has a Right to Know site, with search and an Excel download of the full dataset including FTE and funding source. The separate state-agency salary site does not cover universities."
+    },
+    {
+      "state": "AL",
+      "summary": "There is no statewide name-level salary portal that covers universities. Code of Alabama 41-4-65 instead requires each public university to post a searchable expenditure database (amount, date, payor, payee), and payroll payments to individuals appear there by payee name, one row per payment, without job title or department. Auburn's actual salary list is restricted to Auburn logins; complete title-level data would need a public records request."
+    },
+    {
+      "state": "MS",
+      "summary": "Transparency Mississippi publishes only aggregate workforce figures (employee counts, salary and fringe by agency, salary statistics), not individual salaries, and the universities under the Institutions of Higher Learning board do not publish name-level lists. Individual data requires a Mississippi Public Records Act request to each university. The only online name-level route found is a third-party aggregator."
+    },
+    {
+      "state": "TN",
+      "summary": "The state's Transparent Tennessee salary search covers state agencies only; its agency list does not include the University of Tennessee. The UT System publishes its own public Power BI dashboard listing every regular active employee with title and base salary. Salaries are public records under the Tennessee Public Records Act."
+    },
+    {
+      "state": "KY",
+      "summary": "The state transparency portal's salary search covers executive-branch employees and explicitly tells users to contact the individual school for university salaries. Neither the University of Kentucky nor the University of Louisville publishes a name-level list; data reaches the public through Open Records Act requests, most visibly the Lexington Herald-Leader's periodic UK salary database. A third-party aggregator carries both universities."
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "University of Virginia",
+      "state": "VA",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "VCIJ at WHRO: Virginia Public Salary Database (calendar 2025)",
+          "url": "https://vcij.org/stories/search-our-virginia-salary-database",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search table backed by a CSV loaded in the browser",
+          "latest_year": "2025",
+          "years_available": "2025 only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen; no download button or reuse statement on the page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "About 170,000 state employees across 212 agencies including all public universities, compiled from Department of Accounts payroll plus records requests to universities that run their own payroll. Columns: Agency, Name, Position, Total Gross YTD. The embedded tool (dataviz.whro.org/salaries/salaries-2025-table-bees/) reads a single 12 MB salaries.csv, and a higher-education subset (dataviz.whro.org/salaries/college-salaries, coll_unis.csv, 5.7 MB); both are served without authentication, so the whole dataset is technically obtainable even though only search is offered. Gross paid in the calendar year, so partial-year and part-time people look low; no FTE or department. Article says some schools supplied base salary only and VCU excluded people at or under $10,000. UVA main campus, medical center, and UVA Wise together are the largest employer in the data."
+        },
+        {
+          "name": "United Campus Workers of Virginia: UVA Salaries",
+          "url": "https://ucwva.org/uva-salaries/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "unknown (page text refers to 2022-2023)",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Union-published table of data UVA releases at fiscal year end. Column headers: Name, Record Date, Title, Salary, Job Family Group, Time Type, Division, Location, Supervisory Organization. Time Type gives full/part-time rather than FTE. Rows load by script and I did not see them, so the year and completeness are unconfirmed; appears not to have been updated since about 2023."
+        },
+        {
+          "name": "Commonwealth Data Point: Virginia State Salaries",
+          "url": "https://www.datapoint.apa.virginia.gov/salaries.php",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML table with per-page CSV export",
+          "latest_year": "2024 (per Virginia Tech library FAQ; not confirmed in the tool)",
+          "years_available": "multiple fiscal years via selector",
+          "fields": {
+            "name": "no",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Official Auditor of Public Accounts portal. Since FY2020 rows show only Employee ID, Agency, Salary, Bonuses, Total Salary: no names and no position titles (pre-2020 rows had Position but no name). Not usable for identifying teaching faculty. Page is an Angular app; I saw the template and export headers, not live rows."
+        }
+      ],
+      "notes": "Virginia FOIA (Va. Code 2.2-3705.1) makes salary records public but exempts records of employees whose annual pay rate is $10,000 or less. No official name-level statewide publication; the official portal is anonymized. UVA runs its own payroll, so it is not in Department of Accounts data except through records requests."
+    },
+    {
+      "institution": "Virginia Tech",
+      "state": "VA",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "VCIJ at WHRO: Virginia Public Salary Database (calendar 2025)",
+          "url": "https://vcij.org/stories/search-our-virginia-salary-database",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search table backed by a CSV loaded in the browser",
+          "latest_year": "2025",
+          "years_available": "2025 only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen; no download button or reuse statement on the page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "About 170,000 state employees across 212 agencies including all public universities, compiled from Department of Accounts payroll plus records requests to universities that run their own payroll. Columns: Agency, Name, Position, Total Gross YTD. The embedded tool (dataviz.whro.org/salaries/salaries-2025-table-bees/) reads a single 12 MB salaries.csv, and a higher-education subset (dataviz.whro.org/salaries/college-salaries, coll_unis.csv, 5.7 MB); both are served without authentication, so the whole dataset is technically obtainable even though only search is offered. Gross paid in the calendar year, so partial-year and part-time people look low; no FTE or department. Article says some schools supplied base salary only and VCU excluded people at or under $10,000. "
+        },
+        {
+          "name": "Commonwealth Data Point: Virginia State Salaries",
+          "url": "https://www.datapoint.apa.virginia.gov/salaries.php",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML table with per-page CSV export",
+          "latest_year": "2024 (per Virginia Tech library FAQ; not confirmed in the tool)",
+          "years_available": "multiple fiscal years via selector",
+          "fields": {
+            "name": "no",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Official Auditor of Public Accounts portal. Since FY2020 rows show only Employee ID, Agency, Salary, Bonuses, Total Salary: no names and no position titles (pre-2020 rows had Position but no name). Not usable for identifying teaching faculty. Page is an Angular app; I saw the template and export headers, not live rows."
+        },
+        {
+          "name": "OpenPayrolls: Virginia Tech",
+          "url": "https://openpayrolls.com/university-college/virginia-polytechnic-institute-and-state-university-virginia-tech",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML",
+          "latest_year": "2025",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Cloudflare bot check (CAPTCHA) blocks automated access; not bypassed",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Per-employee pages for 2022-2025 appeared in search results; page itself could not be loaded, so fields and coverage are unconfirmed."
+        }
+      ],
+      "notes": "Virginia FOIA (Va. Code 2.2-3705.1) makes salary records public but exempts records of employees whose annual pay rate is $10,000 or less. No official name-level statewide publication; the official portal is anonymized. The Virginia Tech library FAQ (ask.lib.vt.edu/faq/38198, loaded) says the most complete source is a printed annual volume, 'Employees' salaries for Virginia Polytechnic Institute and State University', published each summer and held on reserve at Newman Library (newest two years) and in Special Collections; it is not online."
+    },
+    {
+      "institution": "William & Mary",
+      "state": "VA",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "VCIJ at WHRO: Virginia Public Salary Database (calendar 2025)",
+          "url": "https://vcij.org/stories/search-our-virginia-salary-database",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search table backed by a CSV loaded in the browser",
+          "latest_year": "2025",
+          "years_available": "2025 only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen; no download button or reuse statement on the page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "About 170,000 state employees across 212 agencies including all public universities, compiled from Department of Accounts payroll plus records requests to universities that run their own payroll. Columns: Agency, Name, Position, Total Gross YTD. The embedded tool (dataviz.whro.org/salaries/salaries-2025-table-bees/) reads a single 12 MB salaries.csv, and a higher-education subset (dataviz.whro.org/salaries/college-salaries, coll_unis.csv, 5.7 MB); both are served without authentication, so the whole dataset is technically obtainable even though only search is offered. Gross paid in the calendar year, so partial-year and part-time people look low; no FTE or department. Article says some schools supplied base salary only and VCU excluded people at or under $10,000. "
+        },
+        {
+          "name": "Commonwealth Data Point: Virginia State Salaries",
+          "url": "https://www.datapoint.apa.virginia.gov/salaries.php",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML table with per-page CSV export",
+          "latest_year": "2024 (per Virginia Tech library FAQ; not confirmed in the tool)",
+          "years_available": "multiple fiscal years via selector",
+          "fields": {
+            "name": "no",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Official Auditor of Public Accounts portal. Since FY2020 rows show only Employee ID, Agency, Salary, Bonuses, Total Salary: no names and no position titles (pre-2020 rows had Position but no name). Not usable for identifying teaching faculty. Page is an Angular app; I saw the template and export headers, not live rows."
+        }
+      ],
+      "notes": "Virginia FOIA (Va. Code 2.2-3705.1) makes salary records public but exempts records of employees whose annual pay rate is $10,000 or less. No official name-level statewide publication; the official portal is anonymized. No institution-published or campus-newspaper list found."
+    },
+    {
+      "institution": "George Mason University",
+      "state": "VA",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "VCIJ at WHRO: Virginia Public Salary Database (calendar 2025)",
+          "url": "https://vcij.org/stories/search-our-virginia-salary-database",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search table backed by a CSV loaded in the browser",
+          "latest_year": "2025",
+          "years_available": "2025 only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen; no download button or reuse statement on the page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "About 170,000 state employees across 212 agencies including all public universities, compiled from Department of Accounts payroll plus records requests to universities that run their own payroll. Columns: Agency, Name, Position, Total Gross YTD. The embedded tool (dataviz.whro.org/salaries/salaries-2025-table-bees/) reads a single 12 MB salaries.csv, and a higher-education subset (dataviz.whro.org/salaries/college-salaries, coll_unis.csv, 5.7 MB); both are served without authentication, so the whole dataset is technically obtainable even though only search is offered. Gross paid in the calendar year, so partial-year and part-time people look low; no FTE or department. Article says some schools supplied base salary only and VCU excluded people at or under $10,000. George Mason is named in the article as one of the independent-payroll universities that supplied data by records request."
+        },
+        {
+          "name": "Commonwealth Data Point: Virginia State Salaries",
+          "url": "https://www.datapoint.apa.virginia.gov/salaries.php",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML table with per-page CSV export",
+          "latest_year": "2024 (per Virginia Tech library FAQ; not confirmed in the tool)",
+          "years_available": "multiple fiscal years via selector",
+          "fields": {
+            "name": "no",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Official Auditor of Public Accounts portal. Since FY2020 rows show only Employee ID, Agency, Salary, Bonuses, Total Salary: no names and no position titles (pre-2020 rows had Position but no name). Not usable for identifying teaching faculty. Page is an Angular app; I saw the template and export headers, not live rows."
+        }
+      ],
+      "notes": "Virginia FOIA (Va. Code 2.2-3705.1) makes salary records public but exempts records of employees whose annual pay rate is $10,000 or less. No official name-level statewide publication; the official portal is anonymized. No institution-published list found."
+    },
+    {
+      "institution": "Virginia Commonwealth University",
+      "state": "VA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "The Commonwealth Times: How Much Every VCU Employee Makes (Updated)",
+          "url": "https://commonwealthtimes.org/2026/08/17/how-much-every-vcu-employee-makes-updated/",
+          "publisher": "news",
+          "access": "bulk_download",
+          "format": "Google Sheets (downloadable as XLSX/CSV)",
+          "latest_year": "2026 (salary data pulled April 2026; earnings for tax year 2025)",
+          "years_available": "2026 snapshot only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "both"
+          },
+          "terms": "none seen; paper states the data is public information and an exact copy of what VCU supplied, with some names removed on request",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Student newspaper obtained the full VCU payroll by FOIA and links a public Google Sheet organized by name, title, department, salary, exact 2025 earnings, and bonuses (AY2024-25 and 2025-26). Separate sheet for VCU Health. Excludes employees paid under $10,000 per year and people employed only by MCV Physicians. I loaded the article and saw the sheet links but did not open the sheets, so FTE and contract-length columns are unconfirmed."
+        },
+        {
+          "name": "VCIJ at WHRO: Virginia Public Salary Database (calendar 2025)",
+          "url": "https://vcij.org/stories/search-our-virginia-salary-database",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search table backed by a CSV loaded in the browser",
+          "latest_year": "2025",
+          "years_available": "2025 only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen; no download button or reuse statement on the page",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "About 170,000 state employees across 212 agencies including all public universities, compiled from Department of Accounts payroll plus records requests to universities that run their own payroll. Columns: Agency, Name, Position, Total Gross YTD. The embedded tool (dataviz.whro.org/salaries/salaries-2025-table-bees/) reads a single 12 MB salaries.csv, and a higher-education subset (dataviz.whro.org/salaries/college-salaries, coll_unis.csv, 5.7 MB); both are served without authentication, so the whole dataset is technically obtainable even though only search is offered. Gross paid in the calendar year, so partial-year and part-time people look low; no FTE or department. Article says some schools supplied base salary only and VCU excluded people at or under $10,000. Article notes VCU excluded employees who earned $10,000 or less."
+        },
+        {
+          "name": "Commonwealth Data Point: Virginia State Salaries",
+          "url": "https://www.datapoint.apa.virginia.gov/salaries.php",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML table with per-page CSV export",
+          "latest_year": "2024 (per Virginia Tech library FAQ; not confirmed in the tool)",
+          "years_available": "multiple fiscal years via selector",
+          "fields": {
+            "name": "no",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Official Auditor of Public Accounts portal. Since FY2020 rows show only Employee ID, Agency, Salary, Bonuses, Total Salary: no names and no position titles (pre-2020 rows had Position but no name). Not usable for identifying teaching faculty. Page is an Angular app; I saw the template and export headers, not live rows."
+        }
+      ],
+      "notes": "Virginia FOIA (Va. Code 2.2-3705.1) makes salary records public but exempts records of employees whose annual pay rate is $10,000 or less. No official name-level statewide publication; the official portal is anonymized."
+    },
+    {
+      "institution": "West Virginia University",
+      "state": "WV",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "WV Checkbook: State of West Virginia Total Compensation",
+          "url": "https://www.wvcheckbook.gov/",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "OpenGov table with Download menu",
+          "latest_year": "2024 (calendar year; table updated 2026-02-12)",
+          "years_available": "2024 shown by default; other years not checked",
+          "fields": {
+            "name": "yes",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "State Auditor's portal (Special Reports > Total Compensation, hosted on stories.opengov.com). 62,587 rows for 2024; West Virginia University is the largest Department/Agency in the breakdown. Columns: year, first name, middle initial, last name, department/agency, year-to-date amount. No job title and no academic department, so teaching faculty cannot be identified from this source alone; it would have to be joined to a directory. Download menu seen but not used."
+        },
+        {
+          "name": "OpenTheBooks: West Virginia State Employees",
+          "url": "https://www.openthebooks.com/west-virginia-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "search_result_only",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. WVU entries with titles appeared in search results; page not loaded."
+        },
+        {
+          "name": "OpenPayrolls: West Virginia University",
+          "url": "https://openpayrolls.com/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML",
+          "latest_year": "2025",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Cloudflare bot check (CAPTCHA) blocks automated access; not bypassed",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Per-employee pages for 2022-2025 appeared in search results; page itself could not be loaded, so fields and coverage are unconfirmed."
+        }
+      ],
+      "notes": "The official download has no job title, which limits its use for identifying teaching-track faculty. WVU publishes no name-level list of its own that I could find."
+    },
+    {
+      "institution": "University of North Carolina at Chapel Hill",
+      "state": "NC",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "UNC Salary Information Database",
+          "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search with Excel export",
+          "latest_year": "2026 (snapshot as of 2026-09-30)",
+          "years_available": "current snapshot only; refreshed quarterly",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "click-through welcome page (no terms to accept beyond 'Click to Access'); no reuse restrictions stated",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "UNC System Office publication covering all 17 constituent institutions; filter Campus = UNC-CH. On-screen columns: campus, first, last, department, working title, salary. Excel export of the filtered set adds fields documented in the data definition sheet (dataDoc.php): institution, name, middle initial, age, initial hire date, job category, employee annual base salary, home department, primary working title. Permanent employees only, so temporary and per-course adjuncts are likely missing. Base salary is 'permanent, recurring' annual rate; 9- vs 12-month basis not indicated. Excludes UNC Health Care and UNC Press. I loaded the search form and data definitions but did not run the export, so any row cap is untested."
+        }
+      ],
+      "notes": "A UNC Health Sciences Library FAQ also points to a News & Observer database built from the same system data; I did not verify that it is still live."
+    },
+    {
+      "institution": "North Carolina State University",
+      "state": "NC",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "UNC Salary Information Database",
+          "url": "https://uncdm.northcarolina.edu/salaries/index.php",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search with Excel export",
+          "latest_year": "2026 (snapshot as of 2026-09-30)",
+          "years_available": "current snapshot only; refreshed quarterly",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "click-through welcome page (no terms to accept beyond 'Click to Access'); no reuse restrictions stated",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "UNC System Office publication covering all 17 constituent institutions; filter Campus = NCSU. On-screen columns: campus, first, last, department, working title, salary. Excel export of the filtered set adds fields documented in the data definition sheet (dataDoc.php): institution, name, middle initial, age, initial hire date, job category, employee annual base salary, home department, primary working title. Permanent employees only, so temporary and per-course adjuncts are likely missing. Base salary is 'permanent, recurring' annual rate; 9- vs 12-month basis not indicated. Excludes UNC Health Care and UNC Press. I loaded the search form and data definitions but did not run the export, so any row cap is untested."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "Clemson University",
+      "state": "SC",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Clemson Salary Reports (Office of Institutional Effectiveness / HR, on Clemson OPEN)",
+          "url": "https://open.clemson.edu/salary/",
+          "publisher": "institution",
+          "access": "bulk_download",
+          "format": "downloadable files: native spreadsheet files for FY2024-FY2026, PDF for FY2008-FY2023",
+          "latest_year": "FY2026 (posted 2025-10-16)",
+          "years_available": "FY2008-FY2026",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "base"
+          },
+          "terms": "hosted on a Digital Commons repository; no terms seen on the listing; a scripted request for the file returned 403, so downloads may need a browser",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Each year has four files: All Salaries Over $50,000, All Salaries $30,000-$50,000, Faculty Salaries Over $50,000, Faculty Salaries $30,000-$50,000; FY2025 and FY2026 add a combined 'Salary Report - All tabs' file. Effective floor is $30,000, which will drop part-time lecturers. Field details come from older PDFs as described in search results (department, state and Clemson titles, base pay plus supplements, 9- and 12-month base salaries); I loaded the listing and one item page but did not open a file, so the current column layout is unconfirmed."
+        },
+        {
+          "name": "SC Department of Administration State Salary Database",
+          "url": "https://www.admin.sc.gov/transparency/state-salaries",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML query form",
+          "latest_year": "2026 (last updated 2026-10-29)",
+          "years_available": "current snapshot only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "page says Admin does not guarantee accuracy and advises against using the data for comparison purposes; no scraping language seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Salary floor: only employees earning $50,000 or more are listed by name (SC FOIA releases lower pay only in ranges). Filter by agency (Clemson University is in the agency list), job title, first/last name; no export. 'Total compensation' is the greater of current annual salary or year-to-date earnings, plus a bonus column; the page warns university figures may not include all types of pay. No department, FTE, or 9/12-month basis."
+        }
+      ],
+      "notes": "Best-documented institution in the state because of the separate faculty file and the lower $30,000 floor."
+    },
+    {
+      "institution": "University of South Carolina",
+      "state": "SC",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "SC Department of Administration State Salary Database",
+          "url": "https://www.admin.sc.gov/transparency/state-salaries",
+          "publisher": "state",
+          "access": "search_only",
+          "format": "HTML query form",
+          "latest_year": "2026 (last updated 2026-10-29)",
+          "years_available": "current snapshot only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "page says Admin does not guarantee accuracy and advises against using the data for comparison purposes; no scraping language seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Salary floor: only employees earning $50,000 or more are listed by name (SC FOIA releases lower pay only in ranges). Filter by agency (University of South Carolina is in the agency list), job title, first/last name; no export. 'Total compensation' is the greater of current annual salary or year-to-date earnings, plus a bonus column; the page warns university figures may not include all types of pay. No department, FTE, or 9/12-month basis."
+        }
+      ],
+      "notes": "Only employees at $50,000 or more are disclosed by name, which will exclude many instructors and part-time faculty. No USC-published list found. The State newspaper has run a USC salary database (a syndicated copy described data as of June 30, 2023); not verified as current."
+    },
+    {
+      "institution": "Georgia Institute of Technology",
+      "state": "GA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Open Georgia: Salaries and Travel Reimbursements",
+          "url": "https://open.ga.gov/download.html",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "ZIP containing one comma-delimited TXT per fiscal year",
+          "latest_year": "FY2025",
+          "years_available": "FY2015-FY2025 (single all-years file, 96 MB, or about 10 MB per year)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "download page says files are used 'at your own risk'; data is an unaudited compilation by the Department of Audits and Accounts and an open record under Georgia law; no reuse restriction seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published under O.C.G.A. 50-6-27: name, title or functional area, salary, and travel for all personnel of every University System of Georgia institution (filter organization = Georgia Institute of Technology). Salary is the amount paid during the state fiscal year (July-June), so partial-year, part-time, and summer pay are mixed in with no FTE or contract-length field. Titles are broad state job titles. No department. A search interface is at open.ga.gov/openga/salaryTravel/index. Files not downloaded; column list taken from the disclaimer letter and download page."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of Georgia",
+      "state": "GA",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Open Georgia: Salaries and Travel Reimbursements",
+          "url": "https://open.ga.gov/download.html",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "ZIP containing one comma-delimited TXT per fiscal year",
+          "latest_year": "FY2025",
+          "years_available": "FY2015-FY2025 (single all-years file, 96 MB, or about 10 MB per year)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "download page says files are used 'at your own risk'; data is an unaudited compilation by the Department of Audits and Accounts and an open record under Georgia law; no reuse restriction seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Published under O.C.G.A. 50-6-27: name, title or functional area, salary, and travel for all personnel of every University System of Georgia institution (filter organization = University of Georgia). Salary is the amount paid during the state fiscal year (July-June), so partial-year, part-time, and summer pay are mixed in with no FTE or contract-length field. Titles are broad state job titles. No department. A search interface is at open.ga.gov/openga/salaryTravel/index. Files not downloaded; column list taken from the disclaimer letter and download page."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of Florida",
+      "state": "FL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Florida Board of Governors: Right to Know (State University System salaries)",
+          "url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search (Oracle APEX) with Excel download",
+          "latest_year": "Spring 2026",
+          "years_available": "current snapshot only (updated each term)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; notes say confidential or exempt information is excluded",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Linked from Florida Has a Right to Know (floridahasarighttoknow.myflorida.com). Covers all 12 state universities; filter University = UF. Columns: university, name, employment type (Salaried or OPS), job category, class title, annual compensation, funding source, FTE. 'Download Results' exports the current result set; the page says to clear all criteria to get the full dataset. One row per person per funding component, so a person can have several rows that must be summed. Includes OPS (temporary/adjunct) appointments with fractional FTE, which is useful for teaching-focused staff. Graduate assistants are listed without names. Class titles are standardized (Professor, Instructor, Lecturer, etc.). No department and no 9/12-month indicator. The state employee site salaries.myflorida.com covers only state agencies, not universities."
+        },
+        {
+          "name": "The Independent Florida Alligator: UF Salary Search",
+          "url": "https://www.alligator.org/page/salaries",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "HTML search table",
+          "latest_year": "Fall 2024",
+          "years_available": "Fall 2024 only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "site shows an ad-blocker/subscribe interstitial; no data terms seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Student newspaper tool built from UF Institutional Planning and Research data; searchable by employee, college, and department, with FTE and salary rate by pay plan. Adds the department field that the Board of Governors file lacks, but is a year and a half older."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "Florida State University",
+      "state": "FL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Florida Board of Governors: Right to Know (State University System salaries)",
+          "url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search (Oracle APEX) with Excel download",
+          "latest_year": "Spring 2026",
+          "years_available": "current snapshot only (updated each term)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; notes say confidential or exempt information is excluded",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Linked from Florida Has a Right to Know (floridahasarighttoknow.myflorida.com). Covers all 12 state universities; filter University = FSU. Columns: university, name, employment type (Salaried or OPS), job category, class title, annual compensation, funding source, FTE. 'Download Results' exports the current result set; the page says to clear all criteria to get the full dataset. One row per person per funding component, so a person can have several rows that must be summed. Includes OPS (temporary/adjunct) appointments with fractional FTE, which is useful for teaching-focused staff. Graduate assistants are listed without names. Class titles are standardized (Professor, Instructor, Lecturer, etc.). No department and no 9/12-month indicator. The state employee site salaries.myflorida.com covers only state agencies, not universities."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of South Florida",
+      "state": "FL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Florida Board of Governors: Right to Know (State University System salaries)",
+          "url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search (Oracle APEX) with Excel download",
+          "latest_year": "Spring 2026",
+          "years_available": "current snapshot only (updated each term)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; notes say confidential or exempt information is excluded",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Linked from Florida Has a Right to Know (floridahasarighttoknow.myflorida.com). Covers all 12 state universities; filter University = USF. Columns: university, name, employment type (Salaried or OPS), job category, class title, annual compensation, funding source, FTE. 'Download Results' exports the current result set; the page says to clear all criteria to get the full dataset. One row per person per funding component, so a person can have several rows that must be summed. Includes OPS (temporary/adjunct) appointments with fractional FTE, which is useful for teaching-focused staff. Graduate assistants are listed without names. Class titles are standardized (Professor, Instructor, Lecturer, etc.). No department and no 9/12-month indicator. The state employee site salaries.myflorida.com covers only state agencies, not universities."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of Central Florida",
+      "state": "FL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Florida Board of Governors: Right to Know (State University System salaries)",
+          "url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search (Oracle APEX) with Excel download",
+          "latest_year": "Spring 2026",
+          "years_available": "current snapshot only (updated each term)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; notes say confidential or exempt information is excluded",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Linked from Florida Has a Right to Know (floridahasarighttoknow.myflorida.com). Covers all 12 state universities; filter University = UCF. Columns: university, name, employment type (Salaried or OPS), job category, class title, annual compensation, funding source, FTE. 'Download Results' exports the current result set; the page says to clear all criteria to get the full dataset. One row per person per funding component, so a person can have several rows that must be summed. Includes OPS (temporary/adjunct) appointments with fractional FTE, which is useful for teaching-focused staff. Graduate assistants are listed without names. Class titles are standardized (Professor, Instructor, Lecturer, etc.). No department and no 9/12-month indicator. The state employee site salaries.myflorida.com covers only state agencies, not universities."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "Florida International University",
+      "state": "FL",
+      "best_access": "bulk_download",
+      "sources": [
+        {
+          "name": "Florida Board of Governors: Right to Know (State University System salaries)",
+          "url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+          "publisher": "state",
+          "access": "bulk_download",
+          "format": "HTML search (Oracle APEX) with Excel download",
+          "latest_year": "Spring 2026",
+          "years_available": "current snapshot only (updated each term)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "yes",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen; notes say confidential or exempt information is excluded",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Linked from Florida Has a Right to Know (floridahasarighttoknow.myflorida.com). Covers all 12 state universities; filter University = FIU. Columns: university, name, employment type (Salaried or OPS), job category, class title, annual compensation, funding source, FTE. 'Download Results' exports the current result set; the page says to clear all criteria to get the full dataset. One row per person per funding component, so a person can have several rows that must be summed. Includes OPS (temporary/adjunct) appointments with fractional FTE, which is useful for teaching-focused staff. Graduate assistants are listed without names. Class titles are standardized (Professor, Instructor, Lecturer, etc.). No department and no 9/12-month indicator. The state employee site salaries.myflorida.com covers only state agencies, not universities."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "institution": "University of Alabama",
+      "state": "AL",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Open UA Expenditures",
+          "url": "https://open.ua.edu/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form",
+          "latest_year": "FY2026 or later (not confirmed)",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Expenditure database required by Code of Alabama 41-4-65; includes the UA System Office. Category list includes PAYROLL; payments are searched by payee. One row per payment, so annual pay must be summed, and there is no title or department. I loaded the form and category list but ran no search."
+        },
+        {
+          "name": "OpenTheBooks: Alabama State Employees",
+          "url": "https://www.openthebooks.com/alabama-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. Page loaded (885,000+ salary rows statewide, 2016-2026); university rows with titles were seen in search results, not in my own test view."
+        },
+        {
+          "name": "OpenPayrolls: University of Alabama",
+          "url": "https://openpayrolls.com/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML",
+          "latest_year": "2025",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "Cloudflare bot check (CAPTCHA) blocks automated access; not bypassed",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Per-employee pages for 2022-2025 appeared in search results; page itself could not be loaded, so fields and coverage are unconfirmed."
+        }
+      ],
+      "notes": "No official list with titles. UA's institutional research office publishes only average faculty salaries by college and rank."
+    },
+    {
+      "institution": "Auburn University",
+      "state": "AL",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Auburn Open Alabama Financial Reports",
+          "url": "https://openalabama.auburn.edu/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search form",
+          "latest_year": "FY2027 (fiscal years selectable 2010-2027)",
+          "years_available": "FY2010-FY2027",
+          "fields": {
+            "name": "yes",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Controller's expenditure database under Code of Alabama 41-4-65; includes Auburn University at Montgomery. Type filter offers Payroll, Vendor, or Both; search by employee name, funding source, check month, fiscal year. Payment-level rows with no title or department. Form loaded, no search run."
+        },
+        {
+          "name": "OpenTheBooks: Alabama State Employees",
+          "url": "https://www.openthebooks.com/alabama-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. Page loaded (885,000+ salary rows statewide, 2016-2026); university rows with titles were seen in search results, not in my own test view."
+        },
+        {
+          "name": "Auburn Budget and Planning: AU Salary List",
+          "url": "https://ausalary.auburn.edu/salarylist",
+          "publisher": "institution",
+          "access": "records_request",
+          "format": "web application behind Auburn single sign-on",
+          "latest_year": "current",
+          "years_available": "unknown",
+          "fields": {
+            "name": "yes",
+            "title": "unknown",
+            "department": "unknown",
+            "fte": "unknown",
+            "appointment_months": "unknown",
+            "pay_type": "unknown"
+          },
+          "terms": "requires a valid Auburn email and password",
+          "verified": "blocked",
+          "checked": "2026-11-16",
+          "notes": "Auburn Libraries' FAQ says current salary data is here but only for Auburn account holders; the URL redirects to a Microsoft login. Not publicly usable; listed so nobody rediscovers it. The same FAQ says printed budgets with salary data are in Special Collections and Archives."
+        }
+      ],
+      "notes": "The real salary list exists but is login-restricted; outside access to titles would need a records request."
+    },
+    {
+      "institution": "University of Alabama at Birmingham",
+      "state": "AL",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "UAB Expenditure Transactions",
+          "url": "https://strepas1.it.uab.edu/apex/f?p=140:1",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "HTML search (Oracle APEX)",
+          "latest_year": "FY2027 (fiscal years selectable 2010-2027)",
+          "years_available": "FY2010-FY2027",
+          "fields": {
+            "name": "yes",
+            "title": "no",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "gross"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by fiscal year, month, category (SALARY WAGES), and payee. UAB Libraries' FAQ says this replaced the printed salary book after 2019: it shows amounts by payment date rather than an annual salary, has no department, and gives only a sub-category such as 'SALARY -- INSTR/FELL/FACULTY'. Only state-paid salary is included, not practice-plan, grant, or contract income. Payee name is needed to search, so there is no way to list everyone."
+        },
+        {
+          "name": "OpenTheBooks: Alabama State Employees",
+          "url": "https://www.openthebooks.com/alabama-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. Page loaded (885,000+ salary rows statewide, 2016-2026); university rows with titles were seen in search results, not in my own test view."
+        }
+      ],
+      "notes": "Clinical faculty pay will be badly understated in the official source."
+    },
+    {
+      "institution": "University of Mississippi",
+      "state": "MS",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OpenTheBooks: Mississippi State Employees",
+          "url": "https://www.openthebooks.com/mississippi-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. University of Mississippi rows for 2024 and 2025 were visible, with the university itself named as the source; Mississippi State rows were not checked."
+        }
+      ],
+      "notes": "No official online source. Transparency Mississippi (transparency.ms.gov, loaded) has only aggregate workforce reports. Official name-level data would require a Mississippi Public Records Act request to the university; I did not locate or verify a request portal. The institution publishes only aggregate or pay-grade information."
+    },
+    {
+      "institution": "Mississippi State University",
+      "state": "MS",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OpenTheBooks: Mississippi State Employees",
+          "url": "https://www.openthebooks.com/mississippi-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. University of Mississippi rows for 2024 and 2025 were visible, with the university itself named as the source; Mississippi State rows were not checked."
+        }
+      ],
+      "notes": "No official online source. Transparency Mississippi (transparency.ms.gov, loaded) has only aggregate workforce reports. Official name-level data would require a Mississippi Public Records Act request to the university; I did not locate or verify a request portal. The institution publishes only aggregate or pay-grade information. Mississippi State coverage in the aggregator is unconfirmed, so treat this as records_request if it is absent."
+    },
+    {
+      "institution": "University of Tennessee, Knoxville",
+      "state": "TN",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "UT System Employee Salaries Dashboard",
+          "url": "https://tennessee.edu/about/facts-figures/data-dashboards/human-resources/salary/",
+          "publisher": "institution",
+          "access": "search_only",
+          "format": "Power BI embedded report",
+          "latest_year": "2026 (data as of 2026-01-23)",
+          "years_available": "current snapshot only",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "none seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Base salaries of all paid, regular, active UT employees across campuses; buttons filter by campus (UTK, UTC, UTM, UTHSC, UTS, IPS, UTIA and others) and by employee name or primary position title. Columns: institution, employee name, primary position title, base salary. No department, FTE, or 9/12-month basis, and no additional pay. No export button visible; Power BI visuals sometimes allow 'export data' from the visual menu, which I did not test. Regular employees only, so term adjuncts are likely excluded."
+        }
+      ],
+      "notes": "The state salary search (salary.app.tn.gov) lists state agencies only and does not include UT. UTK's own data site (data.utk.edu) shows compensation aggregates only."
+    },
+    {
+      "institution": "University of Kentucky",
+      "state": "KY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "Lexington Herald-Leader: 2023-2024 University of Kentucky Salaries Lookup Database",
+          "url": "https://www.kentucky.com/news/local/education/article283780143.html",
+          "publisher": "news",
+          "access": "search_only",
+          "format": "embedded HTML search",
+          "latest_year": "2023-24",
+          "years_available": "2023-24 here; a 2021-22 edition was published in August 2022",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "yes",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "base"
+          },
+          "terms": "newspaper site with metered paywall; no data-specific terms seen",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Obtained from UK by open records request; nearly 24,900 employees. Searchable by name, college, department, salary, and job title; an empty search returns everything. Base salaries only. Two years stale; no 2024-25 or 2025-26 edition found."
+        },
+        {
+          "name": "OpenTheBooks: Kentucky State Employees",
+          "url": "https://www.openthebooks.com/kentucky-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. University of Kentucky rows for 2024 and 2025 and University of Louisville rows for 2023 were visible, each citing the university as source."
+        }
+      ],
+      "notes": "transparency.ky.gov salary search excludes universities and says to contact the school. UK itself publishes no name-level list that I could find; current data would need an Open Records Act request."
+    },
+    {
+      "institution": "University of Louisville",
+      "state": "KY",
+      "best_access": "search_only",
+      "sources": [
+        {
+          "name": "OpenTheBooks: Kentucky State Employees",
+          "url": "https://www.openthebooks.com/kentucky-state-employees/",
+          "publisher": "third_party",
+          "access": "search_only",
+          "format": "HTML table",
+          "latest_year": "2025",
+          "years_available": "roughly 2016-2025 (varies by employer)",
+          "fields": {
+            "name": "yes",
+            "title": "yes",
+            "department": "no",
+            "fte": "no",
+            "appointment_months": "no",
+            "pay_type": "unknown"
+          },
+          "terms": "none seen on the search page; site terms not reviewed",
+          "verified": "loaded",
+          "checked": "2026-11-16",
+          "notes": "Search by year, employer, name. Columns: year, employer, name, title, annual wages, source. Result sets are capped at the top 10,000 rows per query and there is no export, so full extraction would need many filtered queries. University of Kentucky rows for 2024 and 2025 and University of Louisville rows for 2023 were visible, each citing the university as source."
+        }
+      ],
+      "notes": "No official or news database found. UofL HR publishes only a staff salary structure (pay grades). Kentucky Attorney General decisions confirm UofL payroll records are obtainable by Open Records Act request, which is the realistic route to complete, current data; I did not verify a request portal."
+    }
+  ]
+}

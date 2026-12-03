@@ -1,0 +1,4739 @@
+{
+ "method": {
+  "statistic": "Medians throughout. Ratios are teaching-track pay divided by the median tenure-line pay at the equivalent rank.",
+  "rank_equivalence": "Teaching Assistant, Associate and full Professor (or the local equivalent title) are compared with the same tenure-line rank. Where a campus has no professorial teaching titles, Lecturer or Instructor is compared with Assistant Professor and Senior Lecturer with Associate Professor. A third rung (Principal Lecturer, Master Instructor) is also compared with Associate Professor.",
+  "excluded": "Clinical, research, visiting, adjunct, emeritus, practice, named and administrative professor titles. One row per person: the largest appointment.",
+  "salary_basis": {
+   "exact": "Full-time base rate converted to a nine-month equivalent using the source's FTE and service months.",
+   "rate": "Annual base rate as published; service months not given. Part-time rows dropped where the source flags them.",
+   "earnings": "Pay received in the calendar year; FTE and service months not given."
+  },
+  "within_department": "Each teaching-track member is compared only with tenure-line faculty of the equivalent rank in the same department, and a department needs at least two of them.",
+  "ratio_percentiles": "ratio_p10 to ratio_p90 are percentiles of the individual within-department ratios on a campus: a tenth of its teaching-track faculty fall below ratio_p10 and a tenth above ratio_p90.",
+  "below_every_colleague": "Share of teaching-track faculty paid less than the lowest-paid tenure-line colleague of the equivalent rank in their department, where there are at least three.",
+  "research_multiplier": "Implied pay for an hour of research relative to an hour of teaching. Teaching-track pay sets the price of teaching and a tenure-line member is assumed to split time evenly between teaching and research, so the multiplier is 2 / ratio - 1.",
+  "cost": "Cost of raising each teaching-track member to a share of the same-rank tenure-line median in their department (campus-wide median where the department has too few), as a share of the combined nine-month pay of the teaching-track and tenure-line faculty compared. Base pay only.",
+  "spread": "Mean pay difference between two same-rank colleagues in a department as a share of their mean pay (twice the Gini coefficient), median over departments with at least five people on each track.",
+  "rank_ranges": "Percentiles of pay at each rank on each track, where each person's pay is divided by the median tenure-line assistant professor's pay in their own department (at least two such assistant professors).",
+  "fields": "Departments are assigned to broad fields by keywords in their names.",
+  "seniority": "Campus-wide ratio of medians within bands of years in the current position (Clemson) or since the current job started (Oregon).",
+  "suppression": "Comparisons with fewer than 5 people on either side are omitted.",
+  "retrieved": "2026-11-16 to 2026-11-17"
+ },
+ "campuses": [
+  {
+   "name": "Arizona State University",
+   "source": "asu-state-press",
+   "data_year": "2025",
+   "source_url": "https://raw.githubusercontent.com/TheStatePress/SalaryList/HEAD/data-csv/2025.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 335,
+     "campus_wide": {
+      "ratio": 0.674,
+      "share_teaching_higher": 0.061
+     },
+     "n_tenure_line": 495,
+     "median_teaching": 68565,
+     "median_tenure_line": 101765,
+     "within_department": {
+      "n_teaching_matched": 274,
+      "ratio": 0.74,
+      "share_teaching_higher": 0.002
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 187,
+     "campus_wide": {
+      "ratio": 0.67,
+      "share_teaching_higher": 0.055
+     },
+     "n_tenure_line": 658,
+     "median_teaching": 78797,
+     "median_tenure_line": 117642,
+     "within_department": {
+      "n_teaching_matched": 150,
+      "ratio": 0.692,
+      "share_teaching_higher": 0.01
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 114,
+     "campus_wide": {
+      "ratio": 0.552,
+      "share_teaching_higher": 0.034
+     },
+     "n_tenure_line": 547,
+     "median_teaching": 85880,
+     "median_tenure_line": 155571,
+     "within_department": {
+      "n_teaching_matched": 95,
+      "ratio": 0.603,
+      "share_teaching_higher": 0.005
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 636,
+     "campus_wide": {
+      "ratio": 0.661,
+      "share_teaching_higher": 0.054
+     },
+     "within_department": {
+      "n_teaching_matched": 519,
+      "ratio": 0.702,
+      "share_teaching_higher": 0.006
+     }
+    }
+   ]
+  },
+  {
+   "name": "Clemson University",
+   "source": "clemson-salary-report",
+   "data_year": "FY2026",
+   "source_url": "https://open.clemson.edu/salary/52/",
+   "salary_basis": "exact",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 230,
+     "campus_wide": {
+      "ratio": 0.663,
+      "share_teaching_higher": 0.069
+     },
+     "n_tenure_line": 278,
+     "median_teaching": 61388,
+     "median_tenure_line": 92580,
+     "within_department": {
+      "n_teaching_matched": 202,
+      "ratio": 0.694,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 250,
+     "campus_wide": {
+      "ratio": 0.679,
+      "share_teaching_higher": 0.088
+     },
+     "n_tenure_line": 316,
+     "median_teaching": 67443,
+     "median_tenure_line": 103920,
+     "within_department": {
+      "n_teaching_matched": 237,
+      "ratio": 0.683,
+      "share_teaching_higher": 0.014
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 480,
+     "campus_wide": {
+      "ratio": 0.674,
+      "share_teaching_higher": 0.079
+     },
+     "within_department": {
+      "n_teaching_matched": 439,
+      "ratio": 0.691,
+      "share_teaching_higher": 0.009
+     }
+    }
+   ]
+  },
+  {
+   "name": "Colorado State University",
+   "source": "colorado-state-report",
+   "data_year": "2026",
+   "source_url": "https://www.ir.colostate.edu/wp-content/uploads/sites/21/2023/07/CSU_Compensation_Report.xlsx",
+   "salary_basis": "exact",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 126,
+     "campus_wide": {
+      "ratio": 0.617,
+      "share_teaching_higher": 0.063
+     },
+     "n_tenure_line": 203,
+     "median_teaching": 58671,
+     "median_tenure_line": 95088,
+     "within_department": {
+      "n_teaching_matched": 111,
+      "ratio": 0.69,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 145,
+     "campus_wide": {
+      "ratio": 0.654,
+      "share_teaching_higher": 0.12
+     },
+     "n_tenure_line": 352,
+     "median_teaching": 64540,
+     "median_tenure_line": 108144,
+     "within_department": {
+      "n_teaching_matched": 136,
+      "ratio": 0.718,
+      "share_teaching_higher": 0.012
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 271,
+     "campus_wide": {
+      "ratio": 0.653,
+      "share_teaching_higher": 0.101
+     },
+     "within_department": {
+      "n_teaching_matched": 247,
+      "ratio": 0.715,
+      "share_teaching_higher": 0.008
+     }
+    }
+   ]
+  },
+  {
+   "name": "Florida A&M University",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 87,
+     "campus_wide": {
+      "ratio": 0.872,
+      "share_teaching_higher": 0.337
+     },
+     "n_tenure_line": 122,
+     "median_teaching": 71742,
+     "median_tenure_line": 82257
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 87,
+     "campus_wide": {
+      "ratio": 0.872,
+      "share_teaching_higher": 0.337
+     }
+    }
+   ]
+  },
+  {
+   "name": "Florida Atlantic University",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 164,
+     "campus_wide": {
+      "ratio": 0.837,
+      "share_teaching_higher": 0.301
+     },
+     "n_tenure_line": 149,
+     "median_teaching": 71376,
+     "median_tenure_line": 85272
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 164,
+     "campus_wide": {
+      "ratio": 0.837,
+      "share_teaching_higher": 0.301
+     }
+    }
+   ]
+  },
+  {
+   "name": "Florida Gulf Coast University",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 6,
+     "campus_wide": {
+      "ratio": 0.844,
+      "share_teaching_higher": 0.201
+     },
+     "n_tenure_line": 152,
+     "median_teaching": 63102,
+     "median_tenure_line": 74764
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 6,
+     "campus_wide": {
+      "ratio": 0.844,
+      "share_teaching_higher": 0.201
+     }
+    }
+   ]
+  },
+  {
+   "name": "Florida International University",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 495,
+     "campus_wide": {
+      "ratio": 0.936,
+      "share_teaching_higher": 0.383
+     },
+     "n_tenure_line": 217,
+     "median_teaching": 93096,
+     "median_tenure_line": 99500
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 495,
+     "campus_wide": {
+      "ratio": 0.936,
+      "share_teaching_higher": 0.383
+     }
+    }
+   ]
+  },
+  {
+   "name": "Florida Polytechnic University",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 13,
+     "campus_wide": {
+      "ratio": 0.897,
+      "share_teaching_higher": 0.304
+     },
+     "n_tenure_line": 61,
+     "median_teaching": 80882,
+     "median_tenure_line": 90168
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 13,
+     "campus_wide": {
+      "ratio": 0.897,
+      "share_teaching_higher": 0.304
+     }
+    }
+   ]
+  },
+  {
+   "name": "Iowa State University",
+   "source": "iowa-salary-book",
+   "data_year": "FY2026",
+   "source_url": "https://idh-be.iowa.gov/api/v1/datasets/1001/rows.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 141,
+     "campus_wide": {
+      "ratio": 0.534,
+      "share_teaching_higher": 0.055
+     },
+     "n_tenure_line": 210,
+     "median_teaching": 56559,
+     "median_tenure_line": 105998
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 122,
+     "campus_wide": {
+      "ratio": 0.615,
+      "share_teaching_higher": 0.066
+     },
+     "n_tenure_line": 348,
+     "median_teaching": 69396,
+     "median_tenure_line": 112870
+    },
+    {
+     "rank": "full",
+     "n_teaching": 110,
+     "campus_wide": {
+      "ratio": 0.585,
+      "share_teaching_higher": 0.071
+     },
+     "n_tenure_line": 312,
+     "median_teaching": 86138,
+     "median_tenure_line": 147302
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 373,
+     "campus_wide": {
+      "ratio": 0.59,
+      "share_teaching_higher": 0.065
+     }
+    }
+   ]
+  },
+  {
+   "name": "Missouri University of Science and Technology",
+   "source": "missouri-salary-report",
+   "data_year": "2025-26",
+   "source_url": "https://mospace.umsystem.edu/handle/10355/43679",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 34,
+     "campus_wide": {
+      "ratio": 0.786,
+      "share_teaching_higher": 0.19
+     },
+     "n_tenure_line": 56,
+     "median_teaching": 79020,
+     "median_tenure_line": 100517,
+     "within_department": {
+      "n_teaching_matched": 27,
+      "ratio": 0.787,
+      "share_teaching_higher": 0.093
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 25,
+     "campus_wide": {
+      "ratio": 0.794,
+      "share_teaching_higher": 0.18
+     },
+     "n_tenure_line": 81,
+     "median_teaching": 85309,
+     "median_tenure_line": 107474,
+     "within_department": {
+      "n_teaching_matched": 19,
+      "ratio": 0.835,
+      "share_teaching_higher": 0.094
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 16,
+     "campus_wide": {
+      "ratio": 0.599,
+      "share_teaching_higher": 0.048
+     },
+     "n_tenure_line": 99,
+     "median_teaching": 86516,
+     "median_tenure_line": 144448,
+     "within_department": {
+      "n_teaching_matched": 14,
+      "ratio": 0.613,
+      "share_teaching_higher": 0.03
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 75,
+     "campus_wide": {
+      "ratio": 0.723,
+      "share_teaching_higher": 0.146
+     },
+     "within_department": {
+      "n_teaching_matched": 60,
+      "ratio": 0.758,
+      "share_teaching_higher": 0.073
+     }
+    }
+   ]
+  },
+  {
+   "name": "New College of Florida",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 6,
+     "campus_wide": {
+      "ratio": 0.916,
+      "share_teaching_higher": 0.274
+     },
+     "n_tenure_line": 42,
+     "median_teaching": 74166,
+     "median_tenure_line": 81000
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 6,
+     "campus_wide": {
+      "ratio": 0.916,
+      "share_teaching_higher": 0.274
+     }
+    }
+   ]
+  },
+  {
+   "name": "North Carolina State University",
+   "source": "unc-salary-database",
+   "data_year": "2026",
+   "source_url": "https://uncdm.northcarolina.edu/salaries/index.php",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 129,
+     "campus_wide": {
+      "ratio": 0.721,
+      "share_teaching_higher": 0.182
+     },
+     "n_tenure_line": 300,
+     "median_teaching": 75141,
+     "median_tenure_line": 104157,
+     "within_department": {
+      "n_teaching_matched": 111,
+      "ratio": 0.772,
+      "share_teaching_higher": 0.035
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 100,
+     "campus_wide": {
+      "ratio": 0.743,
+      "share_teaching_higher": 0.132
+     },
+     "n_tenure_line": 352,
+     "median_teaching": 87752,
+     "median_tenure_line": 118108,
+     "within_department": {
+      "n_teaching_matched": 85,
+      "ratio": 0.783,
+      "share_teaching_higher": 0.003
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 65,
+     "campus_wide": {
+      "ratio": 0.721,
+      "share_teaching_higher": 0.114
+     },
+     "n_tenure_line": 507,
+     "median_teaching": 110535,
+     "median_tenure_line": 153306,
+     "within_department": {
+      "n_teaching_matched": 47,
+      "ratio": 0.692,
+      "share_teaching_higher": 0.048
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 294,
+     "campus_wide": {
+      "ratio": 0.722,
+      "share_teaching_higher": 0.145
+     },
+     "within_department": {
+      "n_teaching_matched": 243,
+      "ratio": 0.769,
+      "share_teaching_higher": 0.029
+     }
+    }
+   ]
+  },
+  {
+   "name": "Ohio State University",
+   "source": "ohio-state-salaries",
+   "data_year": "2026",
+   "source_url": "https://apps.hr.osu.edu/public/documents/salaries/2026-Salaries-Combined.xlsx",
+   "salary_basis": "exact",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 163,
+     "campus_wide": {
+      "ratio": 0.8,
+      "share_teaching_higher": 0.303
+     },
+     "n_tenure_line": 706,
+     "median_teaching": 79175,
+     "median_tenure_line": 98964,
+     "within_department": {
+      "n_teaching_matched": 134,
+      "ratio": 0.781,
+      "share_teaching_higher": 0.038
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 97,
+     "campus_wide": {
+      "ratio": 0.886,
+      "share_teaching_higher": 0.373
+     },
+     "n_tenure_line": 820,
+     "median_teaching": 101561,
+     "median_tenure_line": 114632,
+     "within_department": {
+      "n_teaching_matched": 86,
+      "ratio": 0.822,
+      "share_teaching_higher": 0.159
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 40,
+     "campus_wide": {
+      "ratio": 0.764,
+      "share_teaching_higher": 0.268
+     },
+     "n_tenure_line": 1241,
+     "median_teaching": 124486,
+     "median_tenure_line": 162861,
+     "within_department": {
+      "n_teaching_matched": 36,
+      "ratio": 0.678,
+      "share_teaching_higher": 0.036
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 300,
+     "campus_wide": {
+      "ratio": 0.806,
+      "share_teaching_higher": 0.319
+     },
+     "within_department": {
+      "n_teaching_matched": 256,
+      "ratio": 0.779,
+      "share_teaching_higher": 0.08
+     }
+    }
+   ]
+  },
+  {
+   "name": "St. Jerome's University",
+   "source": "ontario-salary-disclosure",
+   "data_year": "2025",
+   "source_url": "https://www.ontario.ca/public-sector-salary-disclosure/2025/all-sectors-and-seconded-employees/",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "all ranks",
+     "n_teaching": 5,
+     "campus_wide": {
+      "ratio": 0.742,
+      "share_teaching_higher": 0.097
+     }
+    }
+   ]
+  },
+  {
+   "name": "Texas A&M University",
+   "source": "texas-college-salaries",
+   "data_year": "2026",
+   "source_url": "https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 179,
+     "campus_wide": {
+      "ratio": 0.687,
+      "share_teaching_higher": 0.091
+     },
+     "n_tenure_line": 468,
+     "median_teaching": 74000,
+     "median_tenure_line": 107708,
+     "within_department": {
+      "n_teaching_matched": 160,
+      "ratio": 0.71,
+      "share_teaching_higher": 0.016
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 173,
+     "campus_wide": {
+      "ratio": 0.689,
+      "share_teaching_higher": 0.133
+     },
+     "n_tenure_line": 461,
+     "median_teaching": 86054,
+     "median_tenure_line": 124922,
+     "within_department": {
+      "n_teaching_matched": 155,
+      "ratio": 0.68,
+      "share_teaching_higher": 0.029
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 62,
+     "campus_wide": {
+      "ratio": 0.59,
+      "share_teaching_higher": 0.103
+     },
+     "n_tenure_line": 800,
+     "median_teaching": 104412,
+     "median_tenure_line": 176911,
+     "within_department": {
+      "n_teaching_matched": 60,
+      "ratio": 0.641,
+      "share_teaching_higher": 0.037
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 414,
+     "campus_wide": {
+      "ratio": 0.673,
+      "share_teaching_higher": 0.109
+     },
+     "within_department": {
+      "n_teaching_matched": 375,
+      "ratio": 0.682,
+      "share_teaching_higher": 0.026
+     }
+    }
+   ]
+  },
+  {
+   "name": "Texas Tech University",
+   "source": "texas-college-salaries",
+   "data_year": "2025",
+   "source_url": "https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 155,
+     "campus_wide": {
+      "ratio": 0.639,
+      "share_teaching_higher": 0.123
+     },
+     "n_tenure_line": 347,
+     "median_teaching": 57000,
+     "median_tenure_line": 89220,
+     "within_department": {
+      "n_teaching_matched": 130,
+      "ratio": 0.695,
+      "share_teaching_higher": 0.043
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 67,
+     "campus_wide": {
+      "ratio": 0.67,
+      "share_teaching_higher": 0.13
+     },
+     "n_tenure_line": 321,
+     "median_teaching": 64061,
+     "median_tenure_line": 95619,
+     "within_department": {
+      "n_teaching_matched": 47,
+      "ratio": 0.655,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 222,
+     "campus_wide": {
+      "ratio": 0.662,
+      "share_teaching_higher": 0.126
+     },
+     "within_department": {
+      "n_teaching_matched": 177,
+      "ratio": 0.685,
+      "share_teaching_higher": 0.031
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Berkeley",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 16,
+     "campus_wide": {
+      "ratio": 0.987,
+      "share_teaching_higher": 0.432
+     },
+     "n_tenure_line": 302,
+     "median_teaching": 129358,
+     "median_tenure_line": 131071
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 12,
+     "campus_wide": {
+      "ratio": 0.941,
+      "share_teaching_higher": 0.35
+     },
+     "n_tenure_line": 319,
+     "median_teaching": 148750,
+     "median_tenure_line": 158000
+    },
+    {
+     "rank": "full",
+     "n_teaching": 11,
+     "campus_wide": {
+      "ratio": 0.772,
+      "share_teaching_higher": 0.234
+     },
+     "n_tenure_line": 725,
+     "median_teaching": 182283,
+     "median_tenure_line": 236267
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 39,
+     "campus_wide": {
+      "ratio": 0.901,
+      "share_teaching_higher": 0.319
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Davis",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 23,
+     "campus_wide": {
+      "ratio": 1.037,
+      "share_teaching_higher": 0.491
+     },
+     "n_tenure_line": 205,
+     "median_teaching": 125367,
+     "median_tenure_line": 120850
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 30,
+     "campus_wide": {
+      "ratio": 1.031,
+      "share_teaching_higher": 0.553
+     },
+     "n_tenure_line": 254,
+     "median_teaching": 148100,
+     "median_tenure_line": 143638
+    },
+    {
+     "rank": "full",
+     "n_teaching": 10,
+     "campus_wide": {
+      "ratio": 0.894,
+      "share_teaching_higher": 0.341
+     },
+     "n_tenure_line": 552,
+     "median_teaching": 176200,
+     "median_tenure_line": 197108
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 63,
+     "campus_wide": {
+      "ratio": 1.014,
+      "share_teaching_higher": 0.471
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Irvine",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 20,
+     "campus_wide": {
+      "ratio": 0.896,
+      "share_teaching_higher": 0.386
+     },
+     "n_tenure_line": 207,
+     "median_teaching": 104992,
+     "median_tenure_line": 117150
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 45,
+     "campus_wide": {
+      "ratio": 0.986,
+      "share_teaching_higher": 0.456
+     },
+     "n_tenure_line": 229,
+     "median_teaching": 138850,
+     "median_tenure_line": 140867
+    },
+    {
+     "rank": "full",
+     "n_teaching": 27,
+     "campus_wide": {
+      "ratio": 0.853,
+      "share_teaching_higher": 0.258
+     },
+     "n_tenure_line": 645,
+     "median_teaching": 165383,
+     "median_tenure_line": 193833
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 92,
+     "campus_wide": {
+      "ratio": 0.9,
+      "share_teaching_higher": 0.338
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Los Angeles",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 9,
+     "campus_wide": {
+      "ratio": 0.428,
+      "share_teaching_higher": 0.151
+     },
+     "n_tenure_line": 278,
+     "median_teaching": 59083,
+     "median_tenure_line": 138021
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 8,
+     "campus_wide": {
+      "ratio": 0.795,
+      "share_teaching_higher": 0.186
+     },
+     "n_tenure_line": 280,
+     "median_teaching": 129492,
+     "median_tenure_line": 162804
+    },
+    {
+     "rank": "full",
+     "n_teaching": 7,
+     "campus_wide": {
+      "ratio": 0.685,
+      "share_teaching_higher": 0.116
+     },
+     "n_tenure_line": 895,
+     "median_teaching": 177650,
+     "median_tenure_line": 259183
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 24,
+     "campus_wide": {
+      "ratio": 0.764,
+      "share_teaching_higher": 0.139
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Merced",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 17,
+     "campus_wide": {
+      "ratio": 0.94,
+      "share_teaching_higher": 0.342
+     },
+     "n_tenure_line": 78,
+     "median_teaching": 107400,
+     "median_tenure_line": 114267
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 14,
+     "campus_wide": {
+      "ratio": 0.971,
+      "share_teaching_higher": 0.425
+     },
+     "n_tenure_line": 106,
+     "median_teaching": 132217,
+     "median_tenure_line": 136117
+    },
+    {
+     "rank": "full",
+     "n_teaching": 8,
+     "campus_wide": {
+      "ratio": 0.874,
+      "share_teaching_higher": 0.293
+     },
+     "n_tenure_line": 118,
+     "median_teaching": 148625,
+     "median_tenure_line": 170008
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 39,
+     "campus_wide": {
+      "ratio": 0.94,
+      "share_teaching_higher": 0.362
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Riverside",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 45,
+     "campus_wide": {
+      "ratio": 0.954,
+      "share_teaching_higher": 0.429
+     },
+     "n_tenure_line": 167,
+     "median_teaching": 110100,
+     "median_tenure_line": 115417
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 25,
+     "campus_wide": {
+      "ratio": 0.991,
+      "share_teaching_higher": 0.429
+     },
+     "n_tenure_line": 256,
+     "median_teaching": 135825,
+     "median_tenure_line": 137050
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 73,
+     "campus_wide": {
+      "ratio": 0.958,
+      "share_teaching_higher": 0.414
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, San Diego",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 60,
+     "campus_wide": {
+      "ratio": 0.878,
+      "share_teaching_higher": 0.397
+     },
+     "n_tenure_line": 236,
+     "median_teaching": 113717,
+     "median_tenure_line": 129450
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 54,
+     "campus_wide": {
+      "ratio": 0.891,
+      "share_teaching_higher": 0.406
+     },
+     "n_tenure_line": 254,
+     "median_teaching": 134238,
+     "median_tenure_line": 150595
+    },
+    {
+     "rank": "full",
+     "n_teaching": 51,
+     "campus_wide": {
+      "ratio": 0.758,
+      "share_teaching_higher": 0.199
+     },
+     "n_tenure_line": 626,
+     "median_teaching": 162767,
+     "median_tenure_line": 214712
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 165,
+     "campus_wide": {
+      "ratio": 0.86,
+      "share_teaching_higher": 0.293
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Santa Barbara",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 32,
+     "campus_wide": {
+      "ratio": 0.987,
+      "share_teaching_higher": 0.477
+     },
+     "n_tenure_line": 157,
+     "median_teaching": 117808,
+     "median_tenure_line": 119300
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 21,
+     "campus_wide": {
+      "ratio": 0.971,
+      "share_teaching_higher": 0.421
+     },
+     "n_tenure_line": 213,
+     "median_teaching": 141125,
+     "median_tenure_line": 145317
+    },
+    {
+     "rank": "full",
+     "n_teaching": 33,
+     "campus_wide": {
+      "ratio": 0.811,
+      "share_teaching_higher": 0.27
+     },
+     "n_tenure_line": 527,
+     "median_teaching": 184533,
+     "median_tenure_line": 227458
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 86,
+     "campus_wide": {
+      "ratio": 0.905,
+      "share_teaching_higher": 0.334
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of California, Santa Cruz",
+   "source": "california-sco",
+   "data_year": "2025",
+   "source_url": "https://gcc.sco.ca.gov/Reports/RawExport.aspx",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 16,
+     "campus_wide": {
+      "ratio": 0.918,
+      "share_teaching_higher": 0.437
+     },
+     "n_tenure_line": 142,
+     "median_teaching": 115475,
+     "median_tenure_line": 125825
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 20,
+     "campus_wide": {
+      "ratio": 1.028,
+      "share_teaching_higher": 0.532
+     },
+     "n_tenure_line": 141,
+     "median_teaching": 152017,
+     "median_tenure_line": 147900
+    },
+    {
+     "rank": "full",
+     "n_teaching": 14,
+     "campus_wide": {
+      "ratio": 0.822,
+      "share_teaching_higher": 0.27
+     },
+     "n_tenure_line": 290,
+     "median_teaching": 164458,
+     "median_tenure_line": 200017
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 50,
+     "campus_wide": {
+      "ratio": 0.922,
+      "share_teaching_higher": 0.393
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Central Florida",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 566,
+     "campus_wide": {
+      "ratio": 0.823,
+      "share_teaching_higher": 0.31
+     },
+     "n_tenure_line": 291,
+     "median_teaching": 76335,
+     "median_tenure_line": 92700
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 566,
+     "campus_wide": {
+      "ratio": 0.823,
+      "share_teaching_higher": 0.31
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Florida",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 451,
+     "campus_wide": {
+      "ratio": 0.732,
+      "share_teaching_higher": 0.249
+     },
+     "n_tenure_line": 1499,
+     "median_teaching": 91961,
+     "median_tenure_line": 125585
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 451,
+     "campus_wide": {
+      "ratio": 0.732,
+      "share_teaching_higher": 0.249
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Houston",
+   "source": "texas-college-salaries",
+   "data_year": "2026",
+   "source_url": "https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 54,
+     "campus_wide": {
+      "ratio": 0.745,
+      "share_teaching_higher": 0.176
+     },
+     "n_tenure_line": 255,
+     "median_teaching": 75974,
+     "median_tenure_line": 101999,
+     "within_department": {
+      "n_teaching_matched": 37,
+      "ratio": 0.835,
+      "share_teaching_higher": 0.116
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 76,
+     "campus_wide": {
+      "ratio": 0.812,
+      "share_teaching_higher": 0.192
+     },
+     "n_tenure_line": 300,
+     "median_teaching": 85182,
+     "median_tenure_line": 104858,
+     "within_department": {
+      "n_teaching_matched": 66,
+      "ratio": 0.778,
+      "share_teaching_higher": 0.075
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 30,
+     "campus_wide": {
+      "ratio": 0.621,
+      "share_teaching_higher": 0.052
+     },
+     "n_tenure_line": 470,
+     "median_teaching": 97668,
+     "median_tenure_line": 157168,
+     "within_department": {
+      "n_teaching_matched": 24,
+      "ratio": 0.681,
+      "share_teaching_higher": 0.014
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 160,
+     "campus_wide": {
+      "ratio": 0.745,
+      "share_teaching_higher": 0.149
+     },
+     "within_department": {
+      "n_teaching_matched": 127,
+      "ratio": 0.762,
+      "share_teaching_higher": 0.066
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Illinois Chicago",
+   "source": "illinois-gray-book",
+   "data_year": "2026-27",
+   "source_url": "https://www.trustees.uillinois.edu/trustees/resources/26-27-Gray-Book-Chicago.docx",
+   "salary_basis": "exact",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 20,
+     "campus_wide": {
+      "ratio": 0.838,
+      "share_teaching_higher": 0.234
+     },
+     "n_tenure_line": 213,
+     "median_teaching": 95863,
+     "median_tenure_line": 114363,
+     "within_department": {
+      "n_teaching_matched": 11,
+      "ratio": 0.885,
+      "share_teaching_higher": 0.089
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 12,
+     "campus_wide": {
+      "ratio": 0.783,
+      "share_teaching_higher": 0.118
+     },
+     "n_tenure_line": 335,
+     "median_teaching": 107021,
+     "median_tenure_line": 136669,
+     "within_department": {
+      "n_teaching_matched": 5,
+      "ratio": 0.898,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 5,
+     "campus_wide": {
+      "ratio": 0.662,
+      "share_teaching_higher": 0.017
+     },
+     "n_tenure_line": 418,
+     "median_teaching": 121052,
+     "median_tenure_line": 182928
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 37,
+     "campus_wide": {
+      "ratio": 0.804,
+      "share_teaching_higher": 0.146
+     },
+     "within_department": {
+      "n_teaching_matched": 18,
+      "ratio": 0.886,
+      "share_teaching_higher": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Illinois Urbana-Champaign",
+   "source": "illinois-gray-book",
+   "data_year": "2026-27",
+   "source_url": "https://www.trustees.uillinois.edu/trustees/resources/26-27-Gray-Book-Chicago.docx",
+   "salary_basis": "exact",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 143,
+     "campus_wide": {
+      "ratio": 0.861,
+      "share_teaching_higher": 0.306
+     },
+     "n_tenure_line": 556,
+     "median_teaching": 88266,
+     "median_tenure_line": 102538,
+     "within_department": {
+      "n_teaching_matched": 132,
+      "ratio": 0.847,
+      "share_teaching_higher": 0.113
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 102,
+     "campus_wide": {
+      "ratio": 0.858,
+      "share_teaching_higher": 0.307
+     },
+     "n_tenure_line": 543,
+     "median_teaching": 101798,
+     "median_tenure_line": 118636,
+     "within_department": {
+      "n_teaching_matched": 88,
+      "ratio": 0.828,
+      "share_teaching_higher": 0.043
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 34,
+     "campus_wide": {
+      "ratio": 0.721,
+      "share_teaching_higher": 0.231
+     },
+     "n_tenure_line": 890,
+     "median_teaching": 125656,
+     "median_tenure_line": 174338,
+     "within_department": {
+      "n_teaching_matched": 31,
+      "ratio": 0.719,
+      "share_teaching_higher": 0.007
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 279,
+     "campus_wide": {
+      "ratio": 0.84,
+      "share_teaching_higher": 0.292
+     },
+     "within_department": {
+      "n_teaching_matched": 251,
+      "ratio": 0.828,
+      "share_teaching_higher": 0.069
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Iowa",
+   "source": "iowa-salary-book",
+   "data_year": "FY2026",
+   "source_url": "https://idh-be.iowa.gov/api/v1/datasets/1001/rows.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 117,
+     "campus_wide": {
+      "ratio": 0.574,
+      "share_teaching_higher": 0.117
+     },
+     "n_tenure_line": 322,
+     "median_teaching": 65083,
+     "median_tenure_line": 113368
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 117,
+     "campus_wide": {
+      "ratio": 0.634,
+      "share_teaching_higher": 0.165
+     },
+     "n_tenure_line": 362,
+     "median_teaching": 74684,
+     "median_tenure_line": 117788
+    },
+    {
+     "rank": "full",
+     "n_teaching": 43,
+     "campus_wide": {
+      "ratio": 0.692,
+      "share_teaching_higher": 0.222
+     },
+     "n_tenure_line": 594,
+     "median_teaching": 116443,
+     "median_tenure_line": 168208
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 277,
+     "campus_wide": {
+      "ratio": 0.605,
+      "share_teaching_higher": 0.161
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Massachusetts Amherst",
+   "source": "massachusetts-cthru",
+   "data_year": "2025",
+   "source_url": "https://cthru.data.socrata.com/resource/9ttk-7vz6.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 221,
+     "campus_wide": {
+      "ratio": 0.667,
+      "share_teaching_higher": 0.118
+     },
+     "n_tenure_line": 269,
+     "median_teaching": 72000,
+     "median_tenure_line": 108000
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 268,
+     "campus_wide": {
+      "ratio": 0.845,
+      "share_teaching_higher": 0.275
+     },
+     "n_tenure_line": 288,
+     "median_teaching": 107428,
+     "median_tenure_line": 127078
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 489,
+     "campus_wide": {
+      "ratio": 0.785,
+      "share_teaching_higher": 0.207
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Massachusetts Boston",
+   "source": "massachusetts-cthru",
+   "data_year": "2025",
+   "source_url": "https://cthru.data.socrata.com/resource/9ttk-7vz6.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 71,
+     "campus_wide": {
+      "ratio": 0.689,
+      "share_teaching_higher": 0.026
+     },
+     "n_tenure_line": 138,
+     "median_teaching": 67000,
+     "median_tenure_line": 97295
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 124,
+     "campus_wide": {
+      "ratio": 0.764,
+      "share_teaching_higher": 0.102
+     },
+     "n_tenure_line": 179,
+     "median_teaching": 92960,
+     "median_tenure_line": 121662
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 195,
+     "campus_wide": {
+      "ratio": 0.711,
+      "share_teaching_higher": 0.079
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Massachusetts Dartmouth",
+   "source": "massachusetts-cthru",
+   "data_year": "2025",
+   "source_url": "https://cthru.data.socrata.com/resource/9ttk-7vz6.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 79,
+     "campus_wide": {
+      "ratio": 0.756,
+      "share_teaching_higher": 0.14
+     },
+     "n_tenure_line": 56,
+     "median_teaching": 76357,
+     "median_tenure_line": 101000
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 49,
+     "campus_wide": {
+      "ratio": 0.771,
+      "share_teaching_higher": 0.123
+     },
+     "n_tenure_line": 98,
+     "median_teaching": 87451,
+     "median_tenure_line": 113446
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 128,
+     "campus_wide": {
+      "ratio": 0.77,
+      "share_teaching_higher": 0.131
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Massachusetts Lowell",
+   "source": "massachusetts-cthru",
+   "data_year": "2025",
+   "source_url": "https://cthru.data.socrata.com/resource/9ttk-7vz6.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 42,
+     "campus_wide": {
+      "ratio": 0.84,
+      "share_teaching_higher": 0.175
+     },
+     "n_tenure_line": 95,
+     "median_teaching": 92452,
+     "median_tenure_line": 110062
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 60,
+     "campus_wide": {
+      "ratio": 0.841,
+      "share_teaching_higher": 0.163
+     },
+     "n_tenure_line": 166,
+     "median_teaching": 109570,
+     "median_tenure_line": 130338
+    },
+    {
+     "rank": "full",
+     "n_teaching": 13,
+     "campus_wide": {
+      "ratio": 0.713,
+      "share_teaching_higher": 0.032
+     },
+     "n_tenure_line": 129,
+     "median_teaching": 126309,
+     "median_tenure_line": 177065
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 115,
+     "campus_wide": {
+      "ratio": 0.831,
+      "share_teaching_higher": 0.152
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Michigan",
+   "source": "michigan-salary-disclosure",
+   "data_year": "2024-25",
+   "source_url": "https://obp.umich.edu/wp-content/uploads/pubdata/mandatoryreports/salary_disclosure_2024.pdf",
+   "salary_basis": "exact",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 510,
+     "campus_wide": {
+      "ratio": 0.593,
+      "share_teaching_higher": 0.123
+     },
+     "n_tenure_line": 733,
+     "median_teaching": 65440,
+     "median_tenure_line": 110289,
+     "within_department": {
+      "n_teaching_matched": 404,
+      "ratio": 0.634,
+      "share_teaching_higher": 0.133
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 584,
+     "campus_wide": {
+      "ratio": 0.622,
+      "share_teaching_higher": 0.131
+     },
+     "n_tenure_line": 761,
+     "median_teaching": 84089,
+     "median_tenure_line": 135265,
+     "within_department": {
+      "n_teaching_matched": 441,
+      "ratio": 0.693,
+      "share_teaching_higher": 0.083
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 1094,
+     "campus_wide": {
+      "ratio": 0.609,
+      "share_teaching_higher": 0.128
+     },
+     "within_department": {
+      "n_teaching_matched": 845,
+      "ratio": 0.653,
+      "share_teaching_higher": 0.107
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Michigan-Dearborn",
+   "source": "michigan-salary-disclosure",
+   "data_year": "2024-25",
+   "source_url": "https://obp.umich.edu/wp-content/uploads/pubdata/mandatoryreports/salary_disclosure_2024.pdf",
+   "salary_basis": "exact",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 88,
+     "campus_wide": {
+      "ratio": 0.52,
+      "share_teaching_higher": 0.029
+     },
+     "n_tenure_line": 42,
+     "median_teaching": 52530,
+     "median_tenure_line": 101024,
+     "within_department": {
+      "n_teaching_matched": 53,
+      "ratio": 0.676,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 157,
+     "campus_wide": {
+      "ratio": 0.652,
+      "share_teaching_higher": 0.069
+     },
+     "n_tenure_line": 120,
+     "median_teaching": 60335,
+     "median_tenure_line": 92468,
+     "within_department": {
+      "n_teaching_matched": 133,
+      "ratio": 0.682,
+      "share_teaching_higher": 0.003
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 245,
+     "campus_wide": {
+      "ratio": 0.641,
+      "share_teaching_higher": 0.062
+     },
+     "within_department": {
+      "n_teaching_matched": 186,
+      "ratio": 0.679,
+      "share_teaching_higher": 0.003
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Michigan-Flint",
+   "source": "michigan-salary-disclosure",
+   "data_year": "2024-25",
+   "source_url": "https://obp.umich.edu/wp-content/uploads/pubdata/mandatoryreports/salary_disclosure_2024.pdf",
+   "salary_basis": "exact",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 85,
+     "campus_wide": {
+      "ratio": 0.67,
+      "share_teaching_higher": 0.093
+     },
+     "n_tenure_line": 45,
+     "median_teaching": 54237,
+     "median_tenure_line": 81000,
+     "within_department": {
+      "n_teaching_matched": 50,
+      "ratio": 0.65,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 131,
+     "campus_wide": {
+      "ratio": 0.663,
+      "share_teaching_higher": 0.058
+     },
+     "n_tenure_line": 72,
+     "median_teaching": 62189,
+     "median_tenure_line": 93753,
+     "within_department": {
+      "n_teaching_matched": 116,
+      "ratio": 0.688,
+      "share_teaching_higher": 0.026
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 216,
+     "campus_wide": {
+      "ratio": 0.665,
+      "share_teaching_higher": 0.068
+     },
+     "within_department": {
+      "n_teaching_matched": 166,
+      "ratio": 0.686,
+      "share_teaching_higher": 0.016
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Missouri",
+   "source": "missouri-salary-report",
+   "data_year": "2025-26",
+   "source_url": "https://mospace.umsystem.edu/handle/10355/43679",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 234,
+     "campus_wide": {
+      "ratio": 0.868,
+      "share_teaching_higher": 0.296
+     },
+     "n_tenure_line": 241,
+     "median_teaching": 83600,
+     "median_tenure_line": 96361,
+     "within_department": {
+      "n_teaching_matched": 156,
+      "ratio": 0.771,
+      "share_teaching_higher": 0.111
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 117,
+     "campus_wide": {
+      "ratio": 0.873,
+      "share_teaching_higher": 0.365
+     },
+     "n_tenure_line": 337,
+     "median_teaching": 100507,
+     "median_tenure_line": 115100,
+     "within_department": {
+      "n_teaching_matched": 101,
+      "ratio": 0.802,
+      "share_teaching_higher": 0.178
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 57,
+     "campus_wide": {
+      "ratio": 0.676,
+      "share_teaching_higher": 0.206
+     },
+     "n_tenure_line": 363,
+     "median_teaching": 114855,
+     "median_tenure_line": 170000,
+     "within_department": {
+      "n_teaching_matched": 47,
+      "ratio": 0.735,
+      "share_teaching_higher": 0.111
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 408,
+     "campus_wide": {
+      "ratio": 0.841,
+      "share_teaching_higher": 0.303
+     },
+     "within_department": {
+      "n_teaching_matched": 304,
+      "ratio": 0.784,
+      "share_teaching_higher": 0.136
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Missouri-Kansas City",
+   "source": "missouri-salary-report",
+   "data_year": "2025-26",
+   "source_url": "https://mospace.umsystem.edu/handle/10355/43679",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 57,
+     "campus_wide": {
+      "ratio": 0.844,
+      "share_teaching_higher": 0.292
+     },
+     "n_tenure_line": 79,
+     "median_teaching": 73326,
+     "median_tenure_line": 86920,
+     "within_department": {
+      "n_teaching_matched": 33,
+      "ratio": 0.689,
+      "share_teaching_higher": 0.05
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 40,
+     "campus_wide": {
+      "ratio": 0.807,
+      "share_teaching_higher": 0.282
+     },
+     "n_tenure_line": 116,
+     "median_teaching": 80745,
+     "median_tenure_line": 100052,
+     "within_department": {
+      "n_teaching_matched": 24,
+      "ratio": 0.649,
+      "share_teaching_higher": 0.022
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 27,
+     "campus_wide": {
+      "ratio": 0.719,
+      "share_teaching_higher": 0.158
+     },
+     "n_tenure_line": 118,
+     "median_teaching": 95204,
+     "median_tenure_line": 132444,
+     "within_department": {
+      "n_teaching_matched": 17,
+      "ratio": 0.66,
+      "share_teaching_higher": 0.129
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 124,
+     "campus_wide": {
+      "ratio": 0.791,
+      "share_teaching_higher": 0.254
+     },
+     "within_department": {
+      "n_teaching_matched": 74,
+      "ratio": 0.671,
+      "share_teaching_higher": 0.059
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Missouri-St. Louis",
+   "source": "missouri-salary-report",
+   "data_year": "2025-26",
+   "source_url": "https://mospace.umsystem.edu/handle/10355/43679",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 54,
+     "campus_wide": {
+      "ratio": 0.815,
+      "share_teaching_higher": 0.255
+     },
+     "n_tenure_line": 42,
+     "median_teaching": 65853,
+     "median_tenure_line": 80785,
+     "within_department": {
+      "n_teaching_matched": 33,
+      "ratio": 0.938,
+      "share_teaching_higher": 0.312
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 44,
+     "campus_wide": {
+      "ratio": 0.772,
+      "share_teaching_higher": 0.197
+     },
+     "n_tenure_line": 81,
+     "median_teaching": 68590,
+     "median_tenure_line": 88817,
+     "within_department": {
+      "n_teaching_matched": 25,
+      "ratio": 0.845,
+      "share_teaching_higher": 0.186
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 23,
+     "campus_wide": {
+      "ratio": 0.712,
+      "share_teaching_higher": 0.069
+     },
+     "n_tenure_line": 62,
+     "median_teaching": 70240,
+     "median_tenure_line": 98599,
+     "within_department": {
+      "n_teaching_matched": 9,
+      "ratio": 0.756,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 121,
+     "campus_wide": {
+      "ratio": 0.774,
+      "share_teaching_higher": 0.19
+     },
+     "within_department": {
+      "n_teaching_matched": 67,
+      "ratio": 0.845,
+      "share_teaching_higher": 0.208
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of New Mexico",
+   "source": "unm-salary-book",
+   "data_year": "2026",
+   "source_url": "https://sunshine.unm.edu/cache/salary-book.json",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 182,
+     "campus_wide": {
+      "ratio": 0.785,
+      "share_teaching_higher": 0.28
+     },
+     "n_tenure_line": 364,
+     "median_teaching": 75000,
+     "median_tenure_line": 95536,
+     "within_department": {
+      "n_teaching_matched": 146,
+      "ratio": 0.872,
+      "share_teaching_higher": 0.181
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 115,
+     "campus_wide": {
+      "ratio": 0.79,
+      "share_teaching_higher": 0.245
+     },
+     "n_tenure_line": 300,
+     "median_teaching": 83960,
+     "median_tenure_line": 107966,
+     "within_department": {
+      "n_teaching_matched": 76,
+      "ratio": 0.759,
+      "share_teaching_higher": 0.088
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 297,
+     "campus_wide": {
+      "ratio": 0.788,
+      "share_teaching_higher": 0.268
+     },
+     "within_department": {
+      "n_teaching_matched": 222,
+      "ratio": 0.819,
+      "share_teaching_higher": 0.153
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of North Carolina at Chapel Hill",
+   "source": "unc-salary-database",
+   "data_year": "2026",
+   "source_url": "https://uncdm.northcarolina.edu/salaries/index.php",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 158,
+     "campus_wide": {
+      "ratio": 0.573,
+      "share_teaching_higher": 0.096
+     },
+     "n_tenure_line": 457,
+     "median_teaching": 72934,
+     "median_tenure_line": 127308,
+     "within_department": {
+      "n_teaching_matched": 143,
+      "ratio": 0.685,
+      "share_teaching_higher": 0.037
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 115,
+     "campus_wide": {
+      "ratio": 0.537,
+      "share_teaching_higher": 0.119
+     },
+     "n_tenure_line": 475,
+     "median_teaching": 80135,
+     "median_tenure_line": 149165,
+     "within_department": {
+      "n_teaching_matched": 101,
+      "ratio": 0.652,
+      "share_teaching_higher": 0.032
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 75,
+     "campus_wide": {
+      "ratio": 0.474,
+      "share_teaching_higher": 0.084
+     },
+     "n_tenure_line": 641,
+     "median_teaching": 86528,
+     "median_tenure_line": 182651,
+     "within_department": {
+      "n_teaching_matched": 68,
+      "ratio": 0.586,
+      "share_teaching_higher": 0.04
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 348,
+     "campus_wide": {
+      "ratio": 0.537,
+      "share_teaching_higher": 0.1
+     },
+     "within_department": {
+      "n_teaching_matched": 312,
+      "ratio": 0.657,
+      "share_teaching_higher": 0.037
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of North Florida",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 228,
+     "campus_wide": {
+      "ratio": 0.774,
+      "share_teaching_higher": 0.206
+     },
+     "n_tenure_line": 127,
+     "median_teaching": 61892,
+     "median_tenure_line": 80000
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 228,
+     "campus_wide": {
+      "ratio": 0.774,
+      "share_teaching_higher": 0.206
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Northern Iowa",
+   "source": "iowa-salary-book",
+   "data_year": "FY2026",
+   "source_url": "https://idh-be.iowa.gov/api/v1/datasets/1001/rows.csv",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 23,
+     "campus_wide": {
+      "ratio": 0.827,
+      "share_teaching_higher": 0.091
+     },
+     "n_tenure_line": 44,
+     "median_teaching": 56585,
+     "median_tenure_line": 68412
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 14,
+     "campus_wide": {
+      "ratio": 0.891,
+      "share_teaching_higher": 0.299
+     },
+     "n_tenure_line": 104,
+     "median_teaching": 66715,
+     "median_tenure_line": 74877
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 37,
+     "campus_wide": {
+      "ratio": 0.838,
+      "share_teaching_higher": 0.214
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Oregon",
+   "source": "oregon-personnel-list",
+   "data_year": "2025-26",
+   "source_url": "https://uoregon.sharepoint.com/:b:/s/UOInstitutionalResearchPublicMaterials/IQBNH2t_wE6dR4LPEpxgTIF2AdBkoxxg9XxSdncj8BOnl5M",
+   "salary_basis": "exact",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 149,
+     "campus_wide": {
+      "ratio": 0.709,
+      "share_teaching_higher": 0.108
+     },
+     "n_tenure_line": 178,
+     "median_teaching": 67704,
+     "median_tenure_line": 95514,
+     "within_department": {
+      "n_teaching_matched": 101,
+      "ratio": 0.668,
+      "share_teaching_higher": 0.033
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 102,
+     "campus_wide": {
+      "ratio": 0.742,
+      "share_teaching_higher": 0.132
+     },
+     "n_tenure_line": 295,
+     "median_teaching": 81024,
+     "median_tenure_line": 109191,
+     "within_department": {
+      "n_teaching_matched": 80,
+      "ratio": 0.673,
+      "share_teaching_higher": 0.001
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 92,
+     "campus_wide": {
+      "ratio": 0.502,
+      "share_teaching_higher": 0.016
+     },
+     "n_tenure_line": 342,
+     "median_teaching": 76340,
+     "median_tenure_line": 152106,
+     "within_department": {
+      "n_teaching_matched": 72,
+      "ratio": 0.535,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 343,
+     "campus_wide": {
+      "ratio": 0.641,
+      "share_teaching_higher": 0.083
+     },
+     "within_department": {
+      "n_teaching_matched": 253,
+      "ratio": 0.64,
+      "share_teaching_higher": 0.013
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of South Florida",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 413,
+     "campus_wide": {
+      "ratio": 0.75,
+      "share_teaching_higher": 0.218
+     },
+     "n_tenure_line": 502,
+     "median_teaching": 60000,
+     "median_tenure_line": 80008
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 413,
+     "campus_wide": {
+      "ratio": 0.75,
+      "share_teaching_higher": 0.218
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Texas at Austin",
+   "source": "texas-college-salaries",
+   "data_year": "2026",
+   "source_url": "https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 209,
+     "campus_wide": {
+      "ratio": 0.533,
+      "share_teaching_higher": 0.034
+     },
+     "n_tenure_line": 401,
+     "median_teaching": 60936,
+     "median_tenure_line": 114359,
+     "within_department": {
+      "n_teaching_matched": 160,
+      "ratio": 0.561,
+      "share_teaching_higher": 0.017
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 121,
+     "campus_wide": {
+      "ratio": 0.562,
+      "share_teaching_higher": 0.035
+     },
+     "n_tenure_line": 456,
+     "median_teaching": 74471,
+     "median_tenure_line": 132599,
+     "within_department": {
+      "n_teaching_matched": 101,
+      "ratio": 0.583,
+      "share_teaching_higher": 0.009
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 31,
+     "campus_wide": {
+      "ratio": 0.564,
+      "share_teaching_higher": 0.057
+     },
+     "n_tenure_line": 875,
+     "median_teaching": 109000,
+     "median_tenure_line": 193348,
+     "within_department": {
+      "n_teaching_matched": 27,
+      "ratio": 0.488,
+      "share_teaching_higher": 0.003
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 361,
+     "campus_wide": {
+      "ratio": 0.55,
+      "share_teaching_higher": 0.038
+     },
+     "within_department": {
+      "n_teaching_matched": 288,
+      "ratio": 0.568,
+      "share_teaching_higher": 0.011
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Texas at Dallas",
+   "source": "texas-college-salaries",
+   "data_year": "2026",
+   "source_url": "https://drive.google.com/drive/folders/1RHnj46y3B5X8T4siwudKJOBmuJYDAMRF",
+   "salary_basis": "rate",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 105,
+     "campus_wide": {
+      "ratio": 0.576,
+      "share_teaching_higher": 0.035
+     },
+     "n_tenure_line": 211,
+     "median_teaching": 64999,
+     "median_tenure_line": 112799,
+     "within_department": {
+      "n_teaching_matched": 94,
+      "ratio": 0.679,
+      "share_teaching_higher": 0.0
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 102,
+     "campus_wide": {
+      "ratio": 0.587,
+      "share_teaching_higher": 0.042
+     },
+     "n_tenure_line": 148,
+     "median_teaching": 79107,
+     "median_tenure_line": 134702,
+     "within_department": {
+      "n_teaching_matched": 94,
+      "ratio": 0.591,
+      "share_teaching_higher": 0.027
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 62,
+     "campus_wide": {
+      "ratio": 0.522,
+      "share_teaching_higher": 0.011
+     },
+     "n_tenure_line": 249,
+     "median_teaching": 94191,
+     "median_tenure_line": 180594,
+     "within_department": {
+      "n_teaching_matched": 61,
+      "ratio": 0.55,
+      "share_teaching_higher": 0.001
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 269,
+     "campus_wide": {
+      "ratio": 0.572,
+      "share_teaching_higher": 0.03
+     },
+     "within_department": {
+      "n_teaching_matched": 249,
+      "ratio": 0.6,
+      "share_teaching_higher": 0.01
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Toronto",
+   "source": "ontario-salary-disclosure",
+   "data_year": "2025",
+   "source_url": "https://www.ontario.ca/public-sector-salary-disclosure/2025/all-sectors-and-seconded-employees/",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 287,
+     "campus_wide": {
+      "ratio": 0.894,
+      "share_teaching_higher": 0.326
+     },
+     "n_tenure_line": 458,
+     "median_teaching": 142172,
+     "median_tenure_line": 159081,
+     "within_department": {
+      "n_teaching_matched": 149,
+      "ratio": 0.864,
+      "share_teaching_higher": 0.268
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 188,
+     "campus_wide": {
+      "ratio": 0.922,
+      "share_teaching_higher": 0.397
+     },
+     "n_tenure_line": 548,
+     "median_teaching": 187967,
+     "median_tenure_line": 203800,
+     "within_department": {
+      "n_teaching_matched": 130,
+      "ratio": 0.92,
+      "share_teaching_higher": 0.338
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 159,
+     "campus_wide": {
+      "ratio": 0.783,
+      "share_teaching_higher": 0.228
+     },
+     "n_tenure_line": 1283,
+     "median_teaching": 191701,
+     "median_tenure_line": 244733,
+     "within_department": {
+      "n_teaching_matched": 152,
+      "ratio": 0.828,
+      "share_teaching_higher": 0.252
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 634,
+     "campus_wide": {
+      "ratio": 0.866,
+      "share_teaching_higher": 0.297
+     },
+     "within_department": {
+      "n_teaching_matched": 431,
+      "ratio": 0.87,
+      "share_teaching_higher": 0.27
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Waterloo",
+   "source": "ontario-salary-disclosure",
+   "data_year": "2025",
+   "source_url": "https://www.ontario.ca/public-sector-salary-disclosure/2025/all-sectors-and-seconded-employees/",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 73,
+     "campus_wide": {
+      "ratio": 0.879,
+      "share_teaching_higher": 0.306
+     },
+     "n_tenure_line": 183,
+     "median_teaching": 125797,
+     "median_tenure_line": 143142
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 163,
+     "campus_wide": {
+      "ratio": 0.932,
+      "share_teaching_higher": 0.384
+     },
+     "n_tenure_line": 436,
+     "median_teaching": 174516,
+     "median_tenure_line": 187198
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 236,
+     "campus_wide": {
+      "ratio": 0.92,
+      "share_teaching_higher": 0.371
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of West Florida",
+   "source": "florida-bog",
+   "data_year": "Spring 2026",
+   "source_url": "https://prod.flbog.net/ords/f?p=140:1::::::",
+   "salary_basis": "rate",
+   "teaching_titles": "lecturer",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 104,
+     "campus_wide": {
+      "ratio": 0.812,
+      "share_teaching_higher": 0.285
+     },
+     "n_tenure_line": 101,
+     "median_teaching": 74759,
+     "median_tenure_line": 92035
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 104,
+     "campus_wide": {
+      "ratio": 0.812,
+      "share_teaching_higher": 0.285
+     }
+    }
+   ]
+  },
+  {
+   "name": "University of Wisconsin-Madison",
+   "source": "wisconsin-wuu",
+   "data_year": "2026",
+   "source_url": "https://drive.google.com/drive/folders/1kpRy_g0RB04DE2HWsEGa7aareKl6vdIj",
+   "salary_basis": "exact",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 45,
+     "campus_wide": {
+      "ratio": 0.752,
+      "share_teaching_higher": 0.14
+     },
+     "n_tenure_line": 604,
+     "median_teaching": 103036,
+     "median_tenure_line": 137014,
+     "within_department": {
+      "n_teaching_matched": 41,
+      "ratio": 0.792,
+      "share_teaching_higher": 0.046
+     }
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 29,
+     "campus_wide": {
+      "ratio": 0.854,
+      "share_teaching_higher": 0.276
+     },
+     "n_tenure_line": 483,
+     "median_teaching": 136274,
+     "median_tenure_line": 159500,
+     "within_department": {
+      "n_teaching_matched": 24,
+      "ratio": 0.754,
+      "share_teaching_higher": 0.045
+     }
+    },
+    {
+     "rank": "full",
+     "n_teaching": 36,
+     "campus_wide": {
+      "ratio": 0.608,
+      "share_teaching_higher": 0.142
+     },
+     "n_tenure_line": 1270,
+     "median_teaching": 128740,
+     "median_tenure_line": 211856,
+     "within_department": {
+      "n_teaching_matched": 33,
+      "ratio": 0.504,
+      "share_teaching_higher": 0.002
+     }
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 110,
+     "campus_wide": {
+      "ratio": 0.672,
+      "share_teaching_higher": 0.163
+     },
+     "within_department": {
+      "n_teaching_matched": 98,
+      "ratio": 0.668,
+      "share_teaching_higher": 0.024
+     }
+    }
+   ]
+  },
+  {
+   "name": "York University",
+   "source": "ontario-salary-disclosure",
+   "data_year": "2025",
+   "source_url": "https://www.ontario.ca/public-sector-salary-disclosure/2025/all-sectors-and-seconded-employees/",
+   "salary_basis": "earnings",
+   "teaching_titles": "teaching professor",
+   "comparisons": [
+    {
+     "rank": "assistant",
+     "n_teaching": 35,
+     "campus_wide": {
+      "ratio": 0.998,
+      "share_teaching_higher": 0.461
+     },
+     "n_tenure_line": 164,
+     "median_teaching": 142203,
+     "median_tenure_line": 142520
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 67,
+     "campus_wide": {
+      "ratio": 0.838,
+      "share_teaching_higher": 0.236
+     },
+     "n_tenure_line": 474,
+     "median_teaching": 150881,
+     "median_tenure_line": 180051
+    },
+    {
+     "rank": "full",
+     "n_teaching": 6,
+     "campus_wide": {
+      "ratio": 0.895,
+      "share_teaching_higher": 0.272
+     },
+     "n_tenure_line": 335,
+     "median_teaching": 195403,
+     "median_tenure_line": 218308
+    },
+    {
+     "rank": "all ranks",
+     "n_teaching": 108,
+     "campus_wide": {
+      "ratio": 0.889,
+      "share_teaching_higher": 0.27
+     }
+    }
+   ]
+  }
+ ],
+ "departments": [
+  {
+   "campus": "Arizona State University",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 29,
+   "ratio": 0.719,
+   "share_teaching_higher": 0.003,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 15,
+     "n_tenure_line": 27,
+     "median_teaching": 93000,
+     "median_tenure_line": 122650
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 9,
+     "n_tenure_line": 23,
+     "median_teaching": 99790,
+     "median_tenure_line": 143400
+    },
+    {
+     "rank": "full",
+     "n_teaching": 5,
+     "n_tenure_line": 13,
+     "median_teaching": 116220,
+     "median_tenure_line": 186130
+    }
+   ]
+  },
+  {
+   "campus": "Clemson University",
+   "field": "computer science",
+   "teaching_titles": "lecturer",
+   "n_teaching_matched": 11,
+   "ratio": 0.656,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 5,
+     "n_tenure_line": 12,
+     "median_teaching": 84609,
+     "median_tenure_line": 128908
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 6,
+     "n_tenure_line": 11,
+     "median_teaching": 95640,
+     "median_tenure_line": 149240
+    }
+   ]
+  },
+  {
+   "campus": "Colorado State University",
+   "field": "computer science",
+   "teaching_titles": "lecturer",
+   "n_teaching_matched": 5,
+   "ratio": 0.673,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 5,
+     "n_tenure_line": 11,
+     "median_teaching": 83206,
+     "median_tenure_line": 123564
+    }
+   ]
+  },
+  {
+   "campus": "North Carolina State University",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 14,
+   "ratio": 0.75,
+   "share_teaching_higher": 0.033,
+   "ranks": [
+    {
+     "rank": "associate",
+     "n_teaching": 7,
+     "n_tenure_line": 22,
+     "median_teaching": 116282,
+     "median_tenure_line": 148426
+    }
+   ]
+  },
+  {
+   "campus": "Ohio State University",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 13,
+   "ratio": 0.845,
+   "share_teaching_higher": 0.037,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 6,
+     "n_tenure_line": 10,
+     "median_teaching": 115313,
+     "median_tenure_line": 136774
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 6,
+     "n_tenure_line": 14,
+     "median_teaching": 130568,
+     "median_tenure_line": 155051
+    }
+   ]
+  },
+  {
+   "campus": "Texas A&M University",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 17,
+   "ratio": 0.702,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 6,
+     "n_tenure_line": 15,
+     "median_teaching": 89719,
+     "median_tenure_line": 130240
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 10,
+     "n_tenure_line": 10,
+     "median_teaching": 112073,
+     "median_tenure_line": 156708
+    }
+   ]
+  },
+  {
+   "campus": "University of Houston",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 5,
+   "ratio": 0.735,
+   "share_teaching_higher": 0.0,
+   "ranks": []
+  },
+  {
+   "campus": "University of Illinois Urbana-Champaign",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 26,
+   "ratio": 0.939,
+   "share_teaching_higher": 0.176,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 10,
+     "n_tenure_line": 34,
+     "median_teaching": 146474,
+     "median_tenure_line": 149724
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 8,
+     "n_tenure_line": 23,
+     "median_teaching": 168444,
+     "median_tenure_line": 179770
+    },
+    {
+     "rank": "full",
+     "n_teaching": 8,
+     "n_tenure_line": 47,
+     "median_teaching": 185831,
+     "median_tenure_line": 229523
+    }
+   ]
+  },
+  {
+   "campus": "University of Michigan",
+   "field": "computer science",
+   "teaching_titles": "lecturer",
+   "n_teaching_matched": 23,
+   "ratio": 0.939,
+   "share_teaching_higher": 0.3,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 5,
+     "n_tenure_line": 25,
+     "median_teaching": 145000,
+     "median_tenure_line": 137940
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 18,
+     "n_tenure_line": 16,
+     "median_teaching": 140558,
+     "median_tenure_line": 156746
+    }
+   ]
+  },
+  {
+   "campus": "University of Michigan-Dearborn",
+   "field": "computer science",
+   "teaching_titles": "lecturer",
+   "n_teaching_matched": 15,
+   "ratio": 0.521,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 10,
+     "n_tenure_line": 8,
+     "median_teaching": 54237,
+     "median_tenure_line": 101517
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 5,
+     "n_tenure_line": 7,
+     "median_teaching": 60335,
+     "median_tenure_line": 118260
+    }
+   ]
+  },
+  {
+   "campus": "University of Michigan-Flint",
+   "field": "computer science",
+   "teaching_titles": "lecturer",
+   "n_teaching_matched": 6,
+   "ratio": 0.745,
+   "share_teaching_higher": 0.0,
+   "ranks": []
+  },
+  {
+   "campus": "University of Missouri",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 6,
+   "ratio": 0.663,
+   "share_teaching_higher": 0.0,
+   "ranks": []
+  },
+  {
+   "campus": "University of North Carolina at Chapel Hill",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 9,
+   "ratio": 0.752,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 6,
+     "n_tenure_line": 15,
+     "median_teaching": 103872,
+     "median_tenure_line": 137917
+    }
+   ]
+  },
+  {
+   "campus": "University of Oregon",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 6,
+   "ratio": 0.632,
+   "share_teaching_higher": 0.0,
+   "ranks": []
+  },
+  {
+   "campus": "University of Texas at Austin",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 21,
+   "ratio": 0.709,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 10,
+     "n_tenure_line": 11,
+     "median_teaching": 107237,
+     "median_tenure_line": 141930
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 7,
+     "n_tenure_line": 6,
+     "median_teaching": 112965,
+     "median_tenure_line": 162563
+    }
+   ]
+  },
+  {
+   "campus": "University of Texas at Dallas",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 38,
+   "ratio": 0.673,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 15,
+     "n_tenure_line": 19,
+     "median_teaching": 91017,
+     "median_tenure_line": 133250
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 13,
+     "n_tenure_line": 9,
+     "median_teaching": 98025,
+     "median_tenure_line": 143775
+    },
+    {
+     "rank": "full",
+     "n_teaching": 10,
+     "n_tenure_line": 27,
+     "median_teaching": 106136,
+     "median_tenure_line": 178617
+    }
+   ]
+  },
+  {
+   "campus": "University of Toronto",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 14,
+   "ratio": 0.718,
+   "share_teaching_higher": 0.092,
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching": 5,
+     "n_tenure_line": 9,
+     "median_teaching": 175570,
+     "median_tenure_line": 232192
+    },
+    {
+     "rank": "associate",
+     "n_teaching": 5,
+     "n_tenure_line": 7,
+     "median_teaching": 159077,
+     "median_tenure_line": 240304
+    }
+   ]
+  },
+  {
+   "campus": "University of Wisconsin-Madison",
+   "field": "computer science",
+   "teaching_titles": "teaching professor",
+   "n_teaching_matched": 11,
+   "ratio": 0.632,
+   "share_teaching_higher": 0.0,
+   "ranks": [
+    {
+     "rank": "associate",
+     "n_teaching": 6,
+     "n_tenure_line": 9,
+     "median_teaching": 135310,
+     "median_tenure_line": 211457
+    }
+   ]
+  }
+ ],
+ "within_department_summary": [
+  {
+   "campus": "Arizona State University",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 636,
+   "n_matched": 519,
+   "ratio_within_dept": 0.702,
+   "ratio_p10": 0.571,
+   "ratio_p25": 0.63,
+   "ratio_p75": 0.762,
+   "ratio_p90": 0.828,
+   "research_multiplier": 1.85,
+   "share_below_every_colleague": 0.962,
+   "cost_to_80_pct_share_of_payroll": 0.0348,
+   "cost_to_80_pct_millions": 9.8,
+   "cost_to_90_pct_share_of_payroll": 0.0592,
+   "cost_to_90_pct_millions": 16.6,
+   "cost_to_100_pct_share_of_payroll": 0.0852,
+   "cost_to_100_pct_millions": 23.9
+  },
+  {
+   "campus": "Clemson University",
+   "teaching_titles": "lecturer",
+   "n_teaching": 480,
+   "n_matched": 439,
+   "ratio_within_dept": 0.691,
+   "ratio_p10": 0.454,
+   "ratio_p25": 0.615,
+   "ratio_p75": 0.751,
+   "ratio_p90": 0.809,
+   "research_multiplier": 1.89,
+   "share_below_every_colleague": 0.962,
+   "cost_to_80_pct_share_of_payroll": 0.0544,
+   "cost_to_80_pct_millions": 8.1,
+   "cost_to_90_pct_share_of_payroll": 0.0851,
+   "cost_to_90_pct_millions": 12.6,
+   "cost_to_100_pct_share_of_payroll": 0.1178,
+   "cost_to_100_pct_millions": 17.5
+  },
+  {
+   "campus": "Colorado State University",
+   "teaching_titles": "lecturer",
+   "n_teaching": 271,
+   "n_matched": 247,
+   "ratio_within_dept": 0.715,
+   "ratio_p10": 0.545,
+   "ratio_p25": 0.644,
+   "ratio_p75": 0.784,
+   "ratio_p90": 0.844,
+   "research_multiplier": 1.8,
+   "share_below_every_colleague": 0.978,
+   "cost_to_80_pct_share_of_payroll": 0.0244,
+   "cost_to_80_pct_millions": 4.0,
+   "cost_to_90_pct_share_of_payroll": 0.0406,
+   "cost_to_90_pct_millions": 6.6,
+   "cost_to_100_pct_share_of_payroll": 0.058,
+   "cost_to_100_pct_millions": 9.5
+  },
+  {
+   "campus": "Missouri University of Science and Technology",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 75,
+   "n_matched": 60,
+   "ratio_within_dept": 0.758,
+   "ratio_p10": 0.576,
+   "ratio_p25": 0.659,
+   "ratio_p75": 0.844,
+   "ratio_p90": 0.946,
+   "research_multiplier": 1.64,
+   "share_below_every_colleague": 0.86,
+   "cost_to_80_pct_share_of_payroll": 0.0255,
+   "cost_to_80_pct_millions": 0.9,
+   "cost_to_90_pct_share_of_payroll": 0.0453,
+   "cost_to_90_pct_millions": 1.6,
+   "cost_to_100_pct_share_of_payroll": 0.0674,
+   "cost_to_100_pct_millions": 2.4
+  },
+  {
+   "campus": "North Carolina State University",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 294,
+   "n_matched": 243,
+   "ratio_within_dept": 0.769,
+   "ratio_p10": 0.635,
+   "ratio_p25": 0.691,
+   "ratio_p75": 0.834,
+   "ratio_p90": 0.904,
+   "research_multiplier": 1.6,
+   "share_below_every_colleague": 0.843,
+   "cost_to_80_pct_share_of_payroll": 0.0153,
+   "cost_to_80_pct_millions": 2.9,
+   "cost_to_90_pct_share_of_payroll": 0.0299,
+   "cost_to_90_pct_millions": 5.6,
+   "cost_to_100_pct_share_of_payroll": 0.0476,
+   "cost_to_100_pct_millions": 8.9
+  },
+  {
+   "campus": "Ohio State University",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 300,
+   "n_matched": 256,
+   "ratio_within_dept": 0.779,
+   "ratio_p10": 0.644,
+   "ratio_p25": 0.715,
+   "ratio_p75": 0.878,
+   "ratio_p90": 0.942,
+   "research_multiplier": 1.57,
+   "share_below_every_colleague": 0.799,
+   "cost_to_80_pct_share_of_payroll": 0.0057,
+   "cost_to_80_pct_millions": 2.3,
+   "cost_to_90_pct_share_of_payroll": 0.0121,
+   "cost_to_90_pct_millions": 4.9,
+   "cost_to_100_pct_share_of_payroll": 0.0203,
+   "cost_to_100_pct_millions": 8.3
+  },
+  {
+   "campus": "Texas A&M University",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 414,
+   "n_matched": 375,
+   "ratio_within_dept": 0.682,
+   "ratio_p10": 0.568,
+   "ratio_p25": 0.609,
+   "ratio_p75": 0.781,
+   "ratio_p90": 0.868,
+   "research_multiplier": 1.93,
+   "share_below_every_colleague": 0.887,
+   "cost_to_80_pct_share_of_payroll": 0.0192,
+   "cost_to_80_pct_millions": 6.1,
+   "cost_to_90_pct_share_of_payroll": 0.0329,
+   "cost_to_90_pct_millions": 10.4,
+   "cost_to_100_pct_share_of_payroll": 0.0481,
+   "cost_to_100_pct_millions": 15.2
+  },
+  {
+   "campus": "Texas Tech University",
+   "teaching_titles": "lecturer",
+   "n_teaching": 222,
+   "n_matched": 177,
+   "ratio_within_dept": 0.685,
+   "ratio_p10": 0.469,
+   "ratio_p25": 0.603,
+   "ratio_p75": 0.776,
+   "ratio_p90": 0.849,
+   "research_multiplier": 1.92,
+   "share_below_every_colleague": 0.945,
+   "cost_to_80_pct_share_of_payroll": 0.0247,
+   "cost_to_80_pct_millions": 3.1,
+   "cost_to_90_pct_share_of_payroll": 0.0394,
+   "cost_to_90_pct_millions": 4.9,
+   "cost_to_100_pct_share_of_payroll": 0.0551,
+   "cost_to_100_pct_millions": 6.8
+  },
+  {
+   "campus": "University of Houston",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 160,
+   "n_matched": 127,
+   "ratio_within_dept": 0.762,
+   "ratio_p10": 0.623,
+   "ratio_p25": 0.689,
+   "ratio_p75": 0.846,
+   "ratio_p90": 0.93,
+   "research_multiplier": 1.62,
+   "share_below_every_colleague": 0.792,
+   "cost_to_80_pct_share_of_payroll": 0.0102,
+   "cost_to_80_pct_millions": 1.6,
+   "cost_to_90_pct_share_of_payroll": 0.0201,
+   "cost_to_90_pct_millions": 3.2,
+   "cost_to_100_pct_share_of_payroll": 0.0314,
+   "cost_to_100_pct_millions": 5.0
+  },
+  {
+   "campus": "University of Illinois Urbana-Champaign",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 279,
+   "n_matched": 251,
+   "ratio_within_dept": 0.828,
+   "ratio_p10": 0.644,
+   "ratio_p25": 0.742,
+   "ratio_p75": 0.892,
+   "ratio_p90": 0.946,
+   "research_multiplier": 1.42,
+   "share_below_every_colleague": 0.831,
+   "cost_to_80_pct_share_of_payroll": 0.007,
+   "cost_to_80_pct_millions": 2.3,
+   "cost_to_90_pct_share_of_payroll": 0.0141,
+   "cost_to_90_pct_millions": 4.8,
+   "cost_to_100_pct_share_of_payroll": 0.0242,
+   "cost_to_100_pct_millions": 8.2
+  },
+  {
+   "campus": "University of Michigan",
+   "teaching_titles": "lecturer",
+   "n_teaching": 1094,
+   "n_matched": 845,
+   "ratio_within_dept": 0.653,
+   "ratio_p10": 0.51,
+   "ratio_p25": 0.579,
+   "ratio_p75": 0.762,
+   "ratio_p90": 0.931,
+   "research_multiplier": 2.06,
+   "share_below_every_colleague": 0.865,
+   "cost_to_80_pct_share_of_payroll": 0.0331,
+   "cost_to_80_pct_millions": 20.6,
+   "cost_to_90_pct_share_of_payroll": 0.0518,
+   "cost_to_90_pct_millions": 32.1,
+   "cost_to_100_pct_share_of_payroll": 0.0719,
+   "cost_to_100_pct_millions": 44.6
+  },
+  {
+   "campus": "University of Michigan-Dearborn",
+   "teaching_titles": "lecturer",
+   "n_teaching": 245,
+   "n_matched": 186,
+   "ratio_within_dept": 0.679,
+   "ratio_p10": 0.497,
+   "ratio_p25": 0.556,
+   "ratio_p75": 0.727,
+   "ratio_p90": 0.799,
+   "research_multiplier": 1.94,
+   "share_below_every_colleague": 0.986,
+   "cost_to_80_pct_share_of_payroll": 0.1022,
+   "cost_to_80_pct_millions": 4.6,
+   "cost_to_90_pct_share_of_payroll": 0.1545,
+   "cost_to_90_pct_millions": 6.9,
+   "cost_to_100_pct_share_of_payroll": 0.2095,
+   "cost_to_100_pct_millions": 9.4
+  },
+  {
+   "campus": "University of Michigan-Flint",
+   "teaching_titles": "lecturer",
+   "n_teaching": 216,
+   "n_matched": 166,
+   "ratio_within_dept": 0.686,
+   "ratio_p10": 0.548,
+   "ratio_p25": 0.611,
+   "ratio_p75": 0.739,
+   "ratio_p90": 0.82,
+   "research_multiplier": 1.92,
+   "share_below_every_colleague": 0.967,
+   "cost_to_80_pct_share_of_payroll": 0.0821,
+   "cost_to_80_pct_millions": 2.7,
+   "cost_to_90_pct_share_of_payroll": 0.1385,
+   "cost_to_90_pct_millions": 4.5,
+   "cost_to_100_pct_share_of_payroll": 0.1983,
+   "cost_to_100_pct_millions": 6.4
+  },
+  {
+   "campus": "University of Missouri",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 408,
+   "n_matched": 304,
+   "ratio_within_dept": 0.784,
+   "ratio_p10": 0.57,
+   "ratio_p25": 0.688,
+   "ratio_p75": 0.911,
+   "ratio_p90": 1.02,
+   "research_multiplier": 1.55,
+   "share_below_every_colleague": 0.695,
+   "cost_to_80_pct_share_of_payroll": 0.0231,
+   "cost_to_80_pct_millions": 4.1,
+   "cost_to_90_pct_share_of_payroll": 0.0412,
+   "cost_to_90_pct_millions": 7.4,
+   "cost_to_100_pct_share_of_payroll": 0.0629,
+   "cost_to_100_pct_millions": 11.3
+  },
+  {
+   "campus": "University of Missouri-Kansas City",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 124,
+   "n_matched": 74,
+   "ratio_within_dept": 0.671,
+   "ratio_p10": 0.47,
+   "ratio_p25": 0.576,
+   "ratio_p75": 0.833,
+   "ratio_p90": 0.917,
+   "research_multiplier": 1.98,
+   "share_below_every_colleague": 0.821,
+   "cost_to_80_pct_share_of_payroll": 0.039,
+   "cost_to_80_pct_millions": 1.9,
+   "cost_to_90_pct_share_of_payroll": 0.0611,
+   "cost_to_90_pct_millions": 3.1,
+   "cost_to_100_pct_share_of_payroll": 0.0857,
+   "cost_to_100_pct_millions": 4.3
+  },
+  {
+   "campus": "University of Missouri-St. Louis",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 121,
+   "n_matched": 67,
+   "ratio_within_dept": 0.845,
+   "ratio_p10": 0.641,
+   "ratio_p25": 0.742,
+   "ratio_p75": 1.033,
+   "ratio_p90": 1.225,
+   "research_multiplier": 1.37,
+   "share_below_every_colleague": 0.655,
+   "cost_to_80_pct_share_of_payroll": 0.0328,
+   "cost_to_80_pct_millions": 0.9,
+   "cost_to_90_pct_share_of_payroll": 0.0585,
+   "cost_to_90_pct_millions": 1.7,
+   "cost_to_100_pct_share_of_payroll": 0.0889,
+   "cost_to_100_pct_millions": 2.6
+  },
+  {
+   "campus": "University of New Mexico",
+   "teaching_titles": "lecturer",
+   "n_teaching": 297,
+   "n_matched": 222,
+   "ratio_within_dept": 0.819,
+   "ratio_p10": 0.537,
+   "ratio_p25": 0.709,
+   "ratio_p75": 0.907,
+   "ratio_p90": 1.003,
+   "research_multiplier": 1.44,
+   "share_below_every_colleague": 0.769,
+   "cost_to_80_pct_share_of_payroll": 0.0184,
+   "cost_to_80_pct_millions": 3.2,
+   "cost_to_90_pct_share_of_payroll": 0.0305,
+   "cost_to_90_pct_millions": 5.3,
+   "cost_to_100_pct_share_of_payroll": 0.046,
+   "cost_to_100_pct_millions": 7.9
+  },
+  {
+   "campus": "University of North Carolina at Chapel Hill",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 348,
+   "n_matched": 312,
+   "ratio_within_dept": 0.657,
+   "ratio_p10": 0.573,
+   "ratio_p25": 0.609,
+   "ratio_p75": 0.735,
+   "ratio_p90": 0.868,
+   "research_multiplier": 2.05,
+   "share_below_every_colleague": 0.858,
+   "cost_to_80_pct_share_of_payroll": 0.0184,
+   "cost_to_80_pct_millions": 5.7,
+   "cost_to_90_pct_share_of_payroll": 0.03,
+   "cost_to_90_pct_millions": 9.3,
+   "cost_to_100_pct_share_of_payroll": 0.0427,
+   "cost_to_100_pct_millions": 13.2
+  },
+  {
+   "campus": "University of Oregon",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 343,
+   "n_matched": 253,
+   "ratio_within_dept": 0.64,
+   "ratio_p10": 0.456,
+   "ratio_p25": 0.524,
+   "ratio_p75": 0.735,
+   "ratio_p90": 0.811,
+   "research_multiplier": 2.13,
+   "share_below_every_colleague": 0.983,
+   "cost_to_80_pct_share_of_payroll": 0.0648,
+   "cost_to_80_pct_millions": 9.0,
+   "cost_to_90_pct_share_of_payroll": 0.0939,
+   "cost_to_90_pct_millions": 13.0,
+   "cost_to_100_pct_share_of_payroll": 0.1247,
+   "cost_to_100_pct_millions": 17.3
+  },
+  {
+   "campus": "University of Texas at Austin",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 361,
+   "n_matched": 288,
+   "ratio_within_dept": 0.568,
+   "ratio_p10": 0.435,
+   "ratio_p25": 0.478,
+   "ratio_p75": 0.653,
+   "ratio_p90": 0.753,
+   "research_multiplier": 2.52,
+   "share_below_every_colleague": 0.972,
+   "cost_to_80_pct_share_of_payroll": 0.0379,
+   "cost_to_80_pct_millions": 12.4,
+   "cost_to_90_pct_share_of_payroll": 0.0528,
+   "cost_to_90_pct_millions": 17.4,
+   "cost_to_100_pct_share_of_payroll": 0.0679,
+   "cost_to_100_pct_millions": 22.3
+  },
+  {
+   "campus": "University of Texas at Dallas",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 269,
+   "n_matched": 249,
+   "ratio_within_dept": 0.6,
+   "ratio_p10": 0.434,
+   "ratio_p25": 0.508,
+   "ratio_p75": 0.691,
+   "ratio_p90": 0.757,
+   "research_multiplier": 2.33,
+   "share_below_every_colleague": 0.984,
+   "cost_to_80_pct_share_of_payroll": 0.0709,
+   "cost_to_80_pct_millions": 8.7,
+   "cost_to_90_pct_share_of_payroll": 0.1014,
+   "cost_to_90_pct_millions": 12.5,
+   "cost_to_100_pct_share_of_payroll": 0.132,
+   "cost_to_100_pct_millions": 16.2
+  },
+  {
+   "campus": "University of Toronto",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 550,
+   "n_matched": 431,
+   "ratio_within_dept": 0.87,
+   "ratio_p10": 0.639,
+   "ratio_p25": 0.752,
+   "ratio_p75": 0.965,
+   "ratio_p90": 1.092,
+   "research_multiplier": 1.3,
+   "share_below_every_colleague": 0.226,
+   "cost_to_80_pct_share_of_payroll": 0.0087,
+   "cost_to_80_pct_millions": 5.2,
+   "cost_to_90_pct_share_of_payroll": 0.0177,
+   "cost_to_90_pct_millions": 10.5,
+   "cost_to_100_pct_share_of_payroll": 0.0312,
+   "cost_to_100_pct_millions": 18.5
+  },
+  {
+   "campus": "University of Wisconsin-Madison",
+   "teaching_titles": "teaching professor",
+   "n_teaching": 110,
+   "n_matched": 98,
+   "ratio_within_dept": 0.668,
+   "ratio_p10": 0.444,
+   "ratio_p25": 0.536,
+   "ratio_p75": 0.825,
+   "ratio_p90": 0.924,
+   "research_multiplier": 2.0,
+   "share_below_every_colleague": 0.899,
+   "cost_to_80_pct_share_of_payroll": 0.0092,
+   "cost_to_80_pct_millions": 4.3,
+   "cost_to_90_pct_share_of_payroll": 0.0131,
+   "cost_to_90_pct_millions": 6.1,
+   "cost_to_100_pct_share_of_payroll": 0.0174,
+   "cost_to_100_pct_millions": 8.2
+  }
+ ],
+ "fields": [
+  {
+   "field": "business",
+   "n_teaching": 472,
+   "n_campuses": 19,
+   "ratio_pooled": 0.51,
+   "research_multiplier": 2.92,
+   "ratio_median_campus": 0.536,
+   "ratio_lowest_campus": 0.399,
+   "ratio_highest_campus": 0.844
+  },
+  {
+   "field": "mathematics and statistics",
+   "n_teaching": 381,
+   "n_campuses": 17,
+   "ratio_pooled": 0.619,
+   "research_multiplier": 2.23,
+   "ratio_median_campus": 0.633,
+   "ratio_lowest_campus": 0.462,
+   "ratio_highest_campus": 0.773
+  },
+  {
+   "field": "law",
+   "n_teaching": 45,
+   "n_campuses": 6,
+   "ratio_pooled": 0.643,
+   "research_multiplier": 2.11,
+   "ratio_median_campus": 0.584,
+   "ratio_lowest_campus": 0.414,
+   "ratio_highest_campus": 0.82
+  },
+  {
+   "field": "humanities",
+   "n_teaching": 814,
+   "n_campuses": 18,
+   "ratio_pooled": 0.672,
+   "research_multiplier": 1.97,
+   "ratio_median_campus": 0.705,
+   "ratio_lowest_campus": 0.576,
+   "ratio_highest_campus": 0.835
+  },
+  {
+   "field": "natural sciences",
+   "n_teaching": 625,
+   "n_campuses": 22,
+   "ratio_pooled": 0.68,
+   "research_multiplier": 1.94,
+   "ratio_median_campus": 0.688,
+   "ratio_lowest_campus": 0.504,
+   "ratio_highest_campus": 0.778
+  },
+  {
+   "field": "social sciences",
+   "n_teaching": 737,
+   "n_campuses": 20,
+   "ratio_pooled": 0.689,
+   "research_multiplier": 1.9,
+   "ratio_median_campus": 0.709,
+   "ratio_lowest_campus": 0.53,
+   "ratio_highest_campus": 0.993
+  },
+  {
+   "field": "computing",
+   "n_teaching": 385,
+   "n_campuses": 19,
+   "ratio_pooled": 0.719,
+   "research_multiplier": 1.78,
+   "ratio_median_campus": 0.705,
+   "ratio_lowest_campus": 0.521,
+   "ratio_highest_campus": 0.884
+  },
+  {
+   "field": "health and medicine",
+   "n_teaching": 490,
+   "n_campuses": 17,
+   "ratio_pooled": 0.731,
+   "research_multiplier": 1.74,
+   "ratio_median_campus": 0.733,
+   "ratio_lowest_campus": 0.55,
+   "ratio_highest_campus": 1.145
+  },
+  {
+   "field": "other",
+   "n_teaching": 640,
+   "n_campuses": 17,
+   "ratio_pooled": 0.732,
+   "research_multiplier": 1.73,
+   "ratio_median_campus": 0.742,
+   "ratio_lowest_campus": 0.57,
+   "ratio_highest_campus": 0.898
+  },
+  {
+   "field": "arts and design",
+   "n_teaching": 673,
+   "n_campuses": 20,
+   "ratio_pooled": 0.749,
+   "research_multiplier": 1.67,
+   "ratio_median_campus": 0.753,
+   "ratio_lowest_campus": 0.642,
+   "ratio_highest_campus": 0.95
+  },
+  {
+   "field": "education",
+   "n_teaching": 171,
+   "n_campuses": 11,
+   "ratio_pooled": 0.785,
+   "research_multiplier": 1.55,
+   "ratio_median_campus": 0.794,
+   "ratio_lowest_campus": 0.686,
+   "ratio_highest_campus": 0.931
+  },
+  {
+   "field": "engineering",
+   "n_teaching": 325,
+   "n_campuses": 15,
+   "ratio_pooled": 0.803,
+   "research_multiplier": 1.49,
+   "ratio_median_campus": 0.793,
+   "ratio_lowest_campus": 0.514,
+   "ratio_highest_campus": 0.921
+  }
+ ],
+ "ranks": [
+  {
+   "group": "US campuses with teaching professor titles",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 1636,
+     "ratio": 0.736
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 1199,
+     "ratio": 0.708
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 641,
+     "ratio": 0.611
+    }
+   ]
+  },
+  {
+   "group": "US campuses with lecturer titles",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 1096,
+     "ratio": 0.68
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 1186,
+     "ratio": 0.692
+    }
+   ]
+  },
+  {
+   "group": "Arizona State University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 274,
+     "ratio": 0.74
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 150,
+     "ratio": 0.692
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 95,
+     "ratio": 0.603
+    }
+   ]
+  },
+  {
+   "group": "Clemson University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 202,
+     "ratio": 0.694
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 237,
+     "ratio": 0.683
+    }
+   ]
+  },
+  {
+   "group": "Colorado State University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 111,
+     "ratio": 0.69
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 136,
+     "ratio": 0.718
+    }
+   ]
+  },
+  {
+   "group": "Missouri University of Science and Technology",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 27,
+     "ratio": 0.787
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 19,
+     "ratio": 0.835
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 14,
+     "ratio": 0.613
+    }
+   ]
+  },
+  {
+   "group": "North Carolina State University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 111,
+     "ratio": 0.772
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 85,
+     "ratio": 0.783
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 47,
+     "ratio": 0.692
+    }
+   ]
+  },
+  {
+   "group": "Ohio State University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 134,
+     "ratio": 0.781
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 86,
+     "ratio": 0.822
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 36,
+     "ratio": 0.678
+    }
+   ]
+  },
+  {
+   "group": "Texas A&M University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 160,
+     "ratio": 0.71
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 155,
+     "ratio": 0.68
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 60,
+     "ratio": 0.641
+    }
+   ]
+  },
+  {
+   "group": "Texas Tech University",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 130,
+     "ratio": 0.695
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 47,
+     "ratio": 0.655
+    }
+   ]
+  },
+  {
+   "group": "University of Houston",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 37,
+     "ratio": 0.835
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 66,
+     "ratio": 0.778
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 24,
+     "ratio": 0.681
+    }
+   ]
+  },
+  {
+   "group": "University of Illinois Urbana-Champaign",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 132,
+     "ratio": 0.847
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 88,
+     "ratio": 0.828
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 31,
+     "ratio": 0.719
+    }
+   ]
+  },
+  {
+   "group": "University of Michigan",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 404,
+     "ratio": 0.634
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 441,
+     "ratio": 0.693
+    }
+   ]
+  },
+  {
+   "group": "University of Michigan-Dearborn",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 53,
+     "ratio": 0.676
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 133,
+     "ratio": 0.682
+    }
+   ]
+  },
+  {
+   "group": "University of Michigan-Flint",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 50,
+     "ratio": 0.65
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 116,
+     "ratio": 0.688
+    }
+   ]
+  },
+  {
+   "group": "University of Missouri",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 156,
+     "ratio": 0.771
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 101,
+     "ratio": 0.802
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 47,
+     "ratio": 0.735
+    }
+   ]
+  },
+  {
+   "group": "University of Missouri-Kansas City",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 33,
+     "ratio": 0.689
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 24,
+     "ratio": 0.649
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 17,
+     "ratio": 0.66
+    }
+   ]
+  },
+  {
+   "group": "University of Missouri-St. Louis",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 33,
+     "ratio": 0.938
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 25,
+     "ratio": 0.845
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 9,
+     "ratio": 0.756
+    }
+   ]
+  },
+  {
+   "group": "University of New Mexico",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 146,
+     "ratio": 0.872
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 76,
+     "ratio": 0.759
+    }
+   ]
+  },
+  {
+   "group": "University of North Carolina at Chapel Hill",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 143,
+     "ratio": 0.685
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 101,
+     "ratio": 0.652
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 68,
+     "ratio": 0.586
+    }
+   ]
+  },
+  {
+   "group": "University of Oregon",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 101,
+     "ratio": 0.668
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 80,
+     "ratio": 0.673
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 72,
+     "ratio": 0.535
+    }
+   ]
+  },
+  {
+   "group": "University of Texas at Austin",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 160,
+     "ratio": 0.561
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 101,
+     "ratio": 0.583
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 27,
+     "ratio": 0.488
+    }
+   ]
+  },
+  {
+   "group": "University of Texas at Dallas",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 94,
+     "ratio": 0.679
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 94,
+     "ratio": 0.591
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 61,
+     "ratio": 0.55
+    }
+   ]
+  },
+  {
+   "group": "University of Toronto",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 149,
+     "ratio": 0.864
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 130,
+     "ratio": 0.92
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 152,
+     "ratio": 0.828
+    }
+   ]
+  },
+  {
+   "group": "University of Wisconsin-Madison",
+   "ranks": [
+    {
+     "rank": "assistant",
+     "n_teaching_matched": 41,
+     "ratio": 0.792
+    },
+    {
+     "rank": "associate",
+     "n_teaching_matched": 24,
+     "ratio": 0.754
+    },
+    {
+     "rank": "full",
+     "n_teaching_matched": 33,
+     "ratio": 0.504
+    }
+   ]
+  }
+ ],
+ "rank_ranges": [
+  {
+   "group": "US campuses with teaching professor titles",
+   "track": "teaching",
+   "rank": "assistant",
+   "n": 1636,
+   "p10": 0.548,
+   "p25": 0.645,
+   "p50": 0.736,
+   "p75": 0.823,
+   "p90": 0.92
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "track": "teaching",
+   "rank": "associate",
+   "n": 1117,
+   "p10": 0.622,
+   "p25": 0.721,
+   "p50": 0.813,
+   "p75": 0.944,
+   "p90": 1.051
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "track": "teaching",
+   "rank": "full",
+   "n": 610,
+   "p10": 0.718,
+   "p25": 0.806,
+   "p50": 0.904,
+   "p75": 1.031,
+   "p90": 1.205
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "track": "tenure",
+   "rank": "assistant",
+   "n": 4869,
+   "p10": 0.951,
+   "p25": 0.98,
+   "p50": 1.0,
+   "p75": 1.022,
+   "p90": 1.066
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "track": "tenure",
+   "rank": "associate",
+   "n": 4922,
+   "p10": 1.041,
+   "p25": 1.101,
+   "p50": 1.169,
+   "p75": 1.253,
+   "p90": 1.364
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "track": "tenure",
+   "rank": "full",
+   "n": 7502,
+   "p10": 1.245,
+   "p25": 1.371,
+   "p50": 1.544,
+   "p75": 1.801,
+   "p90": 2.149
+  },
+  {
+   "group": "University of Toronto",
+   "track": "teaching",
+   "rank": "assistant",
+   "n": 149,
+   "p10": 0.65,
+   "p25": 0.756,
+   "p50": 0.864,
+   "p75": 0.971,
+   "p90": 1.094
+  },
+  {
+   "group": "University of Toronto",
+   "track": "teaching",
+   "rank": "associate",
+   "n": 122,
+   "p10": 0.787,
+   "p25": 0.929,
+   "p50": 1.11,
+   "p75": 1.254,
+   "p90": 1.406
+  },
+  {
+   "group": "University of Toronto",
+   "track": "teaching",
+   "rank": "full",
+   "n": 65,
+   "p10": 0.769,
+   "p25": 0.961,
+   "p50": 1.204,
+   "p75": 1.339,
+   "p90": 1.497
+  },
+  {
+   "group": "University of Toronto",
+   "track": "tenure",
+   "rank": "assistant",
+   "n": 332,
+   "p10": 0.823,
+   "p25": 0.939,
+   "p50": 1.0,
+   "p75": 1.039,
+   "p90": 1.097
+  },
+  {
+   "group": "University of Toronto",
+   "track": "tenure",
+   "rank": "associate",
+   "n": 405,
+   "p10": 0.998,
+   "p25": 1.102,
+   "p50": 1.219,
+   "p75": 1.36,
+   "p90": 1.498
+  },
+  {
+   "group": "University of Toronto",
+   "track": "tenure",
+   "rank": "full",
+   "n": 743,
+   "p10": 1.037,
+   "p25": 1.295,
+   "p50": 1.476,
+   "p75": 1.676,
+   "p90": 1.844
+  }
+ ],
+ "spread": [
+  {
+   "group": "US campuses with teaching professor titles",
+   "rank": "assistant",
+   "n_departments": 67,
+   "spread_teaching": 0.063,
+   "spread_tenure": 0.044,
+   "share_departments_teaching_tighter": 0.34,
+   "top_over_median_teaching": 1.11,
+   "top_over_median_tenure": 1.06
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "rank": "associate",
+   "n_departments": 49,
+   "spread_teaching": 0.073,
+   "spread_tenure": 0.094,
+   "share_departments_teaching_tighter": 0.63,
+   "top_over_median_teaching": 1.09,
+   "top_over_median_tenure": 1.16
+  },
+  {
+   "group": "US campuses with teaching professor titles",
+   "rank": "full",
+   "n_departments": 27,
+   "spread_teaching": 0.086,
+   "spread_tenure": 0.194,
+   "share_departments_teaching_tighter": 1.0,
+   "top_over_median_teaching": 1.15,
+   "top_over_median_tenure": 1.46
+  },
+  {
+   "group": "US campuses with lecturer titles",
+   "rank": "assistant",
+   "n_departments": 54,
+   "spread_teaching": 0.123,
+   "spread_tenure": 0.045,
+   "share_departments_teaching_tighter": 0.28,
+   "top_over_median_teaching": 1.15,
+   "top_over_median_tenure": 1.07
+  },
+  {
+   "group": "US campuses with lecturer titles",
+   "rank": "associate",
+   "n_departments": 51,
+   "spread_teaching": 0.132,
+   "spread_tenure": 0.076,
+   "share_departments_teaching_tighter": 0.27,
+   "top_over_median_teaching": 1.21,
+   "top_over_median_tenure": 1.11
+  },
+  {
+   "group": "Arizona State University",
+   "rank": "all ranks",
+   "n_departments": 29,
+   "spread_teaching": 0.063,
+   "spread_tenure": 0.065,
+   "share_departments_teaching_tighter": 0.62,
+   "top_over_median_teaching": 1.09,
+   "top_over_median_tenure": 1.09
+  },
+  {
+   "group": "Clemson University",
+   "rank": "all ranks",
+   "n_departments": 27,
+   "spread_teaching": 0.078,
+   "spread_tenure": 0.043,
+   "share_departments_teaching_tighter": 0.41,
+   "top_over_median_teaching": 1.08,
+   "top_over_median_tenure": 1.06
+  },
+  {
+   "group": "Colorado State University",
+   "rank": "all ranks",
+   "n_departments": 11,
+   "spread_teaching": 0.08,
+   "spread_tenure": 0.07,
+   "share_departments_teaching_tighter": 0.45,
+   "top_over_median_teaching": 1.1,
+   "top_over_median_tenure": 1.11
+  },
+  {
+   "group": "North Carolina State University",
+   "rank": "all ranks",
+   "n_departments": 9,
+   "spread_teaching": 0.082,
+   "spread_tenure": 0.059,
+   "share_departments_teaching_tighter": 0.56,
+   "top_over_median_teaching": 1.1,
+   "top_over_median_tenure": 1.1
+  },
+  {
+   "group": "Ohio State University",
+   "rank": "all ranks",
+   "n_departments": 9,
+   "spread_teaching": 0.05,
+   "spread_tenure": 0.073,
+   "share_departments_teaching_tighter": 0.44,
+   "top_over_median_teaching": 1.05,
+   "top_over_median_tenure": 1.14
+  },
+  {
+   "group": "Texas A&M University",
+   "rank": "all ranks",
+   "n_departments": 18,
+   "spread_teaching": 0.064,
+   "spread_tenure": 0.086,
+   "share_departments_teaching_tighter": 0.5,
+   "top_over_median_teaching": 1.13,
+   "top_over_median_tenure": 1.1
+  },
+  {
+   "group": "Texas Tech University",
+   "rank": "all ranks",
+   "n_departments": 6,
+   "spread_teaching": 0.074,
+   "spread_tenure": 0.053,
+   "share_departments_teaching_tighter": 0.5,
+   "top_over_median_teaching": 1.15,
+   "top_over_median_tenure": 1.1
+  },
+  {
+   "group": "University of Illinois Urbana-Champaign",
+   "rank": "all ranks",
+   "n_departments": 13,
+   "spread_teaching": 0.054,
+   "spread_tenure": 0.053,
+   "share_departments_teaching_tighter": 0.46,
+   "top_over_median_teaching": 1.07,
+   "top_over_median_tenure": 1.1
+  },
+  {
+   "group": "University of Michigan",
+   "rank": "all ranks",
+   "n_departments": 39,
+   "spread_teaching": 0.199,
+   "spread_tenure": 0.073,
+   "share_departments_teaching_tighter": 0.08,
+   "top_over_median_teaching": 1.36,
+   "top_over_median_tenure": 1.11
+  },
+  {
+   "group": "University of Michigan-Dearborn",
+   "rank": "all ranks",
+   "n_departments": 11,
+   "spread_teaching": 0.207,
+   "spread_tenure": 0.054,
+   "share_departments_teaching_tighter": 0.09,
+   "top_over_median_teaching": 1.3,
+   "top_over_median_tenure": 1.06
+  },
+  {
+   "group": "University of Missouri",
+   "rank": "all ranks",
+   "n_departments": 9,
+   "spread_teaching": 0.129,
+   "spread_tenure": 0.105,
+   "share_departments_teaching_tighter": 0.33,
+   "top_over_median_teaching": 1.23,
+   "top_over_median_tenure": 1.27
+  },
+  {
+   "group": "University of New Mexico",
+   "rank": "all ranks",
+   "n_departments": 7,
+   "spread_teaching": 0.078,
+   "spread_tenure": 0.052,
+   "share_departments_teaching_tighter": 0.57,
+   "top_over_median_teaching": 1.04,
+   "top_over_median_tenure": 1.06
+  },
+  {
+   "group": "University of North Carolina at Chapel Hill",
+   "rank": "all ranks",
+   "n_departments": 14,
+   "spread_teaching": 0.035,
+   "spread_tenure": 0.055,
+   "share_departments_teaching_tighter": 0.79,
+   "top_over_median_teaching": 1.04,
+   "top_over_median_tenure": 1.1
+  },
+  {
+   "group": "University of Oregon",
+   "rank": "all ranks",
+   "n_departments": 9,
+   "spread_teaching": 0.094,
+   "spread_tenure": 0.147,
+   "share_departments_teaching_tighter": 0.67,
+   "top_over_median_teaching": 1.16,
+   "top_over_median_tenure": 1.14
+  },
+  {
+   "group": "University of Texas at Austin",
+   "rank": "all ranks",
+   "n_departments": 9,
+   "spread_teaching": 0.059,
+   "spread_tenure": 0.02,
+   "share_departments_teaching_tighter": 0.33,
+   "top_over_median_teaching": 1.1,
+   "top_over_median_tenure": 1.02
+  },
+  {
+   "group": "University of Texas at Dallas",
+   "rank": "all ranks",
+   "n_departments": 17,
+   "spread_teaching": 0.087,
+   "spread_tenure": 0.108,
+   "share_departments_teaching_tighter": 0.65,
+   "top_over_median_teaching": 1.16,
+   "top_over_median_tenure": 1.23
+  },
+  {
+   "group": "University of Toronto",
+   "rank": "all ranks",
+   "n_departments": 21,
+   "spread_teaching": 0.207,
+   "spread_tenure": 0.218,
+   "share_departments_teaching_tighter": 0.62,
+   "top_over_median_teaching": 1.27,
+   "top_over_median_tenure": 1.33
+  }
+ ],
+ "seniority": [
+  {
+   "campus": "Clemson University",
+   "rank": "assistant",
+   "years": "all",
+   "n_teaching": 230,
+   "n_tenure_line": 278,
+   "median_teaching": 61388,
+   "median_tenure_line": 92580,
+   "ratio": 0.663
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "assistant",
+   "years": "0 to 3",
+   "n_teaching": 132,
+   "n_tenure_line": 164,
+   "median_teaching": 61200,
+   "median_tenure_line": 91172,
+   "ratio": 0.671
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "assistant",
+   "years": "3 to 6",
+   "n_teaching": 79,
+   "n_tenure_line": 88,
+   "median_teaching": 62254,
+   "median_tenure_line": 94494,
+   "ratio": 0.659
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "assistant",
+   "years": "6 to 10",
+   "n_teaching": 8,
+   "n_tenure_line": 26,
+   "median_teaching": 59606,
+   "median_tenure_line": 99604,
+   "ratio": 0.598
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "associate",
+   "years": "all",
+   "n_teaching": 250,
+   "n_tenure_line": 316,
+   "median_teaching": 70578,
+   "median_tenure_line": 103920,
+   "ratio": 0.679
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "associate",
+   "years": "0 to 3",
+   "n_teaching": 142,
+   "n_tenure_line": 115,
+   "median_teaching": 70246,
+   "median_tenure_line": 106985,
+   "ratio": 0.657
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "associate",
+   "years": "3 to 6",
+   "n_teaching": 88,
+   "n_tenure_line": 86,
+   "median_teaching": 73594,
+   "median_tenure_line": 101354,
+   "ratio": 0.726
+  },
+  {
+   "campus": "Clemson University",
+   "rank": "associate",
+   "years": "6 to 10",
+   "n_teaching": 20,
+   "n_tenure_line": 48,
+   "median_teaching": 67200,
+   "median_tenure_line": 104302,
+   "ratio": 0.644
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "assistant",
+   "years": "all",
+   "n_teaching": 149,
+   "n_tenure_line": 178,
+   "median_teaching": 67704,
+   "median_tenure_line": 95514,
+   "ratio": 0.709
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "assistant",
+   "years": "0 to 3",
+   "n_teaching": 73,
+   "n_tenure_line": 124,
+   "median_teaching": 71000,
+   "median_tenure_line": 94949,
+   "ratio": 0.748
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "assistant",
+   "years": "3 to 6",
+   "n_teaching": 26,
+   "n_tenure_line": 24,
+   "median_teaching": 71090,
+   "median_tenure_line": 92774,
+   "ratio": 0.766
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "assistant",
+   "years": "6 to 10",
+   "n_teaching": 30,
+   "n_tenure_line": 28,
+   "median_teaching": 64038,
+   "median_tenure_line": 100460,
+   "ratio": 0.637
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "associate",
+   "years": "all",
+   "n_teaching": 102,
+   "n_tenure_line": 295,
+   "median_teaching": 81024,
+   "median_tenure_line": 109191,
+   "ratio": 0.742
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "associate",
+   "years": "0 to 3",
+   "n_teaching": 15,
+   "n_tenure_line": 16,
+   "median_teaching": 85366,
+   "median_tenure_line": 120304,
+   "ratio": 0.71
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "associate",
+   "years": "3 to 6",
+   "n_teaching": 13,
+   "n_tenure_line": 16,
+   "median_teaching": 105882,
+   "median_tenure_line": 117245,
+   "ratio": 0.903
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "associate",
+   "years": "6 to 10",
+   "n_teaching": 36,
+   "n_tenure_line": 104,
+   "median_teaching": 64907,
+   "median_tenure_line": 110420,
+   "ratio": 0.588
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "associate",
+   "years": "10 to 20",
+   "n_teaching": 38,
+   "n_tenure_line": 119,
+   "median_teaching": 85452,
+   "median_tenure_line": 106512,
+   "ratio": 0.802
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "full",
+   "years": "all",
+   "n_teaching": 92,
+   "n_tenure_line": 342,
+   "median_teaching": 76340,
+   "median_tenure_line": 152106,
+   "ratio": 0.502
+  },
+  {
+   "campus": "University of Oregon",
+   "rank": "full",
+   "years": "10 to 20",
+   "n_teaching": 83,
+   "n_tenure_line": 139,
+   "median_teaching": 76219,
+   "median_tenure_line": 141346,
+   "ratio": 0.539
+  }
+ ]
+}

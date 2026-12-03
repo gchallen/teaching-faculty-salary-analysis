@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/processed/
+
+# Not redistributed: fetch with scripts/fetch.py (see README, "Data")
+data/raw/texas-college-salaries/
+data/raw/arizona-state-press/
+data/raw/maryland-diamondback/
+data/raw/vcu-commonwealth-times/
+data/raw/wisconsin-wuu/
+data/reference/
+data/raw/ubc-sofi/
+data/raw/ontario-salary-disclosure/
+data/raw/new-mexico/
