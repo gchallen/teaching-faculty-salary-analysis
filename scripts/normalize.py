@@ -14,6 +14,9 @@ Common columns:
                             "rate_full_time" annualized full-time rate
                             "rate_unknown_fte" annual rate, FTE not given
                             "earnings" regular pay actually received in the year
+                            "gross" all pay received in the year, extras included
+                            "rate_at_fte_no_months" as rate_at_fte, service basis
+                              not given
 """
 
 import csv
@@ -610,13 +613,218 @@ def florida():
         }
 
 
+# Connecticut ----------------------------------------------------------------
+
+def connecticut():
+    """Open Payroll paychecks for the University of Connecticut, calendar 2026. One
+    row per job: the most recent paycheck, which carries the annual rate, department,
+    full- or part-time flag and employee class (tenured, pending tenure, durational).
+    UConn Health is a separate agency and is not in the file."""
+    import gzip
+
+    path = RAW / "connecticut-open-payroll" / "checkbook-university-of-connecticut-2026.csv.gz"
+    latest = {}
+    with gzip.open(path, "rt", newline="", encoding="utf-8-sig") as handle:
+        for row in csv.DictReader(handle):
+            job = row["emplid_empl_rcd"]
+            if job not in latest or row["check_dt"] > latest[job]["check_dt"]:
+                latest[job] = row
+    for row in latest.values():
+        yield {
+            "source": "connecticut-open-payroll",
+            "institution": "University of Connecticut", "year": row["calendar_year"],
+            "name": f'{row["Last Name"]}, {row["First Name"]}',
+            "title": row["job_cd_descr"], "department": row["department"], "unit": "",
+            "tenure_code": row["ee_class_descr"],
+            "appt_class": "Full-time" if row["full_part"] == "F" else "Part-time",
+            "fte": "", "months": "", "salary": money(row["annual_rate"]),
+            "salary_kind": "rate_unknown_fte",
+        }
+
+
+# Idaho ----------------------------------------------------------------------
+
+ID_HOURS = 2080  # the state reports salaried faculty at an hourly rate
+
+
+def idaho():
+    """Transparent Idaho pay rates, December 2026. Boise State only: the University of
+    Idaho reports its professors as "Regular Faculty" with no rank. Faculty pay is an
+    hourly rate, shown here times 2,080 hours; service months are not given."""
+    path = RAW / "idaho-transparent" / "The State of Idaho_Pay Rates_detail_export.csv"
+    with path.open(newline="", encoding="utf-8-sig") as handle:
+        for row in csv.DictReader(handle):
+            if row["Agency"] != "BOISE STATE UNIVERSITY":
+                continue
+            rate = money(row["Pay Rate"])
+            if rate and row["Pay Basis"] == "HOURLY":
+                rate = f"{float(rate) * ID_HOURS:.2f}"
+            yield {
+                "source": "idaho-transparent", "institution": "Boise State University",
+                "year": "2026", "name": row["Employee Name"], "title": row["Job Title"],
+                "department": "", "unit": "", "tenure_code": "",
+                "appt_class": "Full-time" if row["Full-time/Part-time"] == "FULL-TIME" else "Part-time",
+                "fte": "", "months": "", "salary": rate,
+                "salary_kind": "rate_unknown_fte",
+            }
+
+
+# Maine ----------------------------------------------------------------------
+
+ME_MONTHS = {"AY": "9", "FY": "12"}
+
+
+def maine():
+    """University of Maine System regular employees, November 2026. Flagship campus
+    only. Salary is annual base pay at the listed FTE; the faculty appointment column
+    gives academic-year or fiscal-year service. Department is a code, not a name."""
+    import openpyxl
+
+    path = RAW / "maine-ums" / "Regular Employee Compensation Report November 2026.xlsx"
+    sheet = openpyxl.load_workbook(path, read_only=True, data_only=True).active
+    started = False
+    for row in sheet.iter_rows(values_only=True):
+        if not started:
+            started = bool(row) and row[0] == "Campus"
+            continue
+        campus, name, department, title, salary, status, _, appointment, fte = row[:9]
+        if campus != "UM" or not title:
+            continue
+        yield {
+            "source": "maine-ums", "institution": "University of Maine",
+            "year": "2026", "name": name, "title": title,
+            "department": department or "", "unit": "", "tenure_code": "",
+            "appt_class": status or "", "fte": fte if fte is not None else "",
+            "months": ME_MONTHS.get(appointment, ""),
+            "salary": money(str(salary)), "salary_kind": "rate_at_fte",
+        }
+
+
+# Georgia --------------------------------------------------------------------
+
+GA_KEEP = {"UNIVERSITY OF GEORGIA": "University of Georgia",
+           "GEORGIA INSTITUTE OF TECHNOLOGY": "Georgia Institute of Technology"}
+
+
+def georgia():
+    """Open Georgia, fiscal 2025. Salary is everything paid in the fiscal year (gross):
+    part-year, part-time and summer pay are mixed in, with no FTE or department."""
+    path = RAW / "georgia-open" / "SalaryTravelDataExport2025.zip"
+    with zipfile.ZipFile(path) as archive:
+        with archive.open(archive.namelist()[0]) as raw:
+            reader = csv.DictReader(io.TextIOWrapper(raw, encoding="latin-1"))
+            for row in reader:
+                campus = row["ORGANIZATION"].strip("'")
+                if campus not in GA_KEEP:
+                    continue
+                yield {
+                    "source": "georgia-open", "institution": GA_KEEP[campus],
+                    "year": row["FISCAL_YEAR"].strip("'"), "name": row["NAME"],
+                    "title": row["TITLE"].strip("'"), "department": "", "unit": "",
+                    "tenure_code": "", "appt_class": "", "fte": "", "months": "",
+                    "salary": money(row["SALARY"].strip("'")), "salary_kind": "gross",
+                }
+
+
+# Kansas ---------------------------------------------------------------------
+
+KS_KEEP = {"University of Kansas": "University of Kansas",
+           "Kansas State University": "Kansas State University"}
+
+
+def kansas():
+    """KanView, fiscal 2026. Salary is total gross pay for the fiscal year, with no FTE
+    or department. The University of Kansas Medical Center is a separate agency and is
+    left out."""
+    path = RAW / "kansas-kanview" / "EmployeeData_2026.csv"
+    with path.open(newline="", encoding="utf-8-sig") as handle:
+        for row in csv.DictReader(handle):
+            if row["Agency_Name"] not in KS_KEEP:
+                continue
+            yield {
+                "source": "kansas-kanview", "institution": KS_KEEP[row["Agency_Name"]],
+                "year": row["Fiscal_Year"], "name": row["Employee_Name"],
+                "title": row["Job_Title"], "department": "", "unit": "",
+                "tenure_code": "", "appt_class": "", "fte": "", "months": "",
+                "salary": money(row["Total_Gross_Pay"]), "salary_kind": "gross",
+            }
+
+
+# New Hampshire --------------------------------------------------------------
+
+NH_LINE = re.compile(r"^(\S+) (.+?, \S+) (.+) (\d\.\d\d) \$([\d,]+\.\d\d)$")
+
+
+def new_hampshire():
+    """USNH salary book, base pay as of June 30, 2026. Base pay is shown at the listed
+    FTE. No department and no service basis. Durham and Manchester rows only (UNH)."""
+    import pdfplumber
+
+    path = RAW / "usnh-salary-book" / "usnh-salary-book-2026.pdf"
+    with pdfplumber.open(path) as book:
+        for page in book.pages:
+            for line in (page.extract_text() or "").splitlines():
+                match = NH_LINE.match(line)
+                if not match or match.group(1) != "UNH":
+                    continue
+                yield {
+                    "source": "usnh-salary-book",
+                    "institution": "University of New Hampshire", "year": "2026",
+                    "name": match.group(2), "title": match.group(3), "department": "",
+                    "unit": "", "tenure_code": "", "appt_class": "",
+                    "fte": match.group(4), "months": "",
+                    "salary": money(match.group(5)), "salary_kind": "rate_at_fte_no_months",
+                }
+
+
+# Vermont --------------------------------------------------------------------
+
+VT_LINE = re.compile(r"^(\S.*?,\S.*?) (.+) \$([\d,]+)$")
+VT_COMMON = 3  # a title seen this often is taken as a real title
+
+
+def vermont():
+    """UVM list of base pay, November 2025. Base pay already reflects FTE and
+    appointment length, neither of which is shown. No department."""
+    import pdfplumber
+
+    rows = []
+    path = RAW / "uvm-base-pay" / "Final-FY26-Base-Pay.pdf"
+    with pdfplumber.open(path) as book:
+        for page in book.pages:
+            for line in (page.extract_text() or "").splitlines():
+                match = VT_LINE.match(line)
+                if match:
+                    rows.append(list(match.groups()))
+    # A middle name is read as the start of the title. Where a title is rare, move
+    # leading words to the name until the rest is a title that is common.
+    seen = defaultdict(int)
+    for _, title, _ in rows:
+        seen[title] += 1
+    for name, title, pay in rows:
+        words = title.split()
+        for cut in range(1, len(words) if seen[title] < VT_COMMON else 0):
+            rest = " ".join(words[cut:])
+            if seen[rest] >= VT_COMMON:
+                name, title = name + " " + " ".join(words[:cut]), rest
+                break
+        yield {
+            "source": "uvm-base-pay", "institution": "University of Vermont",
+            "year": "2025", "name": name, "title": title, "department": "", "unit": "",
+            "tenure_code": "", "appt_class": "", "fte": "", "months": "",
+            "salary": money(pay), "salary_kind": "rate_unknown_fte",
+        }
+
+
 SOURCES = {"illinois": illinois, "michigan": michigan, "texas": texas,
            "unc": unc, "california": california, "ontario": ontario,
            "ohio_state": ohio_state, "new_mexico": new_mexico,
            "arizona_state": arizona_state, "iowa": iowa, "oregon": oregon,
            "wisconsin": wisconsin, "massachusetts": massachusetts,
            "missouri": missouri, "maryland": maryland,
-           "colorado_state": colorado_state, "clemson": clemson, "florida": florida}
+           "colorado_state": colorado_state, "clemson": clemson, "florida": florida,
+           "connecticut": connecticut, "georgia": georgia, "idaho": idaho, "maine": maine, "kansas": kansas, "new_hampshire": new_hampshire,
+           "vermont": vermont}
 
 
 def main() -> None:

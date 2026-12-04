@@ -35,12 +35,12 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:
 <line class="faint" x1="60" x2="560" y1="263.7" y2="263.7"/>
 <text x="48.0" y="174.6" class="quiet num" text-anchor="end">2.0x</text>
 <line class="faint" x1="60" x2="560" y1="170.6" y2="170.6"/>
-<g><title>Assistant, US teaching track: median 0.74; middle half 0.65 to 0.82; middle 80% 0.55 to 0.92; 1,636 people</title>
+<g><title>Assistant, US teaching track: median 0.74; middle half 0.65 to 0.83; middle 80% 0.55 to 0.93; 1,760 people</title>
 <rect x="84" y="124" width="44" height="326" fill="none" pointer-events="all"/>
-<line class="teach" stroke-width="1.5" x1="106" x2="106" y1="441.1" y2="371.8"/>
-<line class="teach" stroke-width="6" x1="106" x2="106" y1="423.0" y2="389.8"/>
-<circle class="teach ring" cx="106" cy="406.0" r="5"/>
-<text x="106.0" y="363.8" class="num" text-anchor="middle">0.74</text>
+<line class="teach" stroke-width="1.5" x1="106" x2="106" y1="440.1" y2="370.3"/>
+<line class="teach" stroke-width="6" x1="106" x2="106" y1="422.1" y2="388.5"/>
+<circle class="teach ring" cx="106" cy="405.5" r="5"/>
+<text x="106.0" y="362.3" class="num" text-anchor="middle">0.74</text>
 </g>
 <g><title>Assistant, Toronto teaching stream: median 0.86; middle half 0.76 to 0.97; middle 80% 0.65 to 1.09; 149 people</title>
 <rect x="128" y="124" width="44" height="326" fill="none" pointer-events="all"/>
@@ -49,20 +49,20 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:
 <circle class="other ring" cx="150" cy="382.2" r="5"/>
 <text x="150.0" y="331.3" class="num" text-anchor="middle">0.86</text>
 </g>
-<g><title>Assistant, US tenure-line: median 1.00; middle half 0.98 to 1.02; middle 80% 0.95 to 1.07; 4,869 people</title>
+<g><title>Assistant, US tenure-line: median 1.00; middle half 0.98 to 1.02; middle 80% 0.95 to 1.07; 5,107 people</title>
 <rect x="172" y="124" width="44" height="326" fill="none" pointer-events="all"/>
-<line class="tenure" stroke-width="1.5" x1="194" x2="194" y1="366.0" y2="344.6"/>
-<line class="tenure" stroke-width="6" x1="194" x2="194" y1="360.6" y2="352.8"/>
+<line class="tenure" stroke-width="1.5" x1="194" x2="194" y1="366.2" y2="344.4"/>
+<line class="tenure" stroke-width="6" x1="194" x2="194" y1="360.6" y2="352.6"/>
 <circle class="tenure ring" cx="194" cy="356.9" r="5"/>
-<text x="194.0" y="336.6" class="num" text-anchor="middle">1.00</text>
+<text x="194.0" y="336.4" class="num" text-anchor="middle">1.00</text>
 </g>
 <text x="150.0" y="472.0" class="quiet" text-anchor="middle">Assistant</text>
-<g><title>Associate, US teaching track: median 0.81; middle half 0.72 to 0.94; middle 80% 0.62 to 1.05; 1,117 people</title>
+<g><title>Associate, US teaching track: median 0.82; middle half 0.72 to 0.94; middle 80% 0.63 to 1.05; 1,202 people</title>
 <rect x="244" y="124" width="44" height="326" fill="none" pointer-events="all"/>
-<line class="teach" stroke-width="1.5" x1="266" x2="266" y1="427.3" y2="347.4"/>
-<line class="teach" stroke-width="6" x1="266" x2="266" y1="408.8" y2="367.3"/>
-<circle class="teach ring" cx="266" cy="391.7" r="5"/>
-<text x="266.0" y="339.4" class="num" text-anchor="middle">0.81</text>
+<line class="teach" stroke-width="1.5" x1="266" x2="266" y1="426.5" y2="347.4"/>
+<line class="teach" stroke-width="6" x1="266" x2="266" y1="408.1" y2="367.1"/>
+<circle class="teach ring" cx="266" cy="390.6" r="5"/>
+<text x="266.0" y="339.4" class="num" text-anchor="middle">0.82</text>
 </g>
 <g><title>Associate, Toronto teaching stream: median 1.11; middle half 0.93 to 1.25; middle 80% 0.79 to 1.41; 122 people</title>
 <rect x="288" y="124" width="44" height="326" fill="none" pointer-events="all"/>
@@ -71,20 +71,20 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:
 <circle class="other ring" cx="310" cy="336.4" r="5"/>
 <text x="310.0" y="273.2" class="num" text-anchor="middle">1.11</text>
 </g>
-<g><title>Associate, US tenure-line: median 1.17; middle half 1.10 to 1.25; middle 80% 1.04 to 1.36; 4,922 people</title>
+<g><title>Associate, US tenure-line: median 1.17; middle half 1.10 to 1.25; middle 80% 1.04 to 1.36; 5,229 people</title>
 <rect x="332" y="124" width="44" height="326" fill="none" pointer-events="all"/>
-<line class="tenure" stroke-width="1.5" x1="354" x2="354" y1="349.2" y2="289.0"/>
-<line class="tenure" stroke-width="6" x1="354" x2="354" y1="338.0" y2="309.7"/>
-<circle class="tenure ring" cx="354" cy="325.4" r="5"/>
-<text x="354.0" y="281.0" class="num" text-anchor="middle">1.17</text>
+<line class="tenure" stroke-width="1.5" x1="354" x2="354" y1="349.2" y2="288.9"/>
+<line class="tenure" stroke-width="6" x1="354" x2="354" y1="337.9" y2="309.5"/>
+<circle class="tenure ring" cx="354" cy="325.2" r="5"/>
+<text x="354.0" y="280.9" class="num" text-anchor="middle">1.17</text>
 </g>
 <text x="310.0" y="472.0" class="quiet" text-anchor="middle">Associate</text>
-<g><title>Full, US teaching track: median 0.90; middle half 0.81 to 1.03; middle 80% 0.72 to 1.21; 610 people</title>
+<g><title>Full, US teaching track: median 0.91; middle half 0.81 to 1.04; middle 80% 0.72 to 1.21; 628 people</title>
 <rect x="404" y="124" width="44" height="326" fill="none" pointer-events="all"/>
-<line class="teach" stroke-width="1.5" x1="426" x2="426" y1="409.4" y2="318.7"/>
-<line class="teach" stroke-width="6" x1="426" x2="426" y1="393.0" y2="351.1"/>
-<circle class="teach ring" cx="426" cy="374.7" r="5"/>
-<text x="426.0" y="310.7" class="num" text-anchor="middle">0.90</text>
+<line class="teach" stroke-width="1.5" x1="426" x2="426" y1="408.6" y2="317.9"/>
+<line class="teach" stroke-width="6" x1="426" x2="426" y1="392.3" y2="349.8"/>
+<circle class="teach ring" cx="426" cy="373.8" r="5"/>
+<text x="426.0" y="309.9" class="num" text-anchor="middle">0.91</text>
 </g>
 <g><title>Full, Toronto teaching stream: median 1.20; middle half 0.96 to 1.34; middle 80% 0.77 to 1.50; 65 people</title>
 <rect x="448" y="124" width="44" height="326" fill="none" pointer-events="all"/>
@@ -93,12 +93,12 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:
 <circle class="other ring" cx="470" cy="318.9" r="5"/>
 <text x="470.0" y="256.3" class="num" text-anchor="middle">1.20</text>
 </g>
-<g><title>Full, US tenure-line: median 1.54; middle half 1.37 to 1.80; middle 80% 1.25 to 2.15; 7,502 people</title>
+<g><title>Full, US tenure-line: median 1.55; middle half 1.37 to 1.80; middle 80% 1.25 to 2.15; 7,829 people</title>
 <rect x="492" y="124" width="44" height="326" fill="none" pointer-events="all"/>
-<line class="tenure" stroke-width="1.5" x1="514" x2="514" y1="311.2" y2="142.8"/>
-<line class="tenure" stroke-width="6" x1="514" x2="514" y1="287.7" y2="207.6"/>
-<circle class="tenure ring" cx="514" cy="255.5" r="5"/>
-<text x="514.0" y="134.8" class="num" text-anchor="middle">1.54</text>
+<line class="tenure" stroke-width="1.5" x1="514" x2="514" y1="310.8" y2="142.3"/>
+<line class="tenure" stroke-width="6" x1="514" x2="514" y1="287.6" y2="207.3"/>
+<circle class="tenure ring" cx="514" cy="255.0" r="5"/>
+<text x="514.0" y="134.3" class="num" text-anchor="middle">1.55</text>
 </g>
 <text x="470.0" y="472.0" class="quiet" text-anchor="middle">Full</text>
 </svg>

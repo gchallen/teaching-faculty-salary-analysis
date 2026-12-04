@@ -4,7 +4,7 @@ Explore which US colleges and universities publish individual salary data, and u
 
 ## Status
 
-Source inventory done for 110 schools (`inventory/`, format in `inventory/README.md`, merged table in `inventory/summary.csv`). Salary data parsed for 18 sources covering about 60 campuses in the US and Ontario; the list is the `SOURCES` table at the bottom of `scripts/normalize.py`.
+Source inventory done for 110 schools (`inventory/`, format in `inventory/README.md`, merged table in `inventory/summary.csv`). Salary data parsed for 25 sources covering 63 campuses in the US and Ontario; the list is the `SOURCES` table at the bottom of `scripts/normalize.py`.
 
 - The repository is public. Raw files live in `data/raw/<source>/`, with provenance in `data/sources.csv`. Files published by governments and universities are committed where no restriction on copying was found; `data/README.md` credits every source and records the reuse terms found. Files from the five intermediaries (Texas College Salaries, State Press, Diamondback, Commonwealth Times, Wisconsin University Union) plus Ontario and New Mexico (terms unclear) and the unused UBC statement, are ignored and downloaded by `scripts/fetch.py`, which checks them against the recorded checksums. `data/processed/` names individuals, is ignored, and is rebuilt by the scripts.
 - `scripts/normalize.py` parses raw files into `data/processed/<source>.csv` (the Michigan PDF takes about ten minutes).
@@ -27,7 +27,8 @@ Scope and decisions:
 - Lecturer maps to Assistant Professor and Senior Lecturer to Associate Professor only where a campus has no professorial teaching titles.
 - Lecturer ladders were checked against each campus's policy: a third rung (Principal Lecturer, Master Instructor) also maps to Associate Professor, the generous choice; Michigan's Lecturer I/III are the base rank and II/IV the senior one; Ohio State's teaching track is its "- Clinical" professors outside the health colleges, not its lecturers. Wisconsin's teaching track is the Teaching Professor series only, not Teaching Faculty I-IV. Texas Tech's Professors of Practice are not counted.
 - The reasons for every such decision are written up in `data/export/sources-and-methods.md`, the appendix for the published piece; keep it in step with the scripts.
-- Not usable so far: UBC (no titles), McMaster and VCU (teaching faculty hold plain professor titles), Maryland lecturers (no FTE), Florida State (no lecturer class title). The University of Florida's tenure-line baseline still includes medical faculty.
+- Sources with gross pay only (Georgia, Kansas) are included with `salary_basis` `gross` and a $30,000 floor (`GROSS_FLOOR` in `scripts/classify.py`); sources with no department are included campus-wide only.
+- Not usable so far: University of Idaho (no rank in titles), Indiana and Purdue (job category only), California State University (part-time lecturers, no FTE), Washington (file only by email request to LEAP), Michigan State and Nevada (latest files are 2022 and 2021), SUNY (search-only third party; see `inventory/northeast.json`), UBC (no titles), McMaster and VCU (teaching faculty hold plain professor titles), Maryland lecturers (no FTE), Florida State (no lecturer class title). The University of Florida's tenure-line baseline still includes medical faculty.
 - Every raw file, committed or fetched, must have a row in `data/sources.csv`, so the analysis can be rerun and its provenance shown.
 - Nothing that names an individual goes in code comments, documents, commit messages or `conversation/`.
 

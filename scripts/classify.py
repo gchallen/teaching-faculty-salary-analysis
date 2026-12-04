@@ -21,6 +21,8 @@ ay_salary is a 9-month full-time equivalent where the source allows it:
   rate         annual rate, service months and FTE not given; full-time flag used
                where the source has one (Texas, UNC)
   earnings     regular pay received in the year, FTE unknown (California)
+  gross        all pay received in the year, extras included, FTE unknown; rows
+               under GROSS_FLOOR dropped (Georgia, Kansas)
 """
 
 import csv
@@ -42,6 +44,8 @@ def rule(pattern, track, rank=None):
 
 ON_TAIL = (r"((,| of) (?!.*(/|\b(teaching|clinical|chair|dean|director|principal|vice|"
            r"emerit\w*|status|adjunct|visiting|research|sessional|librarian)\b)).*)?$")
+
+ME_TAIL = r"(( of| in|,) .*)?( - (ay|fy))?$"
 
 # Ordered rules per source. The first match wins; rank=None reads the named group.
 RULES = {
@@ -195,10 +199,85 @@ RULES = {
         rule(r"^(lecturer|instructor)$", "lecturer", "base"),
         rule(r"^" + R + r"professor$", "tenure"),
     ],
+    # UConn's teaching track is its "in Residence" professors: non-tenure-track
+    # faculty with a standard seven-course load (College of Liberal Arts and Sciences
+    # guidelines; faculty titles dictionary). Plain professor titles count as
+    # tenure-line only for tenured and pending-tenure employees (TENURE_STATUS).
+    "connecticut-open-payroll": [
+        rule(r"^asst professor in res$", "teaching", "assistant"),
+        rule(r"^assoc professor in res$", "teaching", "associate"),
+        rule(r"^professor in residence$", "teaching", "full"),
+        rule(r"^lecturer$", "lecturer", "base"),
+        rule(r"^asst professor$", "tenure", "assistant"),
+        rule(r"^assoc professor$", "tenure", "associate"),
+        rule(r"^professor$", "tenure", "full"),
+    ],
+    # University System of Georgia policy 8.3.8 sets the ladder Lecturer, Senior
+    # Lecturer, Principal Lecturer. Academic Professionals have mixed duties and are
+    # not counted. The University of Georgia reports nearly all of its lecturers
+    # under the plain title, so its senior lecturers cannot be told apart.
+    "georgia-open": [
+        rule(r"^principal lecturer$", "lecturer", "principal"),
+        rule(r"^senior lecturer$", "lecturer", "senior"),
+        rule(r"^lecturer$", "lecturer", "base"),
+        rule(r"^" + R + r"professor$", "tenure"),
+    ],
+    # Both Kansas campuses have a Teaching Professor series (KU's Teaching Professor
+    # Job Title Series Guidelines; K-State University Handbook C10 and C12.4), so
+    # their lecturers and instructors are classified but not compared. K-State's
+    # instructor ladder is Instructor, Advanced Instructor, Senior Instructor.
+    "kansas-kanview": [
+        rule(r"^" + R + r"teaching professor$", "teaching"),
+        rule(r"^teaching " + R + r"professor$", "teaching"),
+        rule(r"^senior instructor$", "lecturer", "principal"),
+        rule(r"^(senior lecturer|advanced instructor)$", "lecturer", "senior"),
+        rule(r"^(lecturer|multi-term lecturer|instructor)$", "lecturer", "base"),
+        rule(r"^(senior |asst |assc )?professor of (the )?practice$", "practice", "full"),
+        rule(r"^" + R + r"professor$", "tenure"),
+    ],
+    # Boise State's Teaching Faculty hold the titles Assistant Teaching Professor,
+    # Associate Teaching Professor and Teaching Professor (policy 4730). Its lecturers
+    # are paid at levels I to III (policy 4250) and are not compared.
+    "idaho-transparent": [
+        rule(r"^" + R + r"teaching professor$", "teaching"),
+        rule(r"^lecturer (i|ii|iii|1|2|3)$", "lecturer", "base"),
+        rule(r"^" + R + r"professor$", "tenure"),
+    ],
+    # Maine titles are free text: a rank, sometimes abbreviated, sometimes followed by
+    # a field ("Professor of English", "Assoc Prof, Civil Engineering") or by "- AY".
+    # Titles that add an administrative or coaching role are left out.
+    "maine-ums": [
+        rule(r"^(principal|prin\.|pr\.?) lecturer" + ME_TAIL, "lecturer", "principal"),
+        rule(r"^(senior|sr\.) lecturer" + ME_TAIL, "lecturer", "senior"),
+        rule(r"^lecturer" + ME_TAIL, "lecturer", "base"),
+        rule(r"^" + R + r"prof(essor|\.)?" + ME_TAIL, "tenure"),
+    ],
+    # UNH lecturer faculty hold the ranks Lecturer, Senior Lecturer and Principal
+    # Lecturer (UNH Lecturers United-AAUP agreement, article 13).
+    "usnh-salary-book": [
+        rule(r"^principal lecturer$", "lecturer", "principal"),
+        rule(r"^sr lecturer$", "lecturer", "senior"),
+        rule(r"^lecturer$", "lecturer", "base"),
+        rule(r"^" + R + r"professor$", "tenure"),
+    ],
+    # UVM's full-time ladder is Lecturer then Senior Lecturer (full-time United
+    # Academics agreement). Lecturer I-III and "Lecturer (Part-Time)" belong to the
+    # part-time unit, and "(COM)" titles to the College of Medicine; none are counted.
+    "uvm-base-pay": [
+        rule(r"^senior lecturer$", "lecturer", "senior"),
+        rule(r"^lecturer$", "lecturer", "base"),
+        rule(r"^" + R + r"professor$", "tenure"),
+    ],
 }
+
+# Sources that report all pay received in a year list part-time and part-year people
+# with no flag. Rows under this amount are dropped on both tracks; it is below any
+# full-time faculty salary at these campuses and matches the floor in Clemson's report.
+GROSS_FLOOR = 30000
 
 TENURE_STATUS = {"oregon-personnel-list": {"Indefinite Tenure", "Tenure Track"},
                  "wisconsin-wuu": {"Faculty"},
+                 "connecticut-open-payroll": {"Tenured", "UConn Pending Tenure"},
                  "colorado-state-report": {"Tenured Faculty", "Tenure-Track Faculty"}}
 
 # Units whose teaching-track titles are clinical practice, not classroom teaching.
@@ -240,10 +319,18 @@ def ay_salary(row):
         if not fte or not months:
             return None
         return salary * 9 / max(months, 9), "exact"
+    if kind == "rate_at_fte_no_months":
+        if not fte:
+            return None
+        return salary / fte, "rate"
     if kind == "rate_unknown_fte":
         if row["appt_class"] == "Part-time":
             return None
         return salary, "rate"
+    if kind == "gross":
+        if salary < GROSS_FLOOR:
+            return None
+        return salary, "gross"
     return salary, "earnings"
 
 

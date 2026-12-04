@@ -7,11 +7,11 @@ It holds the source inventory, the raw files, the analysis scripts, the aggregat
 ## What Is Here
 
 - **Source inventory:** where individual salary data can be found for 110 public universities, and how accessible it is (`inventory/`).
-- **Salary records:** 18 sources covering 54 campuses in the United States and Ontario, the latest year available in November 2026 (`data/raw/`, listed in `data/sources.csv`).
+- **Salary records:** 25 sources covering 63 campuses in the United States and Ontario, the latest year available in late 2026 (`data/raw/`, listed in `data/sources.csv`).
 - **Results:** pay ratios campus-wide and within department, by rank and field, with the measures built on them (`data/export/`).
 - **Methods:** every source, title mapping and calculation, with its limitations (`data/export/sources-and-methods.md`).
 
-Across the 22 United States campuses with department-level data, a teaching-track member at the median is paid about 74 percent of the same-rank tenure-line median in their own department at the assistant level, 71 percent at associate and 61 percent at full. The methods document explains what these figures do and do not show.
+Across the 24 United States campuses with department-level data, a teaching-track member at the median is paid about 74 percent of the same-rank tenure-line median in their own department at the assistant level, 71 percent at associate and 62 percent at full. The methods document explains what these figures do and do not show.
 
 ## Layout
 
@@ -53,7 +53,7 @@ The records are public, and they name people. The rules this project follows:
 - **Files from governments and universities are mirrored** in `data/raw/` unmodified where a license allows it or no restriction on copying was found, so the analysis can be rerun against exactly what was read.
 - **Other files are fetched, not mirrored.** Five sources are student newspapers and volunteer projects that obtained records by public records request and state no license; two more (Ontario and New Mexico) have terms that do not clearly allow redistribution; and one (British Columbia) is not used. `scripts/fetch.py` downloads each from its publisher and checks it against the recorded checksum, warning if the publisher has changed it since.
 - **Every source is credited** in `data/README.md`, with the reuse terms found for each and the date they were checked.
-- **Dollar figures are not comparable across sources.** Some report a base rate, some an annual rate, some pay received. Ratios are computed inside one campus for that reason.
+- **Dollar figures are not comparable across sources.** Some report a base rate, some an annual rate, some pay received. Each campus carries a `salary_basis` in the results; `gross` marks the weakest, where the source reports everything paid in a year. Ratios are computed inside one campus for that reason.
 
 If you are named in a file mirrored here and want to raise a concern, please open an issue. The authoritative copy remains with the publisher listed in `data/sources.csv`.
 

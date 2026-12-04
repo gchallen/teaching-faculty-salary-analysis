@@ -166,7 +166,7 @@
           "years_available": "2012-2025",
           "fields": {
             "name": "yes",
-            "title": "yes",
+            "title": "no",
             "department": "yes",
             "fte": "no",
             "appointment_months": "no",
@@ -174,8 +174,8 @@
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Select a year, county = \"State\", unit = \"Purdue University\". Confirmed in the form that the State group lists Ball State, Indiana State, Indiana University, Ivy Tech, Purdue, Southern Indiana and Vincennes. The report itself was not run, so the export formats and column list are taken from the Gateway 100R guide (name, department, business address, job title, compensation) and the library guide at https://answers.library.pfw.edu/faq/339194, not seen first-hand. Compensation is total pay for the prior calendar year, not a base rate; includes part-time, temporary and student/seasonal employees. The unit is the whole university system (all campuses in one report), so campus must be inferred from department or business address. No FTE, no tenure status, no appointment basis. The Gateway bulk-download page (public/download.aspx) does not list a 100R file."
+          "checked": "2026-12-04",
+          "notes": "Select a year, county = \"State\", unit = \"Purdue University\". Confirmed in the form that the State group lists Ball State, Indiana State, Indiana University, Ivy Tech, Purdue, Southern Indiana and Vincennes. The report itself was not run, so the export formats and column list are taken from the Gateway 100R guide (name, department, business address, job title, compensation) and the library guide at https://answers.library.pfw.edu/faq/339194, not seen first-hand. Compensation is total pay for the prior calendar year, not a base rate; includes part-time, temporary and student/seasonal employees. The unit is the whole university system (all campuses in one report), so campus must be inferred from department or business address. No FTE, no tenure status, no appointment basis. The Gateway bulk-download page (public/download.aspx) does not list a 100R file. Re-checked 2026-12-04: the report was run for 2025. The Job Title/Duties column holds an employee category ('Faculty', 'Faculty/Instructor', 'Student', 'Professional'), not a rank or title, so neither university can be used for a same-rank comparison. The report header asks users to agree under Indiana Code 5-14-3-3(f) not to use the names for commercial or political purposes."
         }
       ],
       "notes": "No institution-published salary list found for West Lafayette (Purdue Northwest's faculty senate posts a benefits-eligible employee report for that campus only). No current newspaper database found; searches surfaced only aggregator and crowd-sourced sites. Gateway report is system-wide gross pay with no FTE or rank beyond job title."
@@ -195,7 +195,7 @@
           "years_available": "2012-2025",
           "fields": {
             "name": "yes",
-            "title": "yes",
+            "title": "no",
             "department": "yes",
             "fte": "no",
             "appointment_months": "no",
@@ -203,8 +203,8 @@
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Select a year, county = \"State\", unit = \"Indiana University\". Confirmed in the form that the State group lists Ball State, Indiana State, Indiana University, Ivy Tech, Purdue, Southern Indiana and Vincennes. The report itself was not run, so the export formats and column list are taken from the Gateway 100R guide (name, department, business address, job title, compensation) and the library guide at https://answers.library.pfw.edu/faq/339194, not seen first-hand. Compensation is total pay for the prior calendar year, not a base rate; includes part-time, temporary and student/seasonal employees. The unit is the whole university system (all campuses in one report), so campus must be inferred from department or business address. No FTE, no tenure status, no appointment basis. The Gateway bulk-download page (public/download.aspx) does not list a 100R file."
+          "checked": "2026-12-04",
+          "notes": "Select a year, county = \"State\", unit = \"Indiana University\". Confirmed in the form that the State group lists Ball State, Indiana State, Indiana University, Ivy Tech, Purdue, Southern Indiana and Vincennes. The report itself was not run, so the export formats and column list are taken from the Gateway 100R guide (name, department, business address, job title, compensation) and the library guide at https://answers.library.pfw.edu/faq/339194, not seen first-hand. Compensation is total pay for the prior calendar year, not a base rate; includes part-time, temporary and student/seasonal employees. The unit is the whole university system (all campuses in one report), so campus must be inferred from department or business address. No FTE, no tenure status, no appointment basis. The Gateway bulk-download page (public/download.aspx) does not list a 100R file. Re-checked 2026-12-04: the report was run for 2025. The Job Title/Duties column holds an employee category ('Faculty', 'Faculty/Instructor', 'Student', 'Professional'), not a rank or title, so neither university can be used for a same-rank comparison. The report header asks users to agree under Indiana Code 5-14-3-3(f) not to use the names for commercial or political purposes."
         }
       ],
       "notes": "No institution-published salary list or current newspaper database found. Gateway report covers the whole IU system in one unit, so Bloomington must be separated by department or address."

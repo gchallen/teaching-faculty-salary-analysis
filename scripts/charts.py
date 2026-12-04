@@ -37,6 +37,7 @@ SHORT = {
     "University of Illinois Urbana-Champaign": "Illinois Urbana-Champaign",
     "University of Missouri-St. Louis": "Missouri-St. Louis",
     "University of Toronto": "Toronto (Canada)",
+    "University of Connecticut": "Connecticut", "University of Maine": "Maine",
 }
 STYLE = """
 text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; fill: #191919; }

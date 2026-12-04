@@ -586,8 +586,8 @@
           },
           "terms": "download page says files are used 'at your own risk'; data is an unaudited compilation by the Department of Audits and Accounts and an open record under Georgia law; no reuse restriction seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Published under O.C.G.A. 50-6-27: name, title or functional area, salary, and travel for all personnel of every University System of Georgia institution (filter organization = Georgia Institute of Technology). Salary is the amount paid during the state fiscal year (July-June), so partial-year, part-time, and summer pay are mixed in with no FTE or contract-length field. Titles are broad state job titles. No department. A search interface is at open.ga.gov/openga/salaryTravel/index. Files not downloaded; column list taken from the disclaimer letter and download page."
+          "checked": "2026-12-04",
+          "notes": "Published under O.C.G.A. 50-6-27: name, title or functional area, salary, and travel for all personnel of every University System of Georgia institution (filter organization = Georgia Institute of Technology). Salary is the amount paid during the state fiscal year (July-June), so partial-year, part-time, and summer pay are mixed in with no FTE or contract-length field. Titles are broad state job titles. No department. A search interface is at open.ga.gov/openga/salaryTravel/index. Files not downloaded; column list taken from the disclaimer letter and download page. Re-checked 2026-12-04: file downloaded and parsed."
         }
       ],
       "notes": ""
@@ -615,8 +615,8 @@
           },
           "terms": "download page says files are used 'at your own risk'; data is an unaudited compilation by the Department of Audits and Accounts and an open record under Georgia law; no reuse restriction seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Published under O.C.G.A. 50-6-27: name, title or functional area, salary, and travel for all personnel of every University System of Georgia institution (filter organization = University of Georgia). Salary is the amount paid during the state fiscal year (July-June), so partial-year, part-time, and summer pay are mixed in with no FTE or contract-length field. Titles are broad state job titles. No department. A search interface is at open.ga.gov/openga/salaryTravel/index. Files not downloaded; column list taken from the disclaimer letter and download page."
+          "checked": "2026-12-04",
+          "notes": "Published under O.C.G.A. 50-6-27: name, title or functional area, salary, and travel for all personnel of every University System of Georgia institution (filter organization = University of Georgia). Salary is the amount paid during the state fiscal year (July-June), so partial-year, part-time, and summer pay are mixed in with no FTE or contract-length field. Titles are broad state job titles. No department. A search interface is at open.ga.gov/openga/salaryTravel/index. Files not downloaded; column list taken from the disclaimer letter and download page. Re-checked 2026-12-04: file downloaded and parsed."
         }
       ],
       "notes": ""

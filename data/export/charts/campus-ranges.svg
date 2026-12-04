@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 646" width="720" height="646" role="img" aria-label="Where Teaching Faculty Sit Among Their Colleagues">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 690" width="720" height="690" role="img" aria-label="Where Teaching Faculty Sit Among Their Colleagues">
 <style>
 text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 12px; fill: #191919; }
 .surface { fill: #ffffff; } .ring { stroke: #ffffff; stroke-width: 2; }
@@ -16,22 +16,22 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:
   .tenure { stroke: #9c9c9c; fill: #9c9c9c; } .context { stroke: #474747; }
 }
 </style>
-<rect class="surface" width="720" height="646"/>
+<rect class="surface" width="720" height="690"/>
 <text x="0.0" y="18.0" class="title" text-anchor="start">Where Teaching Faculty Sit Among Their Colleagues</text>
 <text x="0.0" y="38.0" class="sub" text-anchor="start">Pay of teaching-track faculty as a share of the typical tenure-line colleague</text>
 <text x="0.0" y="55.0" class="sub" text-anchor="start">at the same rank in the same department.</text>
-<line class="rule" x1="445.3" x2="445.3" y1="86" y2="606"/>
+<line class="rule" x1="445.3" x2="445.3" y1="86" y2="650"/>
 <text x="445.3" y="80.0" class="quiet" text-anchor="middle">Equal pay</text>
-<line class="faint" x1="215.9" x2="215.9" y1="86" y2="606"/>
+<line class="faint" x1="215.9" x2="215.9" y1="86" y2="650"/>
 <text x="215.9" y="80.0" class="quiet num" text-anchor="middle">50%</text>
-<line class="faint" x1="330.6" x2="330.6" y1="86" y2="606"/>
+<line class="faint" x1="330.6" x2="330.6" y1="86" y2="650"/>
 <text x="330.6" y="80.0" class="quiet num" text-anchor="middle">75%</text>
 <text x="720.0" y="66.0" class="quiet" text-anchor="end">Paid less than</text>
 <text x="720.0" y="80.0" class="quiet" text-anchor="end">every colleague</text>
-<line class="teach" stroke-width="1.5" x1="0" x2="62" y1="630" y2="630"/>
-<line class="teach" stroke-width="6" x1="16" x2="46" y1="630" y2="630"/>
-<circle class="teach ring" cx="30" cy="630" r="5"/>
-<text x="70.0" y="634.0" class="quiet" text-anchor="start">median, middle half, middle 80%</text>
+<line class="teach" stroke-width="1.5" x1="0" x2="62" y1="674" y2="674"/>
+<line class="teach" stroke-width="6" x1="16" x2="46" y1="674" y2="674"/>
+<circle class="teach ring" cx="30" cy="674" r="5"/>
+<text x="70.0" y="678.0" class="quiet" text-anchor="start">median, middle half, middle 80%</text>
 <g><title>University of Texas at Austin: median 57%; middle half 48% to 65%; middle 80% 44% to 75%; 288 teaching-track faculty</title>
 <rect x="0" y="100.0" width="720" height="22" fill="none" pointer-events="all"/>
 <text x="156.0" y="115.0" class="" text-anchor="end">UT Austin</text>
@@ -144,76 +144,92 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:
 <circle class="teach ring" cx="314.5" cy="397.0" r="5"/>
 <text x="720.0" y="401.0" class="num" text-anchor="end">98%</text>
 </g>
-<g><title>Missouri University of Science and Technology: median 76%; middle half 66% to 84%; middle 80% 58% to 95%; 60 teaching-track faculty</title>
+<g><title>University of Connecticut: median 74%; middle half 69% to 86%; middle 80% 63% to 100%; 233 teaching-track faculty</title>
 <rect x="0" y="408.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="423.0" class="" text-anchor="end">Missouri S&amp;T</text>
-<line class="teach" stroke-width="1.5" x1="250.8" x2="420.5" y1="419.0" y2="419.0"/>
-<line class="teach" stroke-width="6" x1="288.8" x2="373.7" y1="419.0" y2="419.0"/>
-<circle class="teach ring" cx="334.3" cy="419.0" r="5"/>
-<text x="720.0" y="423.0" class="num" text-anchor="end">86%</text>
+<text x="156.0" y="423.0" class="" text-anchor="end">Connecticut</text>
+<line class="teach" stroke-width="1.5" x1="275.1" x2="443.0" y1="419.0" y2="419.0"/>
+<line class="teach" stroke-width="6" x1="301.2" x2="381.1" y1="419.0" y2="419.0"/>
+<circle class="teach ring" cx="326.5" cy="419.0" r="5"/>
+<text x="720.0" y="423.0" class="num" text-anchor="end">75%</text>
+</g>
+<g><title>Missouri University of Science and Technology: median 76%; middle half 66% to 84%; middle 80% 58% to 95%; 60 teaching-track faculty</title>
+<rect x="0" y="430.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="445.0" class="" text-anchor="end">Missouri S&amp;T</text>
+<line class="teach" stroke-width="1.5" x1="250.8" x2="420.5" y1="441.0" y2="441.0"/>
+<line class="teach" stroke-width="6" x1="288.8" x2="373.7" y1="441.0" y2="441.0"/>
+<circle class="teach ring" cx="334.3" cy="441.0" r="5"/>
+<text x="720.0" y="445.0" class="num" text-anchor="end">86%</text>
 </g>
 <g><title>University of Houston: median 76%; middle half 69% to 85%; middle 80% 62% to 93%; 127 teaching-track faculty</title>
-<rect x="0" y="430.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="445.0" class="" text-anchor="end">Houston</text>
-<line class="teach" stroke-width="1.5" x1="272.3" x2="413.2" y1="441.0" y2="441.0"/>
-<line class="teach" stroke-width="6" x1="302.6" x2="374.6" y1="441.0" y2="441.0"/>
-<circle class="teach ring" cx="336.1" cy="441.0" r="5"/>
-<text x="720.0" y="445.0" class="num" text-anchor="end">79%</text>
+<rect x="0" y="452.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="467.0" class="" text-anchor="end">Houston</text>
+<line class="teach" stroke-width="1.5" x1="272.3" x2="413.2" y1="463.0" y2="463.0"/>
+<line class="teach" stroke-width="6" x1="302.6" x2="374.6" y1="463.0" y2="463.0"/>
+<circle class="teach ring" cx="336.1" cy="463.0" r="5"/>
+<text x="720.0" y="467.0" class="num" text-anchor="end">79%</text>
 </g>
 <g><title>North Carolina State University: median 77%; middle half 69% to 83%; middle 80% 64% to 90%; 243 teaching-track faculty</title>
-<rect x="0" y="452.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="467.0" class="" text-anchor="end">NC State</text>
-<line class="teach" stroke-width="1.5" x1="277.8" x2="401.2" y1="463.0" y2="463.0"/>
-<line class="teach" stroke-width="6" x1="303.5" x2="369.1" y1="463.0" y2="463.0"/>
-<circle class="teach ring" cx="339.3" cy="463.0" r="5"/>
-<text x="720.0" y="467.0" class="num" text-anchor="end">84%</text>
+<rect x="0" y="474.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="489.0" class="" text-anchor="end">NC State</text>
+<line class="teach" stroke-width="1.5" x1="277.8" x2="401.2" y1="485.0" y2="485.0"/>
+<line class="teach" stroke-width="6" x1="303.5" x2="369.1" y1="485.0" y2="485.0"/>
+<circle class="teach ring" cx="339.3" cy="485.0" r="5"/>
+<text x="720.0" y="489.0" class="num" text-anchor="end">84%</text>
 </g>
 <g><title>Ohio State University: median 78%; middle half 72% to 88%; middle 80% 64% to 94%; 256 teaching-track faculty</title>
-<rect x="0" y="474.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="489.0" class="" text-anchor="end">Ohio State</text>
-<line class="teach" stroke-width="1.5" x1="282.0" x2="418.7" y1="485.0" y2="485.0"/>
-<line class="teach" stroke-width="6" x1="314.5" x2="389.3" y1="485.0" y2="485.0"/>
-<circle class="teach ring" cx="343.9" cy="485.0" r="5"/>
-<text x="720.0" y="489.0" class="num" text-anchor="end">80%</text>
+<rect x="0" y="496.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="511.0" class="" text-anchor="end">Ohio State</text>
+<line class="teach" stroke-width="1.5" x1="282.0" x2="418.7" y1="507.0" y2="507.0"/>
+<line class="teach" stroke-width="6" x1="314.5" x2="389.3" y1="507.0" y2="507.0"/>
+<circle class="teach ring" cx="343.9" cy="507.0" r="5"/>
+<text x="720.0" y="511.0" class="num" text-anchor="end">80%</text>
 </g>
 <g><title>University of Missouri: median 78%; middle half 69% to 91%; middle 80% 57% to 102%; 304 teaching-track faculty</title>
-<rect x="0" y="496.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="511.0" class="" text-anchor="end">Missouri</text>
-<line class="teach" stroke-width="1.5" x1="248.0" x2="454.5" y1="507.0" y2="507.0"/>
-<line class="teach" stroke-width="6" x1="302.1" x2="404.5" y1="507.0" y2="507.0"/>
-<circle class="teach ring" cx="346.2" cy="507.0" r="5"/>
-<text x="720.0" y="511.0" class="num" text-anchor="end">70%</text>
+<rect x="0" y="518.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="533.0" class="" text-anchor="end">Missouri</text>
+<line class="teach" stroke-width="1.5" x1="248.0" x2="454.5" y1="529.0" y2="529.0"/>
+<line class="teach" stroke-width="6" x1="302.1" x2="404.5" y1="529.0" y2="529.0"/>
+<circle class="teach ring" cx="346.2" cy="529.0" r="5"/>
+<text x="720.0" y="533.0" class="num" text-anchor="end">70%</text>
+</g>
+<g><title>University of Maine: median 80%; middle half 72% to 89%; middle 80% 65% to 96%; 69 teaching-track faculty</title>
+<rect x="0" y="540.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="555.0" class="" text-anchor="end">Maine</text>
+<line class="teach" stroke-width="1.5" x1="285.6" x2="426.0" y1="551.0" y2="551.0"/>
+<line class="teach" stroke-width="6" x1="315.0" x2="394.4" y1="551.0" y2="551.0"/>
+<circle class="teach ring" cx="353.5" cy="551.0" r="5"/>
+<text x="720.0" y="555.0" class="num" text-anchor="end">80%</text>
 </g>
 <g><title>University of New Mexico: median 82%; middle half 71% to 91%; middle 80% 54% to 100%; 222 teaching-track faculty</title>
-<rect x="0" y="518.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="533.0" class="" text-anchor="end">New Mexico</text>
-<line class="teach" stroke-width="1.5" x1="232.9" x2="446.7" y1="529.0" y2="529.0"/>
-<line class="teach" stroke-width="6" x1="311.8" x2="402.6" y1="529.0" y2="529.0"/>
-<circle class="teach ring" cx="362.2" cy="529.0" r="5"/>
-<text x="720.0" y="533.0" class="num" text-anchor="end">77%</text>
+<rect x="0" y="562.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="577.0" class="" text-anchor="end">New Mexico</text>
+<line class="teach" stroke-width="1.5" x1="232.9" x2="446.7" y1="573.0" y2="573.0"/>
+<line class="teach" stroke-width="6" x1="311.8" x2="402.6" y1="573.0" y2="573.0"/>
+<circle class="teach ring" cx="362.2" cy="573.0" r="5"/>
+<text x="720.0" y="577.0" class="num" text-anchor="end">77%</text>
 </g>
 <g><title>University of Illinois Urbana-Champaign: median 83%; middle half 74% to 89%; middle 80% 64% to 95%; 251 teaching-track faculty</title>
-<rect x="0" y="540.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="555.0" class="" text-anchor="end">Illinois Urbana-Champaign</text>
-<line class="teach" stroke-width="1.5" x1="282.0" x2="420.5" y1="551.0" y2="551.0"/>
-<line class="teach" stroke-width="6" x1="326.9" x2="395.7" y1="551.0" y2="551.0"/>
-<circle class="teach ring" cx="366.4" cy="551.0" r="5"/>
-<text x="720.0" y="555.0" class="num" text-anchor="end">83%</text>
+<rect x="0" y="584.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="599.0" class="" text-anchor="end">Illinois Urbana-Champaign</text>
+<line class="teach" stroke-width="1.5" x1="282.0" x2="420.5" y1="595.0" y2="595.0"/>
+<line class="teach" stroke-width="6" x1="326.9" x2="395.7" y1="595.0" y2="595.0"/>
+<circle class="teach ring" cx="366.4" cy="595.0" r="5"/>
+<text x="720.0" y="599.0" class="num" text-anchor="end">83%</text>
 </g>
 <g><title>University of Missouri-St. Louis: median 84%; middle half 74% to 103%; middle 80% 64% to 123%; 67 teaching-track faculty</title>
-<rect x="0" y="562.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="577.0" class="" text-anchor="end">Missouri-St. Louis</text>
-<line class="teach" stroke-width="1.5" x1="280.6" x2="548.5" y1="573.0" y2="573.0"/>
-<line class="teach" stroke-width="6" x1="326.9" x2="460.4" y1="573.0" y2="573.0"/>
-<circle class="teach ring" cx="374.2" cy="573.0" r="5"/>
-<text x="720.0" y="577.0" class="num" text-anchor="end">66%</text>
+<rect x="0" y="606.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="621.0" class="" text-anchor="end">Missouri-St. Louis</text>
+<line class="teach" stroke-width="1.5" x1="280.6" x2="548.5" y1="617.0" y2="617.0"/>
+<line class="teach" stroke-width="6" x1="326.9" x2="460.4" y1="617.0" y2="617.0"/>
+<circle class="teach ring" cx="374.2" cy="617.0" r="5"/>
+<text x="720.0" y="621.0" class="num" text-anchor="end">66%</text>
 </g>
 <g><title>University of Toronto: median 87%; middle half 75% to 96%; middle 80% 64% to 109%; 431 teaching-track faculty</title>
-<rect x="0" y="584.0" width="720" height="22" fill="none" pointer-events="all"/>
-<text x="156.0" y="599.0" class="" text-anchor="end">Toronto (Canada)</text>
-<line class="other" stroke-width="1.5" x1="279.7" x2="487.5" y1="595.0" y2="595.0"/>
-<line class="other" stroke-width="6" x1="331.5" x2="429.2" y1="595.0" y2="595.0"/>
-<circle class="other ring" cx="385.6" cy="595.0" r="5"/>
-<text x="720.0" y="599.0" class="num" text-anchor="end">23%</text>
+<rect x="0" y="628.0" width="720" height="22" fill="none" pointer-events="all"/>
+<text x="156.0" y="643.0" class="" text-anchor="end">Toronto (Canada)</text>
+<line class="other" stroke-width="1.5" x1="279.7" x2="487.5" y1="639.0" y2="639.0"/>
+<line class="other" stroke-width="6" x1="331.5" x2="429.2" y1="639.0" y2="639.0"/>
+<circle class="other ring" cx="385.6" cy="639.0" r="5"/>
+<text x="720.0" y="643.0" class="num" text-anchor="end">23%</text>
 </g>
 </svg>

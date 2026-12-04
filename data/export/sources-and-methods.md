@@ -25,8 +25,17 @@ All files were retrieved on November 16 and 17, 2026. Each source is the most re
 | Iowa, Iowa State, Northern Iowa | [State of Iowa salary book](https://idh-be.iowa.gov/api/v1/datasets/1001/rows.csv) | Fiscal 2026 | Annual rate | No |
 | UMass Amherst, Boston, Dartmouth, Lowell | [Massachusetts Comptroller (CTHRU)](https://cthru.data.socrata.com/resource/9ttk-7vz6.csv) | Calendar 2025 | Annual rate; part-time rows flagged | No |
 | Eleven Florida state universities | [Florida Board of Governors](https://prod.flbog.net/ords/f?p=140:1::::::) | Spring 2026 | Annual rate, with FTE; no service months | No |
+| Connecticut | [Connecticut Office of the State Comptroller (Open Payroll)](https://openpayroll.ct.gov/) | Paychecks of calendar 2026 through October 16 | Annual rate; part-time rows flagged | Yes |
+| Maine | [University of Maine System](https://www.maine.edu/human-resources/reports/) | November 2026 | Base rate, with FTE and service months | Yes, as a code |
+| New Hampshire | [University System of New Hampshire](https://www.usnh.edu/sites/default/files/media/2026-07/usnh-salary-book-2026.pdf) | June 30, 2026 | Base rate, with FTE; no service months | No |
+| Vermont | [University of Vermont](https://www.uvm.edu/d10-files/documents/2025-11/Final-FY26-Base-Pay.pdf) | November 1, 2025 | Base pay as paid: FTE and service months already applied and not shown | No |
+| Boise State | [Idaho State Controller (Transparent Idaho)](https://transparent.idaho.gov/workforce-salary) | Loaded December 4, 2026 | Hourly rate, shown times 2,080 hours; part-time rows flagged | No |
+| Georgia Tech, Georgia | [Georgia Department of Audits and Accounts (Open Georgia)](https://open.ga.gov/download.html) | Fiscal 2025 | **Gross pay:** everything paid in the year | No |
+| Kansas, Kansas State | [Kansas Department of Administration (KanView)](https://kanview.ks.gov/DataDownload.aspx) | Fiscal 2026 | **Gross pay:** everything paid in the year | No |
 
-The records cover 54 campuses. Twenty-three of them give each person's department and have at least 20 teaching-track faculty who can be matched to colleagues in the same department; the within-department results rest on those 23 (22 in the United States, plus Toronto), and on 6,189 matched teaching-track faculty.
+The records cover 63 campuses. Twenty-five of them give each person's department and have at least 20 teaching-track faculty who can be matched to colleagues in the same department; the within-department results rest on those 25 (24 in the United States, plus Toronto), and on 6,491 matched teaching-track faculty.
+
+Nine campuses were added on December 4, 2026 from sources that are weaker in one of two ways, and each is marked in the results by its `salary_basis`. Seven have no department (New Hampshire, Vermont, Boise State and the four below), so they appear in the campus-wide table only. Four report gross pay in place of a salary rate (Georgia Tech, Georgia, Kansas, Kansas State): see "Making Salaries Comparable".
 
 Three of the sources (Texas College Salaries, The State Press and the Wisconsin University Union) are student newspapers or volunteer projects republishing records the university released. They were used because the university does not post the file itself.
 
@@ -55,17 +64,25 @@ Each lecturer ladder was checked against the campus's own policy documents, whic
 | Wisconsin-Madison | The teaching track is the Teaching Professor series only. Teaching Faculty I through IV are not compared. | Campus guidelines of April 2020 define the Teaching Professor series as the career track; Teaching Faculty levels have no stated professorial equivalent. |
 | Michigan | Lecturer I and III are the base rank; Lecturer II and IV the senior rank. | Under the lecturers' contract, I and II teach only and III and IV add service; a major review promotes I to II and III to IV. |
 | New Mexico | Rank is Lecturer, Senior Lecturer or Principal Lecturer. The numeral in the title is ignored. | The numeral records the degree held, not seniority (Faculty Handbook B3.3). |
+| Connecticut | The teaching track is the "in Residence" professors. Plain professor titles count as tenure-line only for tenured and pending-tenure employees. | In-residence faculty are non-tenure-track with a standard seven-course load (College of Liberal Arts and Sciences guidelines; the university's faculty titles dictionary). Checked December 4, 2026. |
+| Boise State | The teaching track is the Teaching Professor series. Lecturers I to III are not compared. | Policy 4730 defines Assistant Teaching Professor, Associate Teaching Professor and Teaching Professor; policy 4250 sets lecturer pay levels. Checked December 4, 2026. |
+| Kansas, Kansas State | The teaching track is the Teaching Professor series on both campuses. Lecturers and instructors are not compared. | KU's Teaching Professor Job Title Series Guidelines; K-State University Handbook C10 and C12.4. Read through search results on December 4, 2026, not in full. |
+| Georgia Tech, Georgia | Rank is Lecturer, Senior Lecturer or Principal Lecturer. Academic Professionals are not counted. Georgia's file puts nearly all its lecturers under the plain title, so its senior lecturers are compared as Lecturers. | Board of Regents policy 8.3.8, as cited by campus policies. Read through search results on December 4, 2026, not in full. |
+| New Hampshire | Rank is Lecturer, Senior Lecturer or Principal Lecturer. | UNH Lecturers United-AAUP agreement, article 13, and the provost's lecturer promotion policy of September 2025. Read through search results on December 4, 2026, not in full. |
+| Vermont | Rank is Lecturer or Senior Lecturer. Lecturer I to III, part-time lecturers and College of Medicine titles are not counted. | Full-time and part-time United Academics agreements. Read through search results on December 4, 2026, not in full. |
+| Maine | Rank is Lecturer, Senior Lecturer or Principal Lecturer, read from free-text titles. | The titles themselves and the university's promotion announcements. The faculty agreement's article on lecturer promotion was not read. |
 | Texas Tech | Lecturers and Senior Lecturers are the teaching track. Professors of Practice are not compared. | Full Professors of Practice there earn more than full Professors, which suggests senior practitioners. |
 
 ## Making Salaries Comparable
 
 All salaries are converted to a nine-month, full-time base rate where the source allows it.
 
-- **Exact** (Illinois, Michigan, Ohio State, Oregon, Wisconsin, Colorado State, Clemson): the source gives the full-time rate and the months of service, so twelve-month salaries are scaled by 9/12. Clemson gives no FTE; rates under its own $30,000 reporting floor and part-time working titles are dropped.
-- **Rate** (Texas, North Carolina, New Mexico, Arizona State, Iowa, Missouri, Massachusetts, Florida): the source gives an annual rate but not the months of service. Twelve-month appointments cannot be scaled, which overstates the pay of whoever holds them. Part-time rows are dropped where flagged.
+- **Exact** (Illinois, Michigan, Ohio State, Oregon, Wisconsin, Colorado State, Clemson, Maine): the source gives the full-time rate and the months of service, so twelve-month salaries are scaled by 9/12. Clemson gives no FTE; rates under its own $30,000 reporting floor and part-time working titles are dropped.
+- **Rate** (Texas, North Carolina, New Mexico, Arizona State, Iowa, Missouri, Massachusetts, Florida, Connecticut, New Hampshire, Vermont, Boise State): the source gives an annual rate but not the months of service. Twelve-month appointments cannot be scaled, which overstates the pay of whoever holds them. Part-time rows are dropped where flagged. New Hampshire's rates are divided by the listed FTE. Vermont's are used as published, so a part-time appointment there counts at its reduced pay. Boise State's hourly rates are multiplied by 2,080 hours.
 - **Earnings** (California, Ontario): the source gives pay received in the calendar year. Ontario lists only people paid $100,000 CAD or more, which removes the lowest-paid on both tracks.
+- **Gross** (Georgia Tech, Georgia, Kansas, Kansas State): the source gives everything paid in the fiscal year, including summer salary, overloads and stipends, with no FTE and no flag for part-time or part-year employment. Rows under $30,000 are dropped on both tracks as part-time or part-year. This is the weakest basis: summer and extra pay go mostly to tenure-line faculty, so these ratios run lower than a base-pay ratio would, and anyone hired or leaving mid-year is understated.
 
-Ratios are computed inside one campus, so differences between sources in what "salary" means affect both tracks alike. Dollar figures should not be compared across the three groups.
+Ratios are computed inside one campus, so differences between sources in what "salary" means affect both tracks alike. Dollar figures should not be compared across the four groups.
 
 ## Measures
 
@@ -73,7 +90,7 @@ Ratios are computed inside one campus, so differences between sources in what "s
 
 **Range of ratios.** For each campus the 10th, 25th, 75th and 90th percentiles of the individual within-department ratios are reported alongside the median, to show how far the whole teaching track sits from its colleagues and not only its middle.
 
-**Pooled figures.** Results pooled across campuses (by rank, by field, pay spread) cover the 22 United States campuses. Toronto is reported on its own.
+**Pooled figures.** Results pooled across campuses (by rank, by field, pay spread) cover the 24 United States campuses. Toronto is reported on its own.
 
 **Share paid below every colleague.** The share of teaching-track faculty whose salary is lower than that of the lowest-paid tenure-line colleague of the equivalent rank in their department, in departments with at least three such colleagues.
 
@@ -91,9 +108,10 @@ Ratios are computed inside one campus, so differences between sources in what "s
 
 ## Limitations
 
-- **Base pay only.** Summer salary from grants, endowed-chair supplements and administrative stipends are not included. Most of these go to tenure-line faculty, so total pay gaps are larger than the ones reported.
+- **Base pay only**, except at the four gross-pay campuses. Summer salary from grants, endowed-chair supplements and administrative stipends are not included. Most of these go to tenure-line faculty, so total pay gaps are larger than the ones reported.
+- **Gross-pay campuses are a rougher comparison.** Georgia Tech, Georgia, Kansas and Kansas State mix base pay with everything else and cannot separate part-time or part-year people except by the $30,000 floor. At Georgia Tech more than half of the rows titled Lecturer fall under the floor. Read these four as approximate.
 - **Workload is not observed.** The records say nothing about courses taught or hours worked.
-- **Title matching is imperfect.** Universities name teaching positions differently, and some record teaching faculty under titles shared with other roles. Campuses where the tracks could not be told apart were left out: British Columbia (no titles published), McMaster and Virginia Commonwealth (teaching faculty hold plain professor titles), Maryland's lecturers (no FTE) and Florida State (no lecturer title).
+- **Title matching is imperfect.** Universities name teaching positions differently, and some record teaching faculty under titles shared with other roles. Campuses where the tracks could not be told apart were left out: British Columbia (no titles published), McMaster and Virginia Commonwealth (teaching faculty hold plain professor titles), Maryland's lecturers (no FTE), Florida State (no lecturer title), the University of Idaho (professors recorded as "Regular Faculty" with no rank), Indiana and Purdue (the state report gives only a job category such as "Faculty") and the California State University campuses (lecturers are mostly part-time, with no FTE).
 - **Years in rank are not controlled** outside the two campuses that report them.
 - **Florida is not comparable with the rest.** Its lecturer ranks are not separated, service months are not given, and the University of Florida's tenure-line figures include medical faculty. Florida appears only in the campus-wide table.
 - **Medical schools.** Clinical titles are excluded, but tenure-line faculty in medical and health departments are included where a campus has them. They affect campus-wide ratios more than within-department ones.

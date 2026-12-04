@@ -62,15 +62,15 @@
           "fields": {
             "name": "yes",
             "title": "yes",
-            "department": "unknown",
-            "fte": "unknown",
-            "appointment_months": "unknown",
+            "department": "yes",
+            "fte": "yes",
+            "appointment_months": "yes",
             "pay_type": "base"
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "The HR reports page links to a SharePoint share link (https://umainesystem.sharepoint.com/:x:/s/USERVICES-OnlineDocs/IQCgcsuTGyr5R4I5s3itgvu6AXjmzJWpnxoGi0JFG94bRyQ?e=tWe2T0). With cookies enabled it opened without a login to an Excel Online viewer titled 'Regular Employee Compensation Report November 2026.xlsx'; without cookies it redirects to a Microsoft sign-in. The workbook's columns were not read, so the field values other than name, title and pay type are unknown here; the 2021 PDF edition below had department ID, FTE and appointment type, and the current report probably keeps them. Whether the viewer allows saving a copy was not tested. Covers all UMS campuses; campus is a column in the 2021 edition."
+          "checked": "2026-12-04",
+          "notes": "The HR reports page links to a SharePoint share link (https://umainesystem.sharepoint.com/:x:/s/USERVICES-OnlineDocs/IQCgcsuTGyr5R4I5s3itgvu6AXjmzJWpnxoGi0JFG94bRyQ?e=tWe2T0). With cookies enabled it opened without a login to an Excel Online viewer titled 'Regular Employee Compensation Report November 2026.xlsx'; without cookies it redirects to a Microsoft sign-in. The workbook's columns were not read, so the field values other than name, title and pay type are unknown here; the 2021 PDF edition below had department ID, FTE and appointment type, and the current report probably keeps them. Whether the viewer allows saving a copy was not tested. Covers all UMS campuses; campus is a column in the 2021 edition. Re-checked 2026-12-04: adding &download=1 to the share link returns the workbook without a login. Columns: campus, name, department ID (a code), title (free text), base salary, job status, bargaining unit, faculty appointment (AY or FY) and FTE. Now parsed."
         },
         {
           "name": "UMS Salaries for Regular Employees by University (PDF edition, November 22, 2021)",
@@ -140,8 +140,8 @@
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Columns: institution (campus code), name, title, FTE, annual base pay. Base pay is shown at the stated FTE (the header explains that an 80% salary is 80% of the full-time figure). No department and no 9 or 12 month indicator. The whole system is in one book, sorted by campus. The usnh.edu certificate was rejected by one fetch tool but the file loaded with a normal HTTP client."
+          "checked": "2026-12-04",
+          "notes": "Columns: institution (campus code), name, title, FTE, annual base pay. Base pay is shown at the stated FTE (the header explains that an 80% salary is 80% of the full-time figure). No department and no 9 or 12 month indicator. The whole system is in one book, sorted by campus. The usnh.edu certificate was rejected by one fetch tool but the file loaded with a normal HTTP client. Re-checked 2026-12-04: file downloaded and parsed."
         }
       ],
       "notes": "USNH is not on the state's TransparentNH pay database according to a 2015 editorial; not rechecked, and not needed given the salary book."
@@ -169,8 +169,8 @@
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Three columns only: name, primary job title, base pay. Base pay is the sum of an employee's regular positions as of November 1 and already reflects FTE and appointment length, neither of which is shown, so part-time and 9-month salaries cannot be annualized from this file alone. Excludes additional pay."
+          "checked": "2026-12-04",
+          "notes": "Three columns only: name, primary job title, base pay. Base pay is the sum of an employee's regular positions as of November 1 and already reflects FTE and appointment length, neither of which is shown, so part-time and 9-month salaries cannot be annualized from this file alone. Excludes additional pay. Re-checked 2026-12-04: file downloaded and parsed."
         }
       ],
       "notes": "The faculty union, United Academics, has a 'UVM Salary Data and Comparisons' page (https://unitedacademics.org/salary-data) that appeared in search results and was not opened."
@@ -278,15 +278,15 @@
           "fields": {
             "name": "yes",
             "title": "yes",
-            "department": "no",
+            "department": "yes",
             "fte": "unknown",
             "appointment_months": "no",
             "pay_type": "both"
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "'University of Connecticut' and 'UConn Health Center' are separate top-level agencies, each with 2026 data. The site is a JavaScript app, so it was checked through its JSON endpoints rather than in a browser: the year list, an agency search, and one UConn record's field names were read. Records carry first and last name, agency, a second organization level that looks like job title, and several generically named pay fields, which the site's help text describes as salaries and wages, overtime, other pay and fringe, plus annual rate. The title and annual-rate readings should be confirmed in a browser. No sub-agency department was seen. The CSV export endpoint exists in the app code but was not run. An official bulk copy on data.ct.gov (dataset virr-yb6n, 'State Employee Payroll Data Calendar Year 2015 through Present') now returns 'authentication required'; only the FY2010 to 2014 dataset (ajs4-6pgz) is still open there."
+          "checked": "2026-12-04",
+          "notes": "'University of Connecticut' and 'UConn Health Center' are separate top-level agencies, each with 2026 data. The site is a JavaScript app, so it was checked through its JSON endpoints rather than in a browser: the year list, an agency search, and one UConn record's field names were read. Records carry first and last name, agency, a second organization level that looks like job title, and several generically named pay fields, which the site's help text describes as salaries and wages, overtime, other pay and fringe, plus annual rate. The title and annual-rate readings should be confirmed in a browser. No sub-agency department was seen. The CSV export endpoint exists in the app code but was not run. An official bulk copy on data.ct.gov (dataset virr-yb6n, 'State Employee Payroll Data Calendar Year 2015 through Present') now returns 'authentication required'; only the FY2010 to 2014 dataset (ajs4-6pgz) is still open there. Re-checked 2026-12-04: the CSV export (/api/checkbook_data.csv?year=2026&org1=University of Connecticut) was run and is one row per paycheck, 88.9 MB for 2026. Columns include job title (job_cd_descr), department, annual_rate, a full- or part-time flag and employee class (Tenured, UConn Pending Tenure, Durational). Now parsed."
         }
       ],
       "notes": "UConn also runs a public records site (publicrecords.uconn.edu) where past FOI responses about salaries are posted; not needed given Open Payroll."
@@ -312,10 +312,10 @@
             "appointment_months": "no",
             "pay_type": "both"
           },
-          "terms": "The site links a Terms of Use page from its footer; the address tried for it returned 404, so the terms were not read. Check before any automated collection.",
+          "terms": "Terms of use (https://www.seethroughny.net/terms-use, read 2026-12-04): all contents copyright The Empire Center, all rights reserved; users may not obtain materials through any means not intentionally made available by the site. robots.txt disallows /tools, the path the search results are loaded from. No export control exists on the page. Treat as look-up only: no scripted collection, no mirroring.",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "Test search: year 2025, subagency 'SUNY Buffalo' returned 7,090 records. Each record shows name, agency (SUNY), subagency (campus), title, rate of pay, pay basis, total pay for the year, and branch. No academic department. No download or export control was seen on the current page, although an older Empire Center release mentions spreadsheet export. Titles are state payroll titles. Employees paid through the SUNY Research Foundation or campus foundations are not state payroll and should be assumed missing."
+          "checked": "2026-12-04",
+          "notes": "Test search: year 2025, subagency 'SUNY Buffalo' returned 7,090 records. Each record shows name, agency (SUNY), subagency (campus), title, rate of pay, pay basis, total pay for the year, and branch. No academic department. No download or export control was seen on the current page, although an older Empire Center release mentions spreadsheet export. Titles are state payroll titles. Employees paid through the SUNY Research Foundation or campus foundations are not state payroll and should be assumed missing. Re-checked 2026-12-04: no state payroll dataset exists on data.ny.gov (only public authorities, the MTA and SUNY headcounts), and the Comptroller's Open Book site gives spending totals, not individuals. Payroll titles carry the appointment length (for example LECTURER-10 MONTH, ASSNT PROFESSOR-10 MO, CLINICAL PROFESOR-10M) and include ADJUNCT, CLINICAL and RESCH variants; there is one lecturer title and no senior lecturer or teaching professor title, so campus teaching-track ranks cannot be told apart. Hospital payrolls are separate subagencies (for example 'Stony Brook Hospital Payroll')."
         }
       ],
       "notes": "No official bulk source found. The underlying data comes from the Office of the State Comptroller, so a FOIL request to the Comptroller or to SUNY is the route to a full file."
@@ -341,9 +341,9 @@
             "appointment_months": "no",
             "pay_type": "both"
           },
-          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "terms": "Terms of use (https://www.seethroughny.net/terms-use, read 2026-12-04): all contents copyright The Empire Center, all rights reserved; users may not obtain materials through any means not intentionally made available by the site. robots.txt disallows /tools, the path the search results are loaded from. No export control exists on the page. Treat as look-up only: no scripted collection, no mirroring.",
           "verified": "loaded",
-          "checked": "2026-11-16",
+          "checked": "2026-12-04",
           "notes": "Test search: year 2025, subagency 'SUNY@Stony Brook' returned 8,065 records. This count likely includes the university hospital and health sciences staff under the same subagency. Same fields and caveats as the Buffalo entry."
         }
       ],
@@ -370,9 +370,9 @@
             "appointment_months": "no",
             "pay_type": "both"
           },
-          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "terms": "Terms of use (https://www.seethroughny.net/terms-use, read 2026-12-04): all contents copyright The Empire Center, all rights reserved; users may not obtain materials through any means not intentionally made available by the site. robots.txt disallows /tools, the path the search results are loaded from. No export control exists on the page. Treat as look-up only: no scripted collection, no mirroring.",
           "verified": "loaded",
-          "checked": "2026-11-16",
+          "checked": "2026-12-04",
           "notes": "Test search: year 2025, subagency 'SUNY Binghamton' returned 4,306 records. Same fields and caveats as the Buffalo entry."
         }
       ],
@@ -399,9 +399,9 @@
             "appointment_months": "no",
             "pay_type": "both"
           },
-          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "terms": "Terms of use (https://www.seethroughny.net/terms-use, read 2026-12-04): all contents copyright The Empire Center, all rights reserved; users may not obtain materials through any means not intentionally made available by the site. robots.txt disallows /tools, the path the search results are loaded from. No export control exists on the page. Treat as look-up only: no scripted collection, no mirroring.",
           "verified": "loaded",
-          "checked": "2026-11-16",
+          "checked": "2026-12-04",
           "notes": "Test search: year 2025, subagency 'SUNY@Albany' returned 3,808 records. Same fields and caveats as the Buffalo entry."
         }
       ],
@@ -428,9 +428,9 @@
             "appointment_months": "no",
             "pay_type": "both"
           },
-          "terms": "Terms of Use page linked from the footer was not read (the address tried returned 404).",
+          "terms": "Terms of use (https://www.seethroughny.net/terms-use, read 2026-12-04): all contents copyright The Empire Center, all rights reserved; users may not obtain materials through any means not intentionally made available by the site. robots.txt disallows /tools, the path the search results are loaded from. No export control exists on the page. Treat as look-up only: no scripted collection, no mirroring.",
           "verified": "loaded",
-          "checked": "2026-11-16",
+          "checked": "2026-12-04",
           "notes": "Agency 'CUNY' returned 48,938 records for 2025. Subagency 'City College' returned 1,401; related subagencies 'City College EH', 'City College Lag', 'Graduate College' and 'Graduate College Lag' also exist, so one college is split across several payroll groups (the 'EH' and 'Lag' groups look like hourly and lagged payrolls and both annual and hourly pay bases appear). Adjuncts are probably in the hourly groups. Same fields as the SUNY entries."
         }
       ],

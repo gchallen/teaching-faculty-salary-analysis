@@ -28,7 +28,10 @@ RAW_FOLDER = {  # source key in the processed tables -> folder under data/raw
     "wisconsin-wuu": "wisconsin-wuu", "massachusetts-cthru": "massachusetts-cthru",
     "missouri-salary-report": "missouri", "maryland-diamondback": "maryland-diamondback",
     "colorado-state-report": "colorado-state", "clemson-salary-report": "clemson",
-    "florida-bog": "florida-bog",
+    "florida-bog": "florida-bog", "georgia-open": "georgia-open", "idaho-transparent": "idaho-transparent", "maine-ums": "maine-ums",
+    "connecticut-open-payroll": "connecticut-open-payroll",
+    "kansas-kanview": "kansas-kanview", "usnh-salary-book": "usnh-salary-book",
+    "uvm-base-pay": "uvm-base-pay",
 }
 METHOD = {
     "statistic": "Medians throughout. Ratios are teaching-track pay divided by the median "
@@ -47,6 +50,9 @@ METHOD = {
         "rate": "Annual base rate as published; service months not given. Part-time rows "
                 "dropped where the source flags them.",
         "earnings": "Pay received in the calendar year; FTE and service months not given.",
+        "gross": "All pay received in the fiscal year, including summer and extra pay; "
+                 "FTE and service months not given. Rows under $30,000 are dropped as "
+                 "part-time or part-year. A weaker comparison than the others.",
     },
     "within_department": "Each teaching-track member is compared only with tenure-line "
                          "faculty of the equivalent rank in the same department, and a "

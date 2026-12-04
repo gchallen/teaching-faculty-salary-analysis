@@ -6,7 +6,7 @@ Every figure in this project is computed from salary records published by the or
 
 ## How Reuse Terms Were Checked
 
-Each source's page was read for a license or terms of use when the source was inventoried on November 16 and 17, 2026, and several were read again on December 3, 2026. "None stated" means no license or reuse condition was found on the pages read. It does not mean the publisher has granted permission, and nothing here is legal advice.
+Each source's page was read for a license or terms of use when the source was inventoried on November 16 and 17, 2026, several were read again on December 3, 2026, and the sources added on December 4, 2026 were read that day. "None stated" means no license or reuse condition was found on the pages read. It does not mean the publisher has granted permission, and nothing here is legal advice.
 
 The licenses in this repository cover the code and the aggregate results. They do not cover any raw file: those remain subject to whatever rights and terms their publishers hold.
 
@@ -28,6 +28,13 @@ These are published by a government or by the university itself, and either a li
 | `colorado-state` | [Colorado State University Institutional Research](https://www.ir.colostate.edu/wp-content/uploads/sites/21/2023/07/CSU_Compensation_Report.xlsx) | Extract dated 2026-11-11 | None stated on the report page. The site-wide disclaimer was not read. |
 | `clemson` | [Clemson University, Clemson OPEN](https://open.clemson.edu/salary/52/) | FY2026 Salary Report - All tabs, data from 2025-10-01 | None stated on the listing. |
 | `florida-bog` | [Florida Board of Governors, via Florida Has a Right to Know](https://prod.flbog.net/ords/f?p=140:1::::::) | Spring 2026, all 12 state universities | None stated; the site notes that confidential or exempt information is excluded. |
+| `connecticut-open-payroll` | [Connecticut Office of the State Comptroller, Open Payroll](https://openpayroll.ct.gov/) | University of Connecticut paychecks, calendar 2026 through October 16 (stored gzip-compressed) | None seen on the site (checked 2026-12-04). |
+| `maine-ums` | [University of Maine System](https://www.maine.edu/human-resources/reports/) | Regular employees, November 2026 | None seen on the reports page (checked 2026-12-04). |
+| `usnh-salary-book` | [University System of New Hampshire](https://www.usnh.edu/sites/default/files/media/2026-07/usnh-salary-book-2026.pdf) | Base pay as of 2026-06-30 | None stated in the document (checked 2026-12-04). |
+| `uvm-base-pay` | [University of Vermont](https://www.uvm.edu/d10-files/documents/2025-11/Final-FY26-Base-Pay.pdf) | Base pay as of 2025-11-01 | None stated in the document (checked 2026-12-04). |
+| `idaho-transparent` | [Idaho State Controller's Office, Transparent Idaho](https://transparent.idaho.gov/workforce-salary) | Pay rates of all state employees as loaded 2026-12-04 | None seen (checked 2026-12-04). |
+| `georgia-open` | [Georgia Department of Audits and Accounts, Open Georgia](https://open.ga.gov/download.html) | Fiscal year 2025, all state, university and school district personnel | The download page says the files are an unaudited compilation, an open record under Georgia law, used at the user's own risk. No reuse restriction seen (checked 2026-12-04). |
+| `kansas-kanview` | [Kansas Department of Administration, KanView](https://kanview.ks.gov/DataDownload.aspx) | Fiscal year 2026, all state agencies | The [terms of use](https://kanview.ks.gov/Terms.aspx) have users certify under K.S.A. 45-220(c)(2) that they will not use, sell or pass on any list of names from the records for the purpose of selling goods or services to the people listed. **Anyone reusing this file is bound by the same condition** (read 2026-12-04). |
 
 ## Files Not Mirrored
 

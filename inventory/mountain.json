@@ -694,8 +694,8 @@
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "The 'Access Detailed Report Here' link opens idaho.opengov.com with an Export CSV button. The default saved view filters OUT Boise State University, University of Idaho and Idaho State University; they are values of the Agency field and the filter chips must be removed to include University of Idaho (I saw the filter chips but did not remove them or export). Columns: employee name, job title, agency, pay rate, pay basis (annual/hourly/daily), full-time/part-time flag, appointment type (classified/non-classified), work county, date of load. No department within the university, no numeric FTE, no 9- vs 12-month indicator. Pay rate is a rate, not earnings."
+          "checked": "2026-12-04",
+          "notes": "The 'Access Detailed Report Here' link opens idaho.opengov.com with an Export CSV button. The default saved view filters OUT Boise State University, University of Idaho and Idaho State University; they are values of the Agency field and the filter chips must be removed to include University of Idaho (I saw the filter chips but did not remove them or export). Columns: employee name, job title, agency, pay rate, pay basis (annual/hourly/daily), full-time/part-time flag, appointment type (classified/non-classified), work county, date of load. No department within the university, no numeric FTE, no 9- vs 12-month indicator. Pay rate is a rate, not earnings. Re-checked 2026-12-04: the record export was run with the agency filters removed (28,881 rows). Boise State lists ranked titles, including a Teaching Professor series, at an hourly rate, and is now parsed. The University of Idaho records its professors as 'REGULAR FACULTY' with no rank, so it cannot be used for a same-rank comparison."
         }
       ],
       "notes": "No institution-published named list found. News coverage (Idaho Ed News) uses Transparent Idaho as its source."
@@ -723,8 +723,8 @@
           },
           "terms": "none seen",
           "verified": "loaded",
-          "checked": "2026-11-16",
-          "notes": "The 'Access Detailed Report Here' link opens idaho.opengov.com with an Export CSV button. The default saved view filters OUT Boise State University, University of Idaho and Idaho State University; they are values of the Agency field and the filter chips must be removed to include Boise State University (I saw the filter chips but did not remove them or export). Columns: employee name, job title, agency, pay rate, pay basis (annual/hourly/daily), full-time/part-time flag, appointment type (classified/non-classified), work county, date of load. No department within the university, no numeric FTE, no 9- vs 12-month indicator. Pay rate is a rate, not earnings."
+          "checked": "2026-12-04",
+          "notes": "The 'Access Detailed Report Here' link opens idaho.opengov.com with an Export CSV button. The default saved view filters OUT Boise State University, University of Idaho and Idaho State University; they are values of the Agency field and the filter chips must be removed to include Boise State University (I saw the filter chips but did not remove them or export). Columns: employee name, job title, agency, pay rate, pay basis (annual/hourly/daily), full-time/part-time flag, appointment type (classified/non-classified), work county, date of load. No department within the university, no numeric FTE, no 9- vs 12-month indicator. Pay rate is a rate, not earnings. Re-checked 2026-12-04: the record export was run with the agency filters removed (28,881 rows). Boise State lists ranked titles, including a Teaching Professor series, at an hourly rate, and is now parsed. The University of Idaho records its professors as 'REGULAR FACULTY' with no rank, so it cannot be used for a same-rank comparison."
         }
       ],
       "notes": "No institution-published named list found. Coaches and other high earners appear in the state data regardless of funding source, per news coverage."
